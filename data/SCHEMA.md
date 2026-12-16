@@ -1,0 +1,92 @@
+# data/deals.json schema (schemaVersion 1)
+
+The dashboard (`index.html` + `app.js`) renders **only** from `data/deals.json`.
+A daily run rewrites that file (and the history files) and pushes. Do not change `index.html`, `style.css` or `app.js` in a daily run unless the design itself changes.
+
+All prices are integers in **THB** (no decimals, no "฿"). All times are ISO 8601 with the `+07:00` offset (Asia/Bangkok).
+Never invent a price, stock state or image. If a value can't be verified, leave the previous value and say so in the section `summary`/`notes`, or set `"image": null` and `"imageMissing": true`.
+
+## Top level
+
+| Field | Type | Meaning |
+|---|---|---|
+| `schemaVersion` | number | `1` |
+| `title` | string | Page title, e.g. `"Deal Hunter"` |
+| `subtitle` | string | Line under the title |
+| `updatedAt` | string | When the data was checked, e.g. `"2026-12-17T10:35:00+07:00"`. Shown as "Last updated … (Bangkok)" |
+| `updatedDate` | string | `YYYY-MM-DD` (Bangkok date) of this snapshot. Used to find yesterday's file `data/history/<updatedDate − 1 day>.json` |
+| `timezone` | string | `"Asia/Bangkok"` |
+| `currency` | string | `"THB"` |
+| `history` | object | `{"dir": "data/history", "keepDays": 14}` |
+| `sections` | array | Exactly these 6 sections, in this order: `ps5`, `apple-watch`, `club21`, `trading-cards`, `loft`, `auctions` |
+
+## Section (product / promo kinds)
+
+| Field | Type | Meaning |
+|---|---|---|
+| `id` | string | Anchor id, one of the ids above |
+| `title` | string | Section heading and tab label |
+| `kind` | string | `"product"` (or `"promo"` for Loft, rendered the same way) |
+| `summary` | string | One-line status shown under the heading |
+| `sources` | array | `[{"label": "...", "url": "https://..."}]`, shown as "Sources:" links |
+| `items` | array | Product cards |
+| `notes` | array of strings | Optional small notes under the grid |
+
+### Product item
+
+| Field | Type | Meaning |
+|---|---|---|
+| `id` | string | **Stable** id, e.g. `"aw-lazada-se3-gps-40"`. Never change an id for the same product; "new today" compares ids with yesterday's file |
+| `name` | string | Product name |
+| `store` | string | Store, e.g. `"Advice iStore"`, `"Lazada · Apple Flagship Store"` |
+| `price` | number or null | Current price in THB. `null` for a promo without a single price (then set `priceText`) |
+| `priceText` | string | Optional text shown instead of a price when `price` is null, e.g. `"Up to 90% off"` |
+| `wasPrice` | number or null | Regular/compare-at price, or null |
+| `discountPct` | number or null | Percent off vs `wasPrice` (integer). If null, the page computes it from `price`/`wasPrice` |
+| `stock` | string | `"in_stock"`, `"low_stock"`, `"out_of_stock"`, `"preorder"`, `"promo"` or `"unknown"` |
+| `note` | string | Stock/size/limit note, e.g. `"Sizes XS and M"` |
+| `badge` | string or null | Manual badge: `"new"`, `"drop"`, `"restock"` or null. The page ALSO adds **NEW** automatically when the id is not in yesterday's snapshot, and **PRICE DROP** when today's `price` is lower than yesterday's |
+| `url` | string | Live product page |
+| `image` | string or null | Image URL (hotlinked store image, e.g. og:image / Shopify image) or a repo-relative path such as `"img/ps5/jib-slim-digital.jpg"` |
+| `imageFallback` | string | Optional. Loaded if `image` fails (used for Advice iStore images, whose CDN blocks some clients) |
+| `imageSource` | string | Optional note on where the image came from |
+| `imageMissing` | boolean | `true` when no real image was found; the card shows a neutral "No image available" placeholder |
+
+## Section (auction kind, id `auctions`)
+
+Same `id`, `title`, `summary`, `sources`, `notes` as above, plus:
+
+| Field | Type | Meaning |
+|---|---|---|
+| `kind` | string | `"auction"` |
+| `fullListUrl` / `fullListLabel` | string | Link to the full lot lists |
+| `events` | array | Key dates, one per auction |
+| `groups` | array | `[{"id": "amlo", "title": "AMLO car sale 23/2569 · 22–24 Dec", "items": [lot, ...]}]` |
+
+### Event
+
+`{"id", "agency", "name", "saleDates", "viewing", "place", "lots", "url", "status": "upcoming" | "past", "note"?}`
+
+Set `"status": "past"` once the sale is over (the card is greyed out), and remove or replace events when a new auction is announced.
+
+### Auction lot item
+
+| Field | Type | Meaning |
+|---|---|---|
+| `id` | string | Stable id, e.g. `"amlo-147"`, `"customs-19"`, `"oncb-23"` |
+| `agency` | string | `"AMLO"`, `"Customs"` or `"ONCB"` |
+| `lot` | string | Lot number |
+| `name` | string | Item description |
+| `startPrice` | number | Starting price in THB |
+| `date` | string | Sale date/time text, e.g. `"Thu 24 Dec 2026, from 10:00"` |
+| `place` | string | Sale venue |
+| `note` | string | Condition notes (key, registration book, ...) |
+| `image` | string or null | Repo-relative path to the official lot photo, e.g. `"img/auctions/amlo-147.jpg"` |
+| `imageMissing` | boolean | `true` if no photo |
+| `url` | string | Official announcement / lot list |
+
+## History
+
+- `data/history/YYYY-MM-DD.json`: a full copy of `data/deals.json` as published that day (same schema).
+- `data/history/index.json`: `{"snapshots": ["2026-12-16", ...]}`, the dates that exist, used for the History chips.
+- Keep the last 14 days only.
