@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "title": "Deal Hunter",
   "subtitle": "Piya's daily Thailand deal dashboard · prices in THB",
-  "updatedAt": "2026-12-17T11:08:00+07:00",
-  "updatedDate": "2026-12-17",
+  "updatedAt": "2026-12-18T11:20:00+07:00",
+  "updatedDate": "2026-12-18",
   "timezone": "Asia/Bangkok",
   "currency": "THB",
   "history": {
@@ -15,7 +15,7 @@
       "id": "ps5",
       "title": "PS5",
       "kind": "product",
-      "summary": "No PS5 model in stock at any store checked. JIB lists all eight consoles as temporarily out of stock, Sony Store TH's NBA 2K26 bundle is unavailable, and iStudio/Advice show unavailable or sold out. No change since 16 Dec.",
+      "summary": "No PS5 model in stock at any store checked. JIB lists all eight consoles as temporarily out of stock, Sony Store TH's NBA 2K26 bundle is unavailable, and iStudio/Advice show unavailable or sold out. No change since 17 Dec.",
       "sources": [
         {
           "label": "JIB PS5 Slim Digital",
@@ -109,7 +109,7 @@
       "id": "apple-watch",
       "title": "Apple Watch",
       "kind": "product",
-      "summary": "Yesterday's Lazada LazFlash lows are gone: SE 3 GPS 40mm ฿7,290 is sold out, and Series 12 Cellular 42mm is now ฿16,650. New low: Ultra 4 Ocean Band ฿27,590 LazFlash at Lazada Apple Flagship. Advice iStore SE 3 GPS 40mm is ฿7,410, and Series 12 GPS 42mm ฿12,320 / 46mm ฿14,320 are unchanged.",
+      "summary": "Lowest checked: SE 3 GPS 40mm ฿7,290 LazFlash at Lazada Apple Flagship (Midnight, back in stock; Advice iStore ฿7,400, down ฿10). Ultra 4 Alpine Loop Medium ฿27,590 LazFlash at Lazada Apple Flagship; yesterday's Ultra 4 Ocean ฿27,590 LazFlash is gone (now ฿29,735) and Advice iStore's Ocean Band is out of stock. Series 12 unchanged: GPS 42mm ฿12,320, GPS 46mm ฿14,320, Cellular 42mm ฿16,320 at Advice iStore.",
       "sources": [
         {
           "label": "Lazada Apple Flagship – SE 3",
@@ -126,15 +126,30 @@
       ],
       "items": [
         {
+          "id": "aw-lazada-se3-gps-40",
+          "name": "Apple Watch SE 3 GPS 40mm, Midnight Aluminium, Navy Sport Band",
+          "store": "Lazada · Apple Flagship Store",
+          "price": 7290,
+          "wasPrice": 8500,
+          "discountPct": 14,
+          "stock": "in_stock",
+          "note": "LazFlash price · Midnight Navy S/M in stock, M/L low stock · Starlight 40mm out of stock · lowest checked for SE 3 GPS 40mm",
+          "badge": "new",
+          "url": "https://www.lazada.co.th/products/pdp-i16279577486.html",
+          "image": "https://img.lazcdn.com/g/p/39f2a97cd9b022dae9f65bacdc6259a6.jpg_720x720q80.jpg_.webp",
+          "imageSource": "Lazada product image",
+          "imageMissing": false
+        },
+        {
           "id": "aw-istore-se3-gps-40",
           "name": "Apple Watch SE 3 GPS 40mm, Starlight Aluminium, Sand Sport Band M/L",
           "store": "Advice iStore",
-          "price": 7410,
+          "price": 7400,
           "wasPrice": 8500,
           "discountPct": 13,
           "stock": "in_stock",
-          "note": "In stock · lowest checked for SE 3 GPS 40mm · Lazada's ฿7,290 LazFlash colour is sold out",
-          "badge": "new",
+          "note": "In stock · down ฿10 from ฿7,410 · Lazada Apple Flagship Midnight 40mm is ฿7,290 LazFlash",
+          "badge": "drop",
           "url": "https://www.istore.co.th/productdetails/watch/apple-watch-se-3/apple-watch-se-3-with-sport-band/apple-watch-se-3-gps-40mm-starlight-aluminium-with-sand-sport-band-m-l-mjkw4sa-a-",
           "image": "img/apple-watch/se3-gps40-starlight-sand.jpg",
           "imageSource": "Advice iStore product image, saved locally (img.advice.co.th returns 403)",
@@ -181,7 +196,7 @@
           "discountPct": 14,
           "stock": "in_stock",
           "note": "In stock · lowest checked for Cellular 42mm",
-          "badge": "new",
+          "badge": null,
           "url": "https://www.istore.co.th/productdetails/watch/apple-watch-series-12/apple-watch-series-12-with-sport-band/apple-watch-series-12-gps-plus-cellular-42mm-space-grey-aluminium-with-navy-blue-sport-band-s-m-mjfx4sa-a-",
           "image": "img/apple-watch/s12-cell42-space-grey-navy.jpg",
           "imageSource": "Advice iStore product image, saved locally (img.advice.co.th returns 403)",
@@ -195,22 +210,37 @@
           "wasPrice": 18900,
           "discountPct": 12,
           "stock": "low_stock",
-          "note": "Low stock · up from yesterday's LazFlash ฿15,999 · ฿330 above Advice iStore",
+          "note": "Low stock · Black S/M 42mm · ฿330 above Advice iStore",
           "badge": null,
           "url": "https://www.lazada.co.th/products/apple-watch-series-12-gps-cellular-42mm-aluminium-case-with-sport-band-i16279627492.html",
           "image": "https://img.lazcdn.com/g/p/17f37974fdd00855aa4f1588af5b3753.jpg_720x720q80.jpg_.webp",
           "imageMissing": false
         },
         {
-          "id": "aw-lazada-ultra4-ocean",
-          "name": "Apple Watch Ultra 4 GPS + Cellular 49mm Titanium Case with Ocean Band",
+          "id": "aw-lazada-ultra4-alpine",
+          "name": "Apple Watch Ultra 4 GPS + Cellular 49mm Titanium Case with Alpine Loop",
           "store": "Lazada · Apple Flagship Store",
           "price": 27590,
           "wasPrice": 29900,
           "discountPct": 8,
           "stock": "in_stock",
-          "note": "LazFlash price · Black and Natural Titanium Ocean Band both ฿27,590 · ฿1,880 below Advice iStore",
+          "note": "LazFlash price · Black Burgundy Medium in stock, Natural Desert Medium low stock · Small and Large out of stock · lowest checked for Ultra 4",
           "badge": "new",
+          "url": "https://www.lazada.co.th/products/pdp-i16281118071.html",
+          "image": "https://img.lazcdn.com/g/p/92527cdacb7363e07e45d0aed612907b.jpg_720x720q80.jpg_.webp",
+          "imageSource": "Lazada product image",
+          "imageMissing": false
+        },
+        {
+          "id": "aw-lazada-ultra4-ocean",
+          "name": "Apple Watch Ultra 4 GPS + Cellular 49mm Titanium Case with Ocean Band",
+          "store": "Lazada · Apple Flagship Store",
+          "price": 29735,
+          "wasPrice": 29900,
+          "discountPct": 1,
+          "stock": "in_stock",
+          "note": "LazFlash ฿27,590 from 17 Dec is gone · Black and Natural Ocean Band both ฿29,735, in stock",
+          "badge": null,
           "url": "https://www.lazada.co.th/products/pdp-i16279631648.html",
           "image": "https://img.lazcdn.com/g/p/766d12151994cd8636c15c51c365e123.jpg_720x720q80.jpg_.webp",
           "imageMissing": false
@@ -219,11 +249,11 @@
           "id": "aw-istore-ultra4",
           "name": "Apple Watch Ultra 4 GPS + Cellular 49mm, Natural Titanium, Translucent Grey Ocean Band",
           "store": "Advice iStore",
-          "price": 29470,
+          "price": 29450,
           "wasPrice": 29900,
           "discountPct": 1,
-          "stock": "in_stock",
-          "note": "In stock · ฿1,880 above Lazada Apple Flagship LazFlash ฿27,590",
+          "stock": "out_of_stock",
+          "note": "Ocean Band (Natural and Black) now out of stock · price down ฿20 · other Ultra 4 bands at Advice iStore are ฿29,450, in stock",
           "badge": null,
           "url": "https://www.istore.co.th/productdetails/watch/apple-watch-ultra-4/apple-watch-ultra-4-with-ocean-band/apple-watch-ultra-4-gps-plus-cellular-49mm-natural-titanium-with-translucent-grey-ocean-band-mjad4sa-a-",
           "image": "https://img.advice.co.th/images_nas/pic_product4/A0186494/A0186494_1.jpg",
@@ -241,7 +271,7 @@
       "id": "club21",
       "title": "Club 21 End of Season Sale",
       "kind": "product",
-      "summary": "2,915 products in the sale feed, 259 at 70% off. All nine standouts from 16 Dec are still in stock at the same prices. One new 70% item: rag & bone Ultra Featherweight Ava Top ฿3,570, size 2 only.",
+      "summary": "2,903 products in the sale feed, 258 at 70% off. No price drops. All ten standouts are still in stock at the same prices and sizes. New today: Blackjack Analog Assassin Tee ฿1,400 (was ฿3,500, 60% off), size S only.",
       "sources": [
         {
           "label": "Club 21 End of Season Sale",
@@ -397,9 +427,24 @@
           "discountPct": 70,
           "stock": "in_stock",
           "note": "Size 2 only · added to the sale 17 Dec",
-          "badge": "new",
+          "badge": null,
           "url": "https://th.club21.com/products/rag-bone-wdd25pa005uftl-tildn-ultra-featherweight-ava-top-tildn-tops",
           "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/Ultra_Featherweight_Ava_Top_Tilden.jpg?v=1750235802",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-blackjack-analog-assassin-tee",
+          "name": "Blackjack Analog Assassin Tee (White)",
+          "store": "Club 21",
+          "price": 1400,
+          "wasPrice": 3500,
+          "discountPct": 60,
+          "stock": "in_stock",
+          "note": "Size S only · added to the sale 18 Dec · other sizes full price and out of stock",
+          "badge": "new",
+          "url": "https://th.club21.com/products/blackjack-lc-aas-0915k-analog-tee-white-t-shirt",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/Analog_Assassin_Tee_White.jpg?v=1770346908",
+          "imageSource": "Club 21 Shopify product image",
           "imageMissing": false
         }
       ],
@@ -409,7 +454,7 @@
       "id": "trading-cards",
       "title": "Trading cards (Toys\"R\"Us & Kidz and Kai)",
       "kind": "product",
-      "summary": "Toys\"R\"Us still has the Pokémon MA5 booster pack at ฿49, in stock. Both MA7 Twin Storm pre-order pages are gone (pre-orders closed 16 Dec). Kidz and Kai's Topps Turbo Attax 2023 F1 Starter is still ฿99 (80% off).",
+      "summary": "No new deals. Toys\"R\"Us still has the Pokémon MA5 booster pack at ฿49, in stock; MA7 is still not on sale there or at Kidz and Kai. Kidz and Kai's Topps Turbo Attax 2023 F1 Starter is still ฿99 (80% off). New Kidz and Kai listing, not discounted: Match Attax UCC 24/25 Booster Tin ฿490.",
       "sources": [
         {
           "label": "Toys\"R\"Us Thailand",
@@ -458,7 +503,7 @@
       "id": "loft",
       "title": "Loft Bangkok",
       "kind": "promo",
-      "summary": "No sale on Loft's own channels, including recent Facebook and Instagram posts. The ONESIAM KBank \"Magical Celebration\" still lists LOFT at up to 90% off at Siam Discovery (2F) and Siam Paragon (4F), 4 Dec 2026 – 10 Jan 2027; the lists don't say which items.",
+      "summary": "No new sale on Loft's own channels, including recent Facebook and Instagram posts. Still running: LOFT × ShopeePay at LOFT Siam Discovery 2F, ฿300 off plus extra brand discounts up to 30%, until 31 Jan 2027 (posted 9 Dec). The ONESIAM KBank \"Magical Celebration\" still lists LOFT at up to 90% off at Siam Discovery (2F) and Siam Paragon (4F), 4 Dec 2026 – 10 Jan 2027.",
       "sources": [
         {
           "label": "ONESIAM · KBank THE MAGICAL CELEBRATION",
@@ -467,6 +512,10 @@
         {
           "label": "Participating shops PDF (Siam Center / Siam Discovery)",
           "url": "https://campaign.onesiam.com/viz/wp-content/uploads/2026/11/Participating-Shop-of-SIAM-CENTER-SIAM-DISCOVERY-THE-MAGICAL-CELEBRATION-2027.pdf"
+        },
+        {
+          "label": "LOFT Bangkok · ShopeePay promotion (Instagram)",
+          "url": "https://www.instagram.com/loftbangkok/p/Dgua9wPkr_7/"
         }
       ],
       "items": [
@@ -485,17 +534,33 @@
           "imageSource": "ONESIAM campaign banner (og:image), saved locally",
           "imageMissing": false,
           "priceText": "Up to 90% off"
+        },
+        {
+          "id": "loft-shopeepay-siam-discovery",
+          "name": "LOFT × ShopeePay – ฿300 off + extra brand discounts",
+          "store": "LOFT Siam Discovery (2F)",
+          "price": null,
+          "priceText": "฿300 off with ShopeePay",
+          "wasPrice": null,
+          "discountPct": null,
+          "stock": "promo",
+          "note": "Until 31 Jan 2027 · ฿300 off when paying with ShopeePay (minimum per receipt ฿1,000 on Facebook, ฿1,300 on Instagram) · extra off regular-priced items: Wpc. 15%, TYESO 20%, BISQUE 20%, HOBONICHI TECHO 10%, OMCC 30% · posted 9 Dec 2026, first listed here 18 Dec",
+          "badge": null,
+          "url": "https://www.instagram.com/loftbangkok/p/Dgua9wPkr_7/",
+          "image": "img/loft/loft-shopeepay.jpg",
+          "imageSource": "LOFT Instagram carousel slide, saved locally",
+          "imageMissing": false
         }
       ],
       "notes": [
-        "Loft website banners/events, product JSON, Facebook and Instagram showed no new promotion of Loft's own (checked 17 Dec morning)."
+        "Loft website banners/events, product JSON, Facebook and Instagram showed no new promotion of Loft's own (checked 18 Dec morning)."
       ]
     },
     {
       "id": "auctions",
       "title": "Government auctions (AMLO, ONCB, Customs)",
       "kind": "auction",
-      "summary": "No new luxury-lot auction announced. ONCB Region 1 sale is today, 17 Dec. Next: ONCB Region 4 Khon Kaen on 18 Dec, then Suvarnabhumi Customs (Rolex Daytona from ฿1.28M) and AMLO car sale 23/2569 (McLaren 765LT from ฿25M) on 22 Dec.",
+      "summary": "No new luxury-lot auction announced. ONCB Region 1 sale was yesterday, 17 Dec. Next: Suvarnabhumi Customs (Rolex Daytona from ฿1.28M) and AMLO car sale 23/2569 (McLaren 765LT from ฿25M) on 22 Dec. AMLO 23/2569 viewing at Srinakarin is today, 18 Dec, 09:30–15:30.",
       "fullListUrl": "https://cursor.com/canvas/store-7c438478-dc5a-48d7-9a8c-782355bbfd58/357dd025-2e86-4272-b1e6-0643ee49633d",
       "fullListLabel": "Full lot lists with photos (auction page)",
       "sources": [
@@ -530,8 +595,8 @@
           "place": "ONCB Region 1 office, Pathum Thani",
           "lots": "65 listed, 2 cancelled",
           "url": "https://www.oncb.go.th/auction/2501",
-          "status": "upcoming",
-          "note": "Sale day is today, 17 Dec, from 10:00"
+          "status": "past",
+          "note": "Sale held Thu 17 Dec 2026"
         },
         {
           "id": "customs-svb",
@@ -549,7 +614,7 @@
           "agency": "AMLO",
           "name": "AMLO auction 23/2569",
           "saleDates": "22–24 Dec 2026, from 10:00 (lots 1–65 on 22 Dec · 66–130 on 23 Dec · 131–215 on 24 Dec)",
-          "viewing": "Lat Phrao 71: Thu 17 Dec · Srinakarin: Fri 18 Dec · both 09:30–15:30 (Bang Kruai 15 Dec, passed)",
+          "viewing": "Srinakarin: Fri 18 Dec, 09:30–15:30 (Lat Phrao 71 on 17 Dec and Bang Kruai on 15 Dec, passed)",
           "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
           "lots": "215 (182 vehicles)",
           "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20476",
@@ -871,7 +936,7 @@
         },
         {
           "id": "oncb",
-          "title": "ONCB Region 1 · 17 Dec",
+          "title": "ONCB Region 1 · 17 Dec · past",
           "items": [
             {
               "id": "oncb-23",
