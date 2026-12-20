@@ -21,7 +21,7 @@ The page renders from `data/deals.json`. A daily update only touches JSON (plus 
    `gh api repos/piyaster11/deal-hunter/contents/data/deals.json -H "Accept: application/vnd.github.raw" > deals_prev.json`
    (or the connector's get file contents). Note `updatedDate` of that file, call it `PREV_DATE`.
 
-2. **Check the live stores** for each section (PS5, Apple Watch, Club 21, Trading cards, Loft, Government auctions, Second-Hand Market). Record real prices, was-prices, stock and image URLs from the live pages. Useful feeds:
+2. **Check the live stores** for each section (PS5, Apple Watch & iPhone 16+, Club 21, Trading cards, Loft, Government auctions, Second-Hand Market). Record real prices, was-prices, stock and image URLs from the live pages. Useful feeds:
    - Club 21: `https://th.club21.com/collections/promotion-end-of-season-sale/products.json?limit=250&page=N` (gives price, compare_at_price, availability per size, image `src`).
    - Kidz and Kai / Sony Store: `<product url>.js` (Shopify).
    - Toys"R"Us: JSON-LD `offers.price` / `availability` and og:image on the product page.
@@ -80,29 +80,44 @@ The page renders from `data/deals.json`. A daily update only touches JSON (plus 
 ```
 
 
-## Second-Hand Market (7th section, added 20 Dec 2026)
+## Apple Watch & iPhone 16+ (section id `apple-watch`, retitled 20 Dec 2026)
+
+On 20 Dec 2026 Piya added iPhone 16 and newer to the Apple Watch section. Keep the section id `apple-watch` and the title **"Apple Watch & iPhone 16+"**. Keep the existing Apple Watch items and 4–6 iPhone 16+ items (ids start with `iph-`, same product-item fields as Apple Watch items).
+
+1. Check authorized Thai stores for in-stock iPhone 16 and newer: iPhone 16 / 16e / 16 Plus, 17 / 17e / 17 Pro / 17 Pro Max, iPhone Air, iPhone 18 Pro / 18 Pro Max, iPhone Duo.
+   - Advice iStore: `https://www.istore.co.th/product/iphone` (headless Chrome; lists models with prices and "สินค้าหมด" = out of stock). Product pages `/productdetails/iphone/...` have JSON-LD `availability` and og:image (`img.advice.co.th` images can be downloaded with curl; save locally).
+   - iStudio by SPVi: `https://www.istudiobyspvi.com/en/products/<handle>.js` (Shopify; price and compare_at_price in satang, `available`). All products: `/en/products.json?limit=250&page=N`.
+   - Studio7: product pages `https://www.studio7thailand.com/en/p/...` (headless Chrome; JSON-LD `availability`, "Out of stock" text). List: `/en/view-all/apple-iphone-series`.
+   - Lazada Apple Flagship: `https://www.lazada.co.th/apple/?q=Apple%20iPhone%2017&from=wangpu&langFlag=th&pageTypeId=2` and product pages `/products/pdp-i<id>.html` (headless Chrome). Check "สินค้าใกล้หมด" = low stock.
+   - BaNANA (`bnn.in.th`) iPhone list URLs tried on 20 Dec returned 404; use the others.
+2. Pick the lowest verified in-stock price per model; mention cheaper out-of-stock prices in `note`.
+3. Save each iPhone image to `img/iphone/` and use the repo-relative path.
+
+## Second-Hand Market (7th section, added 20 Dec 2026; Thai sources only since 20 Dec 2026)
+
+**Thai sources only, prices in THB.** On 20 Dec 2026 Piya asked to use Thai sources, so the Mercari JP listings and all Japan sources were removed.
 
 Refresh it in the daily run together with the other sections (or leave yesterday's listings if a source fails, and say so in its `summary`). Schema: see "Section (second-hand kind)" in `data/SCHEMA.md`.
 
-1. Re-open every listing already in the section. Keep it if the page is still live and not sold; update the price if it changed; remove it if it is sold, ended or 404.
-2. Top up each sub-category to about 3 listings with new verified finds (2–3 per sub-category, about 8–12+ total). Open each listing page itself; never take a price only from a search snippet.
+1. Re-open every listing already in the section. Keep it if the page is still live and not sold or reserved; update the price if it changed; remove it if it is sold, reserved, ended or 404.
+2. Top up each sub-category to about 3 listings with new verified finds from Thai sources (Luxury can hold more, about 10). Open each listing page itself; never take a price only from a search snippet.
 3. Save each listing photo to `img/second-hand/` and check with `file` that it is a real JPEG/PNG/WebP, not HTML.
-4. Japan prices: record `priceJpy` and the baht amount Mercari shows next to it (`price`), and label it as approximate.
 
-Sources checked on 20 Dec 2026:
+Thai sources checked on 20 Dec 2026:
 
-| Source | Result | How to read it |
-|---|---|---|
-| Mercari JP (`jp.mercari.com/search?keyword=...&status=on_sale`, item pages `/item/m...`) | Works | Needs headless Chrome (JS). Shows ¥ and a converted ฿ on item pages. Photos at `static.mercdn.net/item/detail/orig/photos/<id>_1.jpg` |
-| Brandname Exchange (`brandnameexchange.net/products`, **not** brandnameexchange.com, which is a domain-for-sale page) | Works | Plain `curl` HTML. Regular price, member price, condition, accessories on each `/product/...` page; photos are WebP on `cdn.brandnameexchange.net` |
-| Expert Watch marketplace (`2.expert-watch.com/brand/Rolex`, `/product/<id>`) | Works | Needs headless Chrome. Dealer listings with availability. Skip listings titled "Super Perfect" (replica wording) |
-| TaladROD (`taladrod.com/w40/isch/schc.aspx?fno:scr` = rare cars, `?fno:all`; detail `w40/icar/cardet.aspx?cid=<id>`) | Works | Needs headless Chrome; the listing JSON is embedded in the rendered page. og:image is the car photo |
-| SASOM (`sasom.co.th`) | Works, but mixed | Headless Chrome. Mostly new/sealed sneakers, cards and bags with "starting from" prices, so only use listings clearly marked used |
-| Yahoo! Auctions JP (`auctions.yahoo.co.jp/search/search?p=...`) | Works | Headless Chrome. Mostly live auctions whose price changes until the end; prefer 即決 (buy-now) listings |
-| ZenMarket (`zenmarket.jp/en/yahoo.aspx?q=...`) | Partly | Search page loads (shows THB) but its search ignored the keyword "PS5"; item pages returned 403 to curl |
-| Buyee (`buyee.jp`) | Blocked | Search pages returned HTTP 202 with an empty body; item pages 403 |
-| Kaidee (`kaidee.com`) | Blocked | Bot check page: "เรายืนยันตัวตนของคุณไม่ได้" (verification failed) |
-| Carousell Thailand (`carousell.co.th`) | Unreachable | TLS connection dropped from the box; WebFetch got HTTP 500 |
-| Bagnifique | Unreachable | TLS connection dropped from the box; WebFetch got HTTP 500 |
-| One2Car (`one2car.com`) | Blocked | HTTP 403 Cloudflare security check |
-| SF Brandname (`sfbrandname.com`) | Empty | Pages load but the product grid is empty, even in headless Chrome |
+| Source | Sub-category | Result | How to read it |
+|---|---|---|---|
+| Houk & Bank (`houkandbank.com`, Shopify) | Tech & Gaming | Works | Used collections `collections/apple-watch-มือสอง`, `collections/iphone-มือสอง`; product JSON at `/products/<handle>.js` (price, `available`, images, condition/battery in the description) |
+| Komehyo Thailand (`komehyo.co.th/th/`) | Luxury | Works | WooCommerce Store API `https://www.komehyo.co.th/wp-json/wc/store/v1/products?per_page=100&page=N&orderby=date&order=desc` (prices in satang, `is_in_stock`, image `src`). Product pages `/th/product/<sku>-<slug>/` show branch (สาขา), ref (รหัสรุ่น), rank (สภาพสินค้า S/A/AB/B/C). Skip items that say "Sorry, this item has been reserved." |
+| Brandname Exchange (`brandnameexchange.net/products`, **not** brandnameexchange.com, which is a domain-for-sale page) | Luxury | Works | Plain `curl` HTML. Regular price, member price, condition, accessories on each `/product/...` page; photos are WebP on `cdn.brandnameexchange.net` |
+| Expert Watch marketplace (`2.expert-watch.com/brand/Rolex`, `/product/<id>`) | Luxury | Works | Needs headless Chrome. Dealer listings with availability. Skip listings titled "Super Perfect" (replica wording) |
+| Kira Cards, Phuket (`kira-cards.com/en/graded-cards`, `/en/pokemon?type=single`) | Trading Cards | Works | Plain `curl`. PSA-graded slabs and single cards in THB, "Only 1 left" stock text; card/slab images under `/Cards/Pokemon/` |
+| TaladROD (`taladrod.com/w40/isch/schc.aspx?fno:scr` = rare cars, `?fno:all`; detail `w40/icar/cardet.aspx?cid=<id>`) | Cars & Collectibles | Works | Needs headless Chrome; the listing JSON is embedded in the rendered page. og:image is the car photo |
+| SASOM (`sasom.co.th`) | Luxury / Trading Cards | Works, but mixed | Headless Chrome. Mostly new/sealed sneakers, cards and bags with "starting from" prices, so only use listings clearly marked used |
+| WARRET (`warret.com/category/ps5`) | Tech & Gaming | Auctions only | Thai auction site; prices are current bids that change until the end, so not used for fixed-price listings |
+| Kaidee (`kaidee.com`) | – | Blocked | Bot check page: "เรายืนยันตัวตนของคุณไม่ได้" (verification failed) |
+| Carousell Thailand (`carousell.co.th`) | – | Unreachable | TLS connection dropped from the box; WebFetch got HTTP 500 |
+| Bagnifique | – | Unreachable | TLS connection dropped from the box; WebFetch got HTTP 500 |
+| One2Car (`one2car.com`) | – | Blocked | HTTP 403 Cloudflare security check |
+| SF Brandname (`sfbrandname.com`) | – | Empty | Pages load but the product grid is empty, even in headless Chrome |
+| Swopmart | – | Gone | Redirects to a domain-sale page |

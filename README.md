@@ -1,6 +1,6 @@
 # Deal Hunter dashboard
 
-Daily Thailand deal dashboard for Piya: PS5, Apple Watch, Club 21 End of Season Sale, trading cards (Toys"R"Us and Kidz and Kai), Loft Bangkok, Thai government auctions (AMLO, ONCB, Customs) and a Second-Hand Market (used tech and gaming, luxury watches and bags, trading cards, cars and collectibles). Prices in THB.
+Daily Thailand deal dashboard for Piya: PS5, Apple Watch & iPhone 16+, Club 21 End of Season Sale, trading cards (Toys"R"Us and Kidz and Kai), Loft Bangkok, Thai government auctions (AMLO, ONCB, Customs) and a Second-Hand Market (used tech and gaming, luxury watches and bags, trading cards, cars and collectibles). Prices in THB.
 
 Live: https://piyaster11.github.io/deal-hunter/
 

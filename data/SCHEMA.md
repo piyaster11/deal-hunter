@@ -18,7 +18,7 @@ Never invent a price, stock state or image. If a value can't be verified, leave 
 | `timezone` | string | `"Asia/Bangkok"` |
 | `currency` | string | `"THB"` |
 | `history` | object | `{"dir": "data/history", "keepDays": 14}` |
-| `sections` | array | These 7 sections, in this order: `ps5`, `apple-watch`, `club21`, `trading-cards`, `loft`, `auctions`, `second-hand` (Second-Hand Market, added 20 Dec 2026) |
+| `sections` | array | These 7 sections, in this order: `ps5`, `apple-watch`, `club21`, `trading-cards`, `loft`, `auctions`, `second-hand` (Second-Hand Market, added 20 Dec 2026). The `apple-watch` section is titled **"Apple Watch & iPhone 16+"** (retitled 20 Dec 2026; id unchanged) |
 
 ## Section (product / promo kinds)
 
@@ -29,7 +29,7 @@ Never invent a price, stock state or image. If a value can't be verified, leave 
 | `kind` | string | `"product"` (or `"promo"` for Loft, rendered the same way) |
 | `summary` | string | One-line status shown under the heading |
 | `sources` | array | `[{"label": "...", "url": "https://..."}]`, shown as "Sources:" links |
-| `items` | array | Product cards |
+| `items` | array | Product cards. In `apple-watch` ("Apple Watch & iPhone 16+"): the Apple Watch items (ids `aw-...`) plus 4–6 iPhone 16 and newer items (ids `iph-<store>-<model>-<storage>`, added 20 Dec 2026) |
 | `notes` | array of strings | Optional small notes under the grid |
 
 ### Product item
@@ -94,6 +94,8 @@ Set `"status": "past"` once the sale is over (the card is greyed out), and remov
 
 ## Section (second-hand kind, id `second-hand`, title "Second-Hand Market")
 
+Thai sources only, prices in THB (since 20 Dec 2026, at Piya's request).
+
 Added 20 Dec 2026 at Piya's request. Same `id`, `title`, `summary`, `sources`, `items`, `notes` as a product section, plus:
 
 | Field | Type | Meaning |
@@ -106,18 +108,15 @@ Added 20 Dec 2026 at Piya's request. Same `id`, `title`, `summary`, `sources`, `
 
 | Field | Type | Meaning |
 |---|---|---|
-| `id` | string | Stable id, `sh-<source>-<short name>-<listing id>`, e.g. `"sh-mercari-ps5-m37951866838"`, `"sh-taladrod-bmw-m6-2936588"` |
+| `id` | string | Stable id, `sh-<source>-<short name>-<listing id>`, e.g. `"sh-komehyo-rolex-gmt-116710blnr"`, `"sh-taladrod-bmw-m6-2936588"` |
 | `category` | string | One of `tech`, `luxury`, `cards`, `cars` |
-| `name` | string | Listing title in English (translate Japanese/Thai titles; keep model numbers) |
-| `store` | string | Source name shown on the card: `"Mercari JP"`, `"Brandname Exchange"`, `"Expert Watch marketplace"`, `"TaladROD"`, ... |
-| `price` | number | Price in THB, integer. For Japan listings this is the baht amount shown on the listing, rounded to the nearest baht |
-| `priceJpy` | number | Japan listings only: the yen price. When present the card shows "฿X ¥Y approx." and "¥Y ≈ ฿X (approx., converted by Mercari)" |
-| `priceThbApprox` | number | Japan listings only: same as `price` |
-| `priceNote` | string | Japan listings only: text with the yen price, the exact converted baht and the rate time |
+| `name` | string | Listing title in English (translate Thai titles; keep model numbers) |
+| `store` | string | Thai source name shown on the card: `"Houk & Bank"`, `"Komehyo Thailand"`, `"Brandname Exchange"`, `"Expert Watch marketplace"`, `"Kira Cards"`, `"TaladROD"` |
+| `price` | number | Price in THB, integer |
 | `memberPrice` | number | Optional. Brandname Exchange member price; shown as "member ฿X" next to the regular price |
 | `condition` | string | Condition and notes: used/like new, battery %, box/papers, graded (PSA 10), year, mileage |
 | `note` | string | Optional extra line (normally omitted; put everything in `condition`) |
-| `stock` | string | `"in_stock"` while the listing is live. Remove sold listings (Mercari shows 売り切れ, Expert Watch shows availability, BNE/TaladROD pages disappear or say sold) |
+| `stock` | string | `"in_stock"` while the listing is live. Remove sold listings (Expert Watch shows availability, BNE/TaladROD pages disappear or say sold, Komehyo shows "reserved" or out of stock, Shopify shops show `available: false`) |
 | `url` | string | The exact verified listing page |
 | `image` | string | **Repo-relative** path `img/second-hand/<category>-<source>-<name>.jpg`. Always save the listing photo locally (convert WebP to JPEG, max side 1000 px) so there are no hotlink failures |
 | `imageSource` | string | Optional note, e.g. which listing photo was used |
@@ -130,19 +129,16 @@ Example:
 
 ~~~json
 {
-  "id": "sh-mercari-ps5-m37951866838",
-  "category": "tech",
-  "name": "PlayStation 5 Disc Edition (CFI-1000A01), multi-language, complete with box",
-  "store": "Mercari JP",
-  "price": 15708,
-  "priceJpy": 69900,
-  "priceThbApprox": 15708,
-  "priceNote": "¥69,900 · approx. ฿15,707.93 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
-  "condition": "Used, like new (未使用に近い) · tested working · controller, stand, all cables and box",
+  "id": "sh-komehyo-rolex-gmt-116710blnr",
+  "category": "luxury",
+  "name": "ROLEX GMT-Master II 40mm, ref. 116710BLNR (Batman)",
+  "store": "Komehyo Thailand",
+  "price": 480000,
+  "condition": "Pre-owned, Rank A (like new) · Komehyo Central Pinklao branch · accessories not listed",
   "stock": "in_stock",
-  "url": "https://jp.mercari.com/item/m37951866838",
-  "image": "img/second-hand/tech-mercari-ps5-m37951866838.jpg",
+  "url": "https://www.komehyo.co.th/th/product/2600083657047-rolex-gmt-master-ii-40mm/",
+  "image": "img/second-hand/lux-komehyo-rolex-gmt-116710blnr.jpg",
   "imageMissing": false,
-  "verifiedAt": "2026-12-20T09:35:00+07:00"
+  "verifiedAt": "2026-12-20T10:20:00+07:00"
 }
 ~~~

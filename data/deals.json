@@ -107,9 +107,9 @@
     },
     {
       "id": "apple-watch",
-      "title": "Apple Watch",
+      "title": "Apple Watch & iPhone 16+",
       "kind": "product",
-      "summary": "Lowest checked unchanged: SE 3 GPS 40mm ฿7,290 LazFlash at Lazada Apple Flagship (Midnight; a second Lazada SE 3 listing also has Starlight 40mm at ฿7,290), Advice iStore ฿7,400. Ultra 4 Alpine Loop Medium ฿27,590 LazFlash at Lazada Apple Flagship. Ultra 4 Ocean Band went up to ฿29,800 at Lazada, Studio7 and BaNANA. Series 12 unchanged: GPS 42mm ฿12,320, GPS 46mm ฿14,320, Cellular 42mm ฿16,320 at Advice iStore.",
+      "summary": "Lowest checked unchanged: SE 3 GPS 40mm ฿7,290 LazFlash at Lazada Apple Flagship (Midnight; a second Lazada SE 3 listing also has Starlight 40mm at ฿7,290), Advice iStore ฿7,400. Ultra 4 Alpine Loop Medium ฿27,590 LazFlash at Lazada Apple Flagship. Ultra 4 Ocean Band went up to ฿29,800 at Lazada, Studio7 and BaNANA. Series 12 unchanged: GPS 42mm ฿12,320, GPS 46mm ฿14,320, Cellular 42mm ฿16,320 at Advice iStore. iPhone 16 and newer (added 20 Dec, checked about 10:05–10:20 AM Bangkok time): iPhone 16 128GB ฿30,000 and iPhone 17 256GB ฿33,990 at Advice iStore; iPhone 17 Pro 256GB ฿39,980 and iPhone 17 Pro Max 256GB ฿44,980 at iStudio by SPVi; iPhone 18 Pro 256GB ฿47,700 at Advice iStore; iPhone 18 Pro Max 256GB ฿51,900 at iStudio by SPVi. iPhone 17 Pro, 17 Pro Max and iPhone Air were out of stock at Advice iStore; iPhone Air and 16e were out of stock at Studio7.",
       "sources": [
         {
           "label": "Lazada Apple Flagship – SE 3",
@@ -122,6 +122,18 @@
         {
           "label": "Advice iStore",
           "url": "https://www.istore.co.th/"
+        },
+        {
+          "label": "Advice iStore – iPhone",
+          "url": "https://www.istore.co.th/product/iphone"
+        },
+        {
+          "label": "iStudio by SPVi – iPhone",
+          "url": "https://www.istudiobyspvi.com/en/pages/view-all-iphone"
+        },
+        {
+          "label": "Studio7 – iPhone",
+          "url": "https://www.studio7thailand.com/en/view-all/apple-iphone-series"
         }
       ],
       "items": [
@@ -260,11 +272,102 @@
           "imageSource": "Advice iStore og:image (hotlinked)",
           "imageMissing": false,
           "imageFallback": "img/apple-watch/ultra4-natural.jpg"
+        },
+        {
+          "id": "iph-istore-16-128",
+          "name": "Apple iPhone 16 128GB, Pink (MYEA3ZP/A)",
+          "store": "Advice iStore",
+          "price": 30000,
+          "wasPrice": 30900,
+          "discountPct": 3,
+          "stock": "in_stock",
+          "note": "In stock · lowest checked for iPhone 16 · free film (฿290) with QR on receipt · Studio7 iPhone 16 128GB Ultramarine ฿30,900, in stock",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/iphone/iphone-16/iphone-16/apple-iphone-16-128gb-pink-myea3zp-a-",
+          "image": "img/iphone/istore-iphone16-128-pink.jpg",
+          "imageSource": "Advice iStore product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-istore-17-256",
+          "name": "Apple iPhone 17 256GB, White (MG6K4ZP/A)",
+          "store": "Advice iStore",
+          "price": 33990,
+          "wasPrice": 34900,
+          "discountPct": 3,
+          "stock": "in_stock",
+          "note": "In stock · lowest checked for iPhone 17 · Studio7 (Lavender) and iStudio by SPVi (Mist Blue) ฿34,900",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/iphone/iphone-17/iphone-17/apple-iphone-17-256gb-white-mg6k4zp-a-",
+          "image": "img/iphone/istore-iphone17-256-white.jpg",
+          "imageSource": "Advice iStore product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-spvi-17pro-256",
+          "name": "Apple iPhone 17 Pro 256GB, Cosmic Orange",
+          "store": "iStudio by SPVi",
+          "price": 39980,
+          "wasPrice": 43900,
+          "discountPct": 9,
+          "stock": "in_stock",
+          "note": "In stock · ฿3,920 off · Studio7 and Lazada Apple Flagship also ฿39,980 · Advice iStore ฿38,990 but out of stock",
+          "badge": null,
+          "url": "https://www.istudiobyspvi.com/en/products/iphone-17-pro-mg8h4zp-a",
+          "image": "img/iphone/spvi-iphone17pro-256-cosmic-orange.jpg",
+          "imageSource": "iStudio by SPVi product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-spvi-17promax-256",
+          "name": "Apple iPhone 17 Pro Max 256GB, Cosmic Orange",
+          "store": "iStudio by SPVi",
+          "price": 44980,
+          "wasPrice": 48900,
+          "discountPct": 8,
+          "stock": "in_stock",
+          "note": "In stock · ฿3,920 off · Advice iStore ฿44,090 but out of stock · Lazada Apple Flagship ฿44,815",
+          "badge": null,
+          "url": "https://www.istudiobyspvi.com/en/products/iphone-17-pro-mfyn4zp-a",
+          "image": "img/iphone/spvi-iphone17promax-256-cosmic-orange.jpg",
+          "imageSource": "iStudio by SPVi product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-istore-18pro-256",
+          "name": "Apple iPhone 18 Pro 256GB, Black (MJRP4ZP/A)",
+          "store": "Advice iStore",
+          "price": 47700,
+          "wasPrice": 48900,
+          "discountPct": 2,
+          "stock": "in_stock",
+          "note": "In stock · lowest checked for iPhone 18 Pro · free gifts worth ฿1,170 · iStudio by SPVi ฿47,900, Studio7 ฿48,900",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/iphone/iphone-18/iphone-18-pro/apple-iphone-18-pro-256gb-black-mjrp4zp-a-",
+          "image": "img/iphone/istore-iphone18pro-256-black.jpg",
+          "imageSource": "Advice iStore product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-spvi-18promax-256",
+          "name": "Apple iPhone 18 Pro Max 256GB, Black",
+          "store": "iStudio by SPVi",
+          "price": 51900,
+          "wasPrice": 52900,
+          "discountPct": 2,
+          "stock": "in_stock",
+          "note": "In stock · ฿1,000 off · lowest checked for iPhone 18 Pro Max",
+          "badge": null,
+          "url": "https://www.istudiobyspvi.com/en/products/iphone-18-pro-mjxn4zp-a",
+          "image": "img/iphone/spvi-iphone18promax-256-black.jpg",
+          "imageSource": "iStudio by SPVi product image, saved locally",
+          "imageMissing": false
         }
       ],
       "notes": [
         "LazFlash prices are time-limited flash-sale prices; check the live page before buying.",
-        "Shopee needs a login, so it wasn't checked."
+        "Shopee needs a login, so it wasn't checked.",
+        "iPhone 16 and newer models sold in Thailand in Dec 2026: iPhone 16, 16e, 16 Plus, 17, 17e, 17 Pro, 17 Pro Max, iPhone Air, iPhone 18 Pro, 18 Pro Max and iPhone Duo. iPhone items carry ids starting with iph-."
       ]
     },
     {
@@ -1053,8 +1156,8 @@
       "id": "second-hand",
       "title": "Second-Hand Market",
       "kind": "secondhand",
-      "checkedAt": "2026-12-20T09:35:00+07:00",
-      "summary": "15 live second-hand listings checked Sun 20 Dec, about 9:35 AM Bangkok time: used PS5 and Apple Watch Ultra 3 from Japan, pre-owned Chanel and Dior bags and Rolex watches from Bangkok resale shops, PSA-graded Pokémon and F1 cards, and collectible cars on TaladROD. Japan prices are in yen with an approximate baht conversion; proxy and shipping fees are extra.",
+      "checkedAt": "2026-12-20T10:20:00+07:00",
+      "summary": "19 live second-hand listings from Thai sources only, checked Sun 20 Dec, about 10:20 AM Bangkok time: used Apple Watch Ultra 2/3 and iPhone 17 Pro Max from Houk & Bank; pre-owned Chanel and Dior bags and Rolex watches from Brandname Exchange and Expert Watch, plus Rolex, Omega, Cartier and Louis Vuitton from Komehyo Thailand; PSA 10 Pokémon slabs from Kira Cards (Phuket); and collectible cars on TaladROD. All prices are in Thai baht.",
       "categories": [
         {
           "id": "tech",
@@ -1075,8 +1178,16 @@
       ],
       "sources": [
         {
-          "label": "Mercari JP",
-          "url": "https://jp.mercari.com/"
+          "label": "Houk & Bank – used Apple Watch",
+          "url": "https://houkandbank.com/collections/apple-watch-%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87"
+        },
+        {
+          "label": "Houk & Bank – used iPhone",
+          "url": "https://houkandbank.com/collections/iphone-%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87"
+        },
+        {
+          "label": "Komehyo Thailand",
+          "url": "https://www.komehyo.co.th/th/product-list/"
         },
         {
           "label": "Brandname Exchange",
@@ -1087,67 +1198,56 @@
           "url": "https://2.expert-watch.com/brand/Rolex"
         },
         {
+          "label": "Kira Cards – graded cards",
+          "url": "https://www.kira-cards.com/en/graded-cards"
+        },
+        {
           "label": "TaladROD rare cars",
           "url": "https://www.taladrod.com/w40/isch/schc.aspx?fno:scr"
-        },
-        {
-          "label": "SASOM",
-          "url": "https://sasom.co.th/"
-        },
-        {
-          "label": "Yahoo! Auctions JP",
-          "url": "https://auctions.yahoo.co.jp/"
         }
       ],
       "items": [
         {
-          "id": "sh-mercari-ps5-m37951866838",
+          "id": "sh-houkandbank-aw-ultra3",
           "category": "tech",
-          "name": "PlayStation 5 Disc Edition (CFI-1000A01), multi-language, complete with box",
-          "store": "Mercari JP",
-          "price": 15708,
-          "priceJpy": 69900,
-          "priceThbApprox": 15708,
-          "priceNote": "¥69,900 · approx. ฿15,707.93 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
-          "condition": "Used, like new (未使用に近い) · tested working · controller, stand, all cables and box",
+          "name": "Used Apple Watch Ultra 3 GPS + Cellular 49mm",
+          "store": "Houk & Bank",
+          "price": 16900,
+          "condition": "Used, good condition, works normally · shop warranty 3 months from receipt · Black or Gray",
           "stock": "in_stock",
-          "url": "https://jp.mercari.com/item/m37951866838",
-          "image": "img/second-hand/tech-mercari-ps5-m37951866838.jpg",
+          "url": "https://houkandbank.com/products/used-apple-watch-ultra-3",
+          "image": "img/second-hand/tech-houkandbank-aw-ultra3.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-20T09:35:00+07:00"
+          "verifiedAt": "2026-12-20T10:20:00+07:00",
+          "imageSource": "Houk & Bank product image (Apple product render)"
         },
         {
-          "id": "sh-mercari-aw-ultra3-m91774993650",
+          "id": "sh-houkandbank-aw-ultra2",
           "category": "tech",
-          "name": "Apple Watch Ultra 3 GPS + Cellular 49mm, Natural Titanium, with AppleCare+",
-          "store": "Mercari JP",
-          "price": 20899,
-          "priceJpy": 93000,
-          "priceThbApprox": 20899,
-          "priceNote": "¥93,000 · approx. ฿20,898.96 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
-          "condition": "Used, no noticeable scratches · battery 100% · box, Bright Blue Trail Loop, charger, manual · AppleCare+ until 10 Jan 2027",
+          "name": "Used Apple Watch Ultra 2 GPS + Cellular 49mm",
+          "store": "Houk & Bank",
+          "price": 11500,
+          "condition": "Used (listed in the shop's used Apple Watch collection) · Black or Gray",
           "stock": "in_stock",
-          "url": "https://jp.mercari.com/item/m91774993650",
-          "image": "img/second-hand/tech-mercari-aw-ultra3-m91774993650.jpg",
-          "imageSource": "Listing photo 3 (photo 1 shows the box)",
+          "url": "https://houkandbank.com/products/used-apple-watch-ultra-2",
+          "image": "img/second-hand/tech-houkandbank-aw-ultra2.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-20T09:35:00+07:00"
+          "verifiedAt": "2026-12-20T10:20:00+07:00",
+          "imageSource": "Houk & Bank product image (Apple product render)"
         },
         {
-          "id": "sh-mercari-aw-ultra3-m59549358335",
+          "id": "sh-houkandbank-iphone17promax-256",
           "category": "tech",
-          "name": "Apple Watch Ultra 3 GPS + Cellular 49mm, Black Titanium",
-          "store": "Mercari JP",
-          "price": 18652,
-          "priceJpy": 83000,
-          "priceThbApprox": 18652,
-          "priceNote": "¥83,000 · approx. ฿18,651.77 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
-          "condition": "Used, some visible scratches on case edges · battery 100% · box only, no band or charger",
+          "name": "Used iPhone 17 Pro Max 256GB, Cosmic Orange",
+          "store": "Houk & Bank",
+          "price": 34900,
+          "condition": "Used, good condition · battery health 91% · body has marks from use · phone and third-party charging cable · shop warranty 3 months",
           "stock": "in_stock",
-          "url": "https://jp.mercari.com/item/m59549358335",
-          "image": "img/second-hand/tech-mercari-aw-ultra3-m59549358335.jpg",
+          "url": "https://houkandbank.com/products/used-iphone-17-pro-max-256gb-cosmic-orange-%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2-19",
+          "image": "img/second-hand/tech-houkandbank-iphone17promax.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-20T09:35:00+07:00"
+          "verifiedAt": "2026-12-20T10:20:00+07:00",
+          "imageSource": "Photo of the actual phone on the Houk & Bank product page"
         },
         {
           "id": "sh-bne-chanel-boy-be2612149",
@@ -1231,52 +1331,95 @@
           "verifiedAt": "2026-12-20T09:35:00+07:00"
         },
         {
-          "id": "sh-mercari-psa10-charizard-m67568853692",
-          "category": "cards",
-          "name": "Pokémon Charizard ex SAR 185/165 (Pokémon Card 151), PSA 10",
-          "store": "Mercari JP",
-          "price": 2921,
-          "priceJpy": 13000,
-          "priceThbApprox": 2921,
-          "priceNote": "¥13,000 · approx. ฿2,921.36 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
-          "condition": "PSA GEM MT 10 slab · seller lists it as new/unused",
+          "id": "sh-komehyo-rolex-gmt-116710blnr",
+          "category": "luxury",
+          "name": "ROLEX GMT-Master II 40mm, ref. 116710BLNR (Batman)",
+          "store": "Komehyo Thailand",
+          "price": 480000,
+          "condition": "Pre-owned, Rank A (like new) · Komehyo Central Pinklao branch · accessories not listed",
           "stock": "in_stock",
-          "url": "https://jp.mercari.com/item/m67568853692",
-          "image": "img/second-hand/cards-mercari-psa10-charizard-m67568853692.jpg",
+          "url": "https://www.komehyo.co.th/th/product/2600083657047-rolex-gmt-master-ii-40mm/",
+          "image": "img/second-hand/lux-komehyo-rolex-gmt-116710blnr.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-20T09:35:00+07:00"
+          "verifiedAt": "2026-12-20T10:20:00+07:00"
         },
         {
-          "id": "sh-mercari-psa10-charizard30th-m36153531755",
-          "category": "cards",
-          "name": "Pokémon Charizard M6a 137/103 (30th Celebration, Japanese), PSA 10",
-          "store": "Mercari JP",
-          "price": 9438,
-          "priceJpy": 42000,
-          "priceThbApprox": 9438,
-          "priceNote": "¥42,000 · approx. ฿9,438.24 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
-          "condition": "PSA GEM MT 10 slab · one-owner card submitted to PSA by the seller",
+          "id": "sh-komehyo-omega-speedmaster-pro",
+          "category": "luxury",
+          "name": "OMEGA Speedmaster Professional 42mm, ref. 311.30.42.30.01.006",
+          "store": "Komehyo Thailand",
+          "price": 180000,
+          "condition": "Pre-owned, Rank AB (hardly any signs of use) · hand-wound · Komehyo J-Park Sriracha branch · accessories not listed",
           "stock": "in_stock",
-          "url": "https://jp.mercari.com/item/m36153531755",
-          "image": "img/second-hand/cards-mercari-psa10-charizard30th-m36153531755.jpg",
+          "url": "https://www.komehyo.co.th/th/product/2600083658341-omega-speedmaster-pro-42mm/",
+          "image": "img/second-hand/lux-komehyo-omega-speedmaster-pro.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-20T09:35:00+07:00"
+          "verifiedAt": "2026-12-20T10:20:00+07:00"
         },
         {
-          "id": "sh-mercari-psa9-antonelli-m90799688464",
-          "category": "cards",
-          "name": "2025 Topps Chrome F1 Kimi Antonelli rookie, \"On the Move\" #185, PSA 9",
-          "store": "Mercari JP",
-          "price": 3146,
-          "priceJpy": 14000,
-          "priceThbApprox": 3146,
-          "priceNote": "¥14,000 · approx. ฿3,146.08 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
-          "condition": "PSA 9 slab · rookie card insert",
+          "id": "sh-komehyo-cartier-love-small-51",
+          "category": "luxury",
+          "name": "CARTIER Love ring, small model, size 51, ref. B4085800",
+          "store": "Komehyo Thailand",
+          "price": 170000,
+          "condition": "Pre-owned, Rank A (like new) · 18k rose gold with diamonds · Komehyo Central World branch",
           "stock": "in_stock",
-          "url": "https://jp.mercari.com/item/m90799688464",
-          "image": "img/second-hand/cards-mercari-psa9-antonelli-m90799688464.jpg",
+          "url": "https://www.komehyo.co.th/th/product/2600083655074-cartier-love-small-51/",
+          "image": "img/second-hand/lux-komehyo-cartier-love-small.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-20T09:35:00+07:00"
+          "verifiedAt": "2026-12-20T10:20:00+07:00"
+        },
+        {
+          "id": "sh-komehyo-lv-speedy30",
+          "category": "luxury",
+          "name": "LOUIS VUITTON Speedy 30, Monogram, ref. M41108",
+          "store": "Komehyo Thailand",
+          "price": 25000,
+          "condition": "Pre-owned, Rank AB (hardly any signs of use) · Komehyo Central Ladprao branch · accessories not listed",
+          "stock": "in_stock",
+          "url": "https://www.komehyo.co.th/th/product/2600083631368-louis-vuitton-speedy-30/",
+          "image": "img/second-hand/lux-komehyo-lv-speedy30.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T10:20:00+07:00"
+        },
+        {
+          "id": "sh-kiracards-psa10-altaria",
+          "category": "cards",
+          "name": "Pokémon Altaria AR 194/172 (S12a VSTAR Universe, Japanese), PSA 10",
+          "store": "Kira Cards",
+          "price": 1390,
+          "condition": "PSA 10 Gem Mint slab · only 1 left · Kira Cards, Patong, Phuket",
+          "stock": "in_stock",
+          "url": "https://www.kira-cards.com/en/product/pokemon-graded-altaria-s12a-194-172-psa10",
+          "image": "img/second-hand/cards-kiracards-psa10-altaria.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T10:20:00+07:00"
+        },
+        {
+          "id": "sh-kiracards-psa10-magneton",
+          "category": "cards",
+          "name": "Pokémon Magneton AR 112/106 (SV8 Super Electric Breaker, Japanese), PSA 10",
+          "store": "Kira Cards",
+          "price": 1690,
+          "condition": "PSA 10 Gem Mint slab · only 1 left · Kira Cards, Patong, Phuket",
+          "stock": "in_stock",
+          "url": "https://www.kira-cards.com/en/product/pokemon-graded-magneton-sv8-112-106-psa10",
+          "image": "img/second-hand/cards-kiracards-psa10-magneton.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T10:20:00+07:00"
+        },
+        {
+          "id": "sh-kiracards-psa10-blissey",
+          "category": "cards",
+          "name": "Pokémon Blissey Full Art 254 (VMAX Climax, Japanese), PSA 10",
+          "store": "Kira Cards",
+          "price": 2290,
+          "condition": "PSA 10 slab · only 1 left · Kira Cards, Patong, Phuket",
+          "stock": "in_stock",
+          "url": "https://www.kira-cards.com/en/product/pokemon-graded-blissey-vmax-climax-psa10",
+          "image": "img/second-hand/cards-kiracards-psa10-blissey.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T10:20:00+07:00"
         },
         {
           "id": "sh-taladrod-bmw-m6-2936588",
@@ -1319,9 +1462,11 @@
         }
       ],
       "notes": [
-        "Japan listings (Mercari JP) are in yen; the baht figure is Mercari's own conversion shown on the listing. Buying from Thailand goes through a proxy such as Buyee, which adds fees and international shipping.",
+        "Thai sources only, all prices in THB (Mercari JP and other Japan sources were removed on 20 Dec 2026 at Piya's request).",
         "Brandname Exchange shows a member price and a regular price; the card shows the regular price, with the member price in the note.",
+        "Komehyo Thailand grades items S/A/AB/B/C and lists the branch that holds each item; some items can be reserved by another buyer, so check the page before buying.",
         "Expert Watch is a marketplace where dealers list watches; check authenticity with the seller or at an Expert Watch branch before paying.",
+        "Kira Cards sells PSA-graded slabs and single cards priced in THB; graded slabs are collector items, not marked used.",
         "Second-hand listings can sell at any time, so confirm the listing is still available on the linked page."
       ]
     }
