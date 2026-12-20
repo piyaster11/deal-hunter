@@ -1048,6 +1048,282 @@
           ]
         }
       ]
+    },
+    {
+      "id": "second-hand",
+      "title": "Second-Hand Market",
+      "kind": "secondhand",
+      "checkedAt": "2026-12-20T09:35:00+07:00",
+      "summary": "15 live second-hand listings checked Sun 20 Dec, about 9:35 AM Bangkok time: used PS5 and Apple Watch Ultra 3 from Japan, pre-owned Chanel and Dior bags and Rolex watches from Bangkok resale shops, PSA-graded Pokémon and F1 cards, and collectible cars on TaladROD. Japan prices are in yen with an approximate baht conversion; proxy and shipping fees are extra.",
+      "categories": [
+        {
+          "id": "tech",
+          "label": "Tech & Gaming"
+        },
+        {
+          "id": "luxury",
+          "label": "Luxury"
+        },
+        {
+          "id": "cards",
+          "label": "Trading Cards"
+        },
+        {
+          "id": "cars",
+          "label": "Cars & Collectibles"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mercari JP",
+          "url": "https://jp.mercari.com/"
+        },
+        {
+          "label": "Brandname Exchange",
+          "url": "https://brandnameexchange.net/products"
+        },
+        {
+          "label": "Expert Watch marketplace",
+          "url": "https://2.expert-watch.com/brand/Rolex"
+        },
+        {
+          "label": "TaladROD rare cars",
+          "url": "https://www.taladrod.com/w40/isch/schc.aspx?fno:scr"
+        },
+        {
+          "label": "SASOM",
+          "url": "https://sasom.co.th/"
+        },
+        {
+          "label": "Yahoo! Auctions JP",
+          "url": "https://auctions.yahoo.co.jp/"
+        }
+      ],
+      "items": [
+        {
+          "id": "sh-mercari-ps5-m37951866838",
+          "category": "tech",
+          "name": "PlayStation 5 Disc Edition (CFI-1000A01), multi-language, complete with box",
+          "store": "Mercari JP",
+          "price": 15708,
+          "priceJpy": 69900,
+          "priceThbApprox": 15708,
+          "priceNote": "¥69,900 · approx. ฿15,707.93 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
+          "condition": "Used, like new (未使用に近い) · tested working · controller, stand, all cables and box",
+          "stock": "in_stock",
+          "url": "https://jp.mercari.com/item/m37951866838",
+          "image": "img/second-hand/tech-mercari-ps5-m37951866838.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-mercari-aw-ultra3-m91774993650",
+          "category": "tech",
+          "name": "Apple Watch Ultra 3 GPS + Cellular 49mm, Natural Titanium, with AppleCare+",
+          "store": "Mercari JP",
+          "price": 20899,
+          "priceJpy": 93000,
+          "priceThbApprox": 20899,
+          "priceNote": "¥93,000 · approx. ฿20,898.96 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
+          "condition": "Used, no noticeable scratches · battery 100% · box, Bright Blue Trail Loop, charger, manual · AppleCare+ until 10 Jan 2027",
+          "stock": "in_stock",
+          "url": "https://jp.mercari.com/item/m91774993650",
+          "image": "img/second-hand/tech-mercari-aw-ultra3-m91774993650.jpg",
+          "imageSource": "Listing photo 3 (photo 1 shows the box)",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-mercari-aw-ultra3-m59549358335",
+          "category": "tech",
+          "name": "Apple Watch Ultra 3 GPS + Cellular 49mm, Black Titanium",
+          "store": "Mercari JP",
+          "price": 18652,
+          "priceJpy": 83000,
+          "priceThbApprox": 18652,
+          "priceNote": "¥83,000 · approx. ฿18,651.77 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
+          "condition": "Used, some visible scratches on case edges · battery 100% · box only, no band or charger",
+          "stock": "in_stock",
+          "url": "https://jp.mercari.com/item/m59549358335",
+          "image": "img/second-hand/tech-mercari-aw-ultra3-m59549358335.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-bne-chanel-boy-be2612149",
+          "category": "luxury",
+          "name": "CHANEL Boy 10\" bag, black caviar, ruthenium hardware, 2018",
+          "store": "Brandname Exchange",
+          "price": 79999,
+          "memberPrice": 73999,
+          "condition": "Used, good condition · hologram card, care book, box, dust bag · note: slight back sag, nail marks inside",
+          "stock": "in_stock",
+          "url": "https://brandnameexchange.net/product/chanel-bag-2018-black-13",
+          "image": "img/second-hand/lux-bne-chanel-boy-be2612149.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-bne-chanel-vanity-be2612158",
+          "category": "luxury",
+          "name": "CHANEL Small Vanity Case top-handle bag, black patent, microchip, 2022",
+          "store": "Brandname Exchange",
+          "price": 59999,
+          "memberPrice": 49999,
+          "condition": "Used, very good condition · dust bag, copy of authentication · minor signs of use",
+          "stock": "in_stock",
+          "url": "https://brandnameexchange.net/product/chanel-bag-black-13",
+          "image": "img/second-hand/lux-bne-chanel-vanity-be2612158.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-bne-dior-ladydior-be2612171",
+          "category": "luxury",
+          "name": "DIOR Lady Dior D-Lite Medium, grey, 2023",
+          "store": "Brandname Exchange",
+          "price": 69999,
+          "memberPrice": 64999,
+          "condition": "Used, very good condition · strap, care book, care card, dust bag, copy of receipt · glue marks, colour darkened",
+          "stock": "in_stock",
+          "url": "https://brandnameexchange.net/product/dior-bag-2023-grey-1",
+          "image": "img/second-hand/lux-bne-dior-ladydior-be2612171.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-expertwatch-gmt-batman-126710blnr",
+          "category": "luxury",
+          "name": "Rolex GMT-Master II \"Batman\" 126710BLNR, Jubilee, 40mm, 2021",
+          "store": "Expert Watch marketplace",
+          "price": 579000,
+          "condition": "Used, like new, still with protective film · full set (original card and box)",
+          "stock": "in_stock",
+          "url": "https://2.expert-watch.com/product/6b23b86ffdd91217bcca78d5",
+          "image": "img/second-hand/lux-expertwatch-gmt-batman-126710blnr.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-expertwatch-explorer1-214270",
+          "category": "luxury",
+          "name": "Rolex Explorer I 39mm, ref. 214270, warranty card 12/2018",
+          "store": "Expert Watch marketplace",
+          "price": 258000,
+          "condition": "Used, like new · full set (box and card 12/2018) · discontinued 39mm size",
+          "stock": "in_stock",
+          "url": "https://2.expert-watch.com/product/6b2244b0fdd91217bcca7824",
+          "image": "img/second-hand/lux-expertwatch-explorer1-214270.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-expertwatch-sub-kermit-16610lv",
+          "category": "luxury",
+          "name": "Rolex Submariner Date \"Kermit\" 16610LV, green bezel, 2005–2006",
+          "store": "Expert Watch marketplace",
+          "price": 315000,
+          "condition": "Used, good, running well (Cal. 3135) · watch only, no box or papers",
+          "stock": "in_stock",
+          "url": "https://2.expert-watch.com/product/6b1fb8811e7a68d3c7cab23c",
+          "image": "img/second-hand/lux-expertwatch-submariner-kermit-16610lv.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-mercari-psa10-charizard-m67568853692",
+          "category": "cards",
+          "name": "Pokémon Charizard ex SAR 185/165 (Pokémon Card 151), PSA 10",
+          "store": "Mercari JP",
+          "price": 2921,
+          "priceJpy": 13000,
+          "priceThbApprox": 2921,
+          "priceNote": "¥13,000 · approx. ฿2,921.36 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
+          "condition": "PSA GEM MT 10 slab · seller lists it as new/unused",
+          "stock": "in_stock",
+          "url": "https://jp.mercari.com/item/m67568853692",
+          "image": "img/second-hand/cards-mercari-psa10-charizard-m67568853692.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-mercari-psa10-charizard30th-m36153531755",
+          "category": "cards",
+          "name": "Pokémon Charizard M6a 137/103 (30th Celebration, Japanese), PSA 10",
+          "store": "Mercari JP",
+          "price": 9438,
+          "priceJpy": 42000,
+          "priceThbApprox": 9438,
+          "priceNote": "¥42,000 · approx. ฿9,438.24 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
+          "condition": "PSA GEM MT 10 slab · one-owner card submitted to PSA by the seller",
+          "stock": "in_stock",
+          "url": "https://jp.mercari.com/item/m36153531755",
+          "image": "img/second-hand/cards-mercari-psa10-charizard30th-m36153531755.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-mercari-psa9-antonelli-m90799688464",
+          "category": "cards",
+          "name": "2025 Topps Chrome F1 Kimi Antonelli rookie, \"On the Move\" #185, PSA 9",
+          "store": "Mercari JP",
+          "price": 3146,
+          "priceJpy": 14000,
+          "priceThbApprox": 3146,
+          "priceNote": "¥14,000 · approx. ฿3,146.08 (Mercari rate of 20 Dec 2026, 09:10 Bangkok time); excludes Buyee/proxy fees and international shipping",
+          "condition": "PSA 9 slab · rookie card insert",
+          "stock": "in_stock",
+          "url": "https://jp.mercari.com/item/m90799688464",
+          "image": "img/second-hand/cards-mercari-psa9-antonelli-m90799688464.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-taladrod-bmw-m6-2936588",
+          "category": "cars",
+          "name": "2006 BMW M6 (E63), 5.0 V10, white",
+          "store": "TaladROD",
+          "price": 2490000,
+          "condition": "Used · 60,000 km · 7-speed SMG · imported car, carbon roof, modified suspension, brakes, wheels and exhaust",
+          "stock": "in_stock",
+          "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2936588",
+          "image": "img/second-hand/cars-taladrod-bmw-m6-e63-2936588.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-taladrod-bmw-z3-2909846",
+          "category": "cars",
+          "name": "1997 BMW Z3 1.9 Roadster, white, with hardtop",
+          "store": "TaladROD",
+          "price": 1390000,
+          "condition": "Used · 92,000 km · automatic · BMW Thailand car with service history · hardtop, books and 2 keys · seller's text also mentions ฿1,550,000, confirm the price with the seller",
+          "stock": "in_stock",
+          "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2909846",
+          "image": "img/second-hand/cars-taladrod-bmw-z3-2909846.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        },
+        {
+          "id": "sh-taladrod-austin-mini-2907097",
+          "category": "cars",
+          "name": "1978 Austin Mini (Rover) 1.3, yellow, automatic",
+          "store": "TaladROD",
+          "price": 999000,
+          "condition": "Restored (seller: rebuilt with new parts throughout) · automatic · classic collectible",
+          "stock": "in_stock",
+          "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2907097",
+          "image": "img/second-hand/cars-taladrod-austin-mini-2907097.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-20T09:35:00+07:00"
+        }
+      ],
+      "notes": [
+        "Japan listings (Mercari JP) are in yen; the baht figure is Mercari's own conversion shown on the listing. Buying from Thailand goes through a proxy such as Buyee, which adds fees and international shipping.",
+        "Brandname Exchange shows a member price and a regular price; the card shows the regular price, with the member price in the note.",
+        "Expert Watch is a marketplace where dealers list watches; check authenticity with the seller or at an Expert Watch branch before paying.",
+        "Second-hand listings can sell at any time, so confirm the listing is still available on the linked page."
+      ]
     }
   ]
 }

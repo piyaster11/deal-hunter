@@ -84,3 +84,13 @@ footer{padding:18px 0 30px;color:var(--mute);font-size:13px}
  .price .now{font-size:17px}
  .name{font-size:13.5px}
 }
+.fpills{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.fpill{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;background:#fff;color:var(--ink);cursor:pointer}
+.fpill:hover,.fpill.on{border-color:var(--acc);color:var(--acc)}
+.fpill.on{background:#e8f4f3}
+.fpill small{color:var(--faint);margin-left:4px}
+.badge.sh{background:#5b4bc4}
+.badge.cat{background:#0d1b2acc}
+.price .jpy{color:var(--mute);font-size:13.5px;font-weight:600}
+.note.cond{color:var(--ink)}
+.sh-card[hidden]{display:none}

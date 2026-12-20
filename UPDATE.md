@@ -21,7 +21,7 @@ The page renders from `data/deals.json`. A daily update only touches JSON (plus 
    `gh api repos/piyaster11/deal-hunter/contents/data/deals.json -H "Accept: application/vnd.github.raw" > deals_prev.json`
    (or the connector's get file contents). Note `updatedDate` of that file, call it `PREV_DATE`.
 
-2. **Check the live stores** for each section (PS5, Apple Watch, Club 21, Trading cards, Loft, Government auctions). Record real prices, was-prices, stock and image URLs from the live pages. Useful feeds:
+2. **Check the live stores** for each section (PS5, Apple Watch, Club 21, Trading cards, Loft, Government auctions, Second-Hand Market). Record real prices, was-prices, stock and image URLs from the live pages. Useful feeds:
    - Club 21: `https://th.club21.com/collections/promotion-end-of-season-sale/products.json?limit=250&page=N` (gives price, compare_at_price, availability per size, image `src`).
    - Kidz and Kai / Sony Store: `<product url>.js` (Shopify).
    - Toys"R"Us: JSON-LD `offers.price` / `availability` and og:image on the product page.
@@ -30,7 +30,7 @@ The page renders from `data/deals.json`. A daily update only touches JSON (plus 
 
 3. **Build the new `deals.json`** (same schema, see `data/SCHEMA.md`):
    - Set `updatedAt` to the check time with `+07:00` and `updatedDate` to today's Bangkok date (`TODAY`).
-   - Keep the 6 sections in order and keep existing item `id`s unchanged for the same product.
+   - Keep the 7 sections in order (`ps5`, `apple-watch`, `club21`, `trading-cards`, `loft`, `auctions`, `second-hand`) and keep existing item `id`s unchanged for the same product. Start from the previous file so the `second-hand` section is never dropped.
    - Update `price`, `wasPrice`, `discountPct`, `stock`, `note`, `summary`.
    - Every item needs an `image`. If a store blocks hotlinking, save the image under `img/<section>/` and use that relative path. If no real image exists, set `"image": null, "imageMissing": true`.
    - Optional manual `badge`: `"new"`, `"drop"`, `"restock"` or null. The page also computes NEW / PRICE DROP itself by comparing with yesterday's snapshot.
@@ -58,7 +58,7 @@ The page renders from `data/deals.json`. A daily update only touches JSON (plus 
    put data/deals.json deals_new.json
    ```
 
-8. **Verify**: GitHub Pages redeploys in about a minute. Fetch `https://piyaster11.github.io/deal-hunter/data/deals.json` and check `updatedDate` is today, then load the page (headless Chrome screenshot) and check all 6 sections render with images.
+8. **Verify**: GitHub Pages redeploys in about a minute. Fetch `https://piyaster11.github.io/deal-hunter/data/deals.json` and check `updatedDate` is today, then load the page (headless Chrome screenshot) and check all 7 sections render with images (including the Second-Hand Market filter pills).
 
 ## Minimal example (product item)
 
@@ -78,3 +78,31 @@ The page renders from `data/deals.json`. A daily update only touches JSON (plus 
   "imageMissing": false
 }
 ```
+
+
+## Second-Hand Market (7th section, added 20 Dec 2026)
+
+Refresh it in the daily run together with the other sections (or leave yesterday's listings if a source fails, and say so in its `summary`). Schema: see "Section (second-hand kind)" in `data/SCHEMA.md`.
+
+1. Re-open every listing already in the section. Keep it if the page is still live and not sold; update the price if it changed; remove it if it is sold, ended or 404.
+2. Top up each sub-category to about 3 listings with new verified finds (2–3 per sub-category, about 8–12+ total). Open each listing page itself; never take a price only from a search snippet.
+3. Save each listing photo to `img/second-hand/` and check with `file` that it is a real JPEG/PNG/WebP, not HTML.
+4. Japan prices: record `priceJpy` and the baht amount Mercari shows next to it (`price`), and label it as approximate.
+
+Sources checked on 20 Dec 2026:
+
+| Source | Result | How to read it |
+|---|---|---|
+| Mercari JP (`jp.mercari.com/search?keyword=...&status=on_sale`, item pages `/item/m...`) | Works | Needs headless Chrome (JS). Shows ¥ and a converted ฿ on item pages. Photos at `static.mercdn.net/item/detail/orig/photos/<id>_1.jpg` |
+| Brandname Exchange (`brandnameexchange.net/products`, **not** brandnameexchange.com, which is a domain-for-sale page) | Works | Plain `curl` HTML. Regular price, member price, condition, accessories on each `/product/...` page; photos are WebP on `cdn.brandnameexchange.net` |
+| Expert Watch marketplace (`2.expert-watch.com/brand/Rolex`, `/product/<id>`) | Works | Needs headless Chrome. Dealer listings with availability. Skip listings titled "Super Perfect" (replica wording) |
+| TaladROD (`taladrod.com/w40/isch/schc.aspx?fno:scr` = rare cars, `?fno:all`; detail `w40/icar/cardet.aspx?cid=<id>`) | Works | Needs headless Chrome; the listing JSON is embedded in the rendered page. og:image is the car photo |
+| SASOM (`sasom.co.th`) | Works, but mixed | Headless Chrome. Mostly new/sealed sneakers, cards and bags with "starting from" prices, so only use listings clearly marked used |
+| Yahoo! Auctions JP (`auctions.yahoo.co.jp/search/search?p=...`) | Works | Headless Chrome. Mostly live auctions whose price changes until the end; prefer 即決 (buy-now) listings |
+| ZenMarket (`zenmarket.jp/en/yahoo.aspx?q=...`) | Partly | Search page loads (shows THB) but its search ignored the keyword "PS5"; item pages returned 403 to curl |
+| Buyee (`buyee.jp`) | Blocked | Search pages returned HTTP 202 with an empty body; item pages 403 |
+| Kaidee (`kaidee.com`) | Blocked | Bot check page: "เรายืนยันตัวตนของคุณไม่ได้" (verification failed) |
+| Carousell Thailand (`carousell.co.th`) | Unreachable | TLS connection dropped from the box; WebFetch got HTTP 500 |
+| Bagnifique | Unreachable | TLS connection dropped from the box; WebFetch got HTTP 500 |
+| One2Car (`one2car.com`) | Blocked | HTTP 403 Cloudflare security check |
+| SF Brandname (`sfbrandname.com`) | Empty | Pages load but the product grid is empty, even in headless Chrome |

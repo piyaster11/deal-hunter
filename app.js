@@ -91,6 +91,32 @@
       "</div></article>";
   }
 
+  function secondHandCard(it, catLabels) {
+    var cat = catLabels[it.category] || it.category || "";
+    var priceHtml;
+    if (it.priceJpy != null) {
+      priceHtml = '<span class="now">' + thb(it.price) + '</span><span class="jpy">¥' + Number(it.priceJpy).toLocaleString("en-US") + '</span><span class="note">approx.</span>';
+    } else if (it.price != null) {
+      priceHtml = '<span class="now">' + thb(it.price) + "</span>" +
+        (it.memberPrice != null ? '<span class="note">member ' + thb(it.memberPrice) + "</span>" : "");
+    } else {
+      priceHtml = '<span class="now">' + esc(it.priceText || "See listing") + "</span>";
+    }
+    var src = (it.store || "listing").split(" · ")[0];
+    return '<article class="card sh-card" data-id="' + esc(it.id) + '" data-cat="' + esc(it.category) + '">' +
+      thumb(it, it.url, it.category === "cars") + '<div class="badges"><span class="badge sh">SECOND-HAND</span>' +
+      (cat ? '<span class="badge cat">' + esc(cat) + "</span>" : "") + "</div></div>" +
+      '<div class="body">' +
+      '<div class="store">' + esc(it.store) + "</div>" +
+      '<div class="name"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.name) + "</a></div>" +
+      '<div class="price">' + priceHtml + "</div>" +
+      (it.priceJpy != null ? '<div class="note">¥' + Number(it.priceJpy).toLocaleString("en-US") + " ≈ " + thb(it.price) + " (approx., converted by Mercari)</div>" : "") +
+      (it.condition ? '<div class="note cond">' + esc(it.condition) + "</div>" : "") +
+      (it.note ? '<div class="note">' + esc(it.note) + "</div>" : "") +
+      '<div class="golink"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">View on ' + esc(src) + " ↗</a></div>" +
+      "</div></article>";
+  }
+
   function sourcesHtml(list) {
     if (!list || !list.length) return "";
     return '<p class="sources">Sources: ' + list.map(function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + " ↗</a>"; }).join("") + "</p>";
@@ -133,7 +159,9 @@
 
     // headline stats
     var all = [];
-    secs.forEach(function (s) { (s.items || []).forEach(function (it) { all.push(it); }); });
+    secs.forEach(function (s) { if (s.kind === "secondhand") return; (s.items || []).forEach(function (it) { all.push(it); }); });
+    var shCount = 0;
+    secs.forEach(function (s) { if (s.kind === "secondhand") shCount += countItems(s); });
     var newCount = 0, dropCount = 0;
     all.forEach(function (it) {
       if (hasPrev) { if (!prev[it.id]) newCount++; else if (prev[it.id].price != null && it.price != null && it.price < prev[it.id].price) dropCount++; }
@@ -145,12 +173,13 @@
       '<div class="stat"><b>' + all.length + '</b><span>deals &amp; promos</span></div>' +
       '<div class="stat"><b>' + newCount + '</b><span>new today</span></div>' +
       '<div class="stat"><b>' + dropCount + '</b><span>price drops</span></div>' +
-      (best ? '<div class="stat"><b>-' + pctOff(best) + '%</b><span>deepest cut: ' + esc(best.name.length > 34 ? best.name.slice(0, 32) + "…" : best.name) + "</span></div>" : "");
+      (best ? '<div class="stat"><b>-' + pctOff(best) + '%</b><span>deepest cut: ' + esc(best.name.length > 34 ? best.name.slice(0, 32) + "…" : best.name) + "</span></div>" : "") +
+      (shCount ? '<div class="stat"><b>' + shCount + '</b><span>second-hand listings</span></div>' : "");
 
     var today = data.updatedDate || (data.updatedAt || "").slice(0, 10);
     var main = document.getElementById("main");
     main.innerHTML = secs.map(function (s) {
-      var h = '<section class="sec" id="' + esc(s.id) + '"><h2>' + esc(s.title) + '<span class="count">' + countItems(s) + (s.kind === "auction" ? " lots" : "") + "</span></h2>" +
+      var h = '<section class="sec" id="' + esc(s.id) + '"><h2>' + esc(s.title) + '<span class="count">' + countItems(s) + (s.kind === "auction" ? " lots" : s.kind === "secondhand" ? " listings" : "") + "</span></h2>" +
         (s.summary ? '<p class="status">' + esc(s.summary) + "</p>" : "") + sourcesHtml(s.sources);
       if (s.kind === "auction") {
         h += eventsHtml(s.events, today);
@@ -158,6 +187,16 @@
         (s.groups || []).forEach(function (g) {
           h += '<div class="group"><h3>' + esc(g.title) + '</h3><div class="grid">' + (g.items || []).map(auctionCard).join("") + "</div></div>";
         });
+      } else if (s.kind === "secondhand") {
+        var labels = {};
+        (s.categories || []).forEach(function (c) { labels[c.id] = c.label; });
+        var its = s.items || [];
+        h += '<div class="fpills" role="group" aria-label="Filter second-hand listings"><button type="button" class="fpill on" data-cat="all">All<small>' + its.length + "</small></button>" +
+          (s.categories || []).map(function (c) {
+            var n = its.filter(function (it) { return it.category === c.id; }).length;
+            return '<button type="button" class="fpill" data-cat="' + esc(c.id) + '">' + esc(c.label) + "<small>" + n + "</small></button>";
+          }).join("") + "</div>";
+        h += '<div class="grid sh-grid">' + its.map(function (it) { return secondHandCard(it, labels); }).join("") + "</div>";
       } else {
         h += '<div class="grid">' + (s.items || []).map(function (it) { return productCard(it, prev, hasPrev); }).join("") + "</div>";
       }
@@ -174,6 +213,20 @@
         d.className = "missing"; d.setAttribute("role", "img"); d.setAttribute("aria-label", "Image failed to load");
         d.innerHTML = PLACEHOLDER_SVG + "<span>Image unavailable</span>";
         img.replaceWith(d);
+      });
+    });
+
+    // second-hand sub-category filter pills
+    Array.prototype.forEach.call(document.querySelectorAll(".fpills"), function (box) {
+      box.addEventListener("click", function (ev) {
+        var b = ev.target.closest(".fpill");
+        if (!b) return;
+        var cat = b.getAttribute("data-cat");
+        Array.prototype.forEach.call(box.querySelectorAll(".fpill"), function (x) { x.classList.toggle("on", x === b); });
+        var grid = box.parentNode.querySelector(".sh-grid");
+        Array.prototype.forEach.call(grid.querySelectorAll(".sh-card"), function (c) {
+          c.hidden = !(cat === "all" || c.getAttribute("data-cat") === cat);
+        });
       });
     });
 
