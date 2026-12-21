@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "title": "Deal Hunter",
   "subtitle": "Piya's daily Thailand deal dashboard · prices in THB",
-  "updatedAt": "2026-12-20T11:25:00+07:00",
-  "updatedDate": "2026-12-20",
+  "updatedAt": "2026-12-21T11:20:00+07:00",
+  "updatedDate": "2026-12-21",
   "timezone": "Asia/Bangkok",
   "currency": "THB",
   "history": {
@@ -15,7 +15,7 @@
       "id": "ps5",
       "title": "PS5",
       "kind": "product",
-      "summary": "No PS5 model in stock at any store checked on 20 Dec. JIB lists all eight consoles as temporarily out of stock, Sony Store TH's NBA 2K26 bundle is unavailable, iStudio by SPVi shows its five consoles and bundles unavailable, and Advice says sold out. No discount or bundle. No change since 18 Dec. Shopee was not checked (login wall).",
+      "summary": "No PS5 model in stock at any store checked on 21 Dec. JIB lists all eight consoles as temporarily out of stock, Sony Store TH's NBA 2K26 bundle is unavailable, iStudio by SPVi shows its five consoles and bundles unavailable, and Advice says sold out. Power Buy and BaNANA list no PS5 console. No discount or bundle. No change since 18 Dec. Shopee was not checked (login wall).",
       "sources": [
         {
           "label": "JIB PS5 Slim Digital",
@@ -109,7 +109,7 @@
       "id": "apple-watch",
       "title": "Apple Watch & iPhone 16+",
       "kind": "product",
-      "summary": "Apple Watch lows unchanged: SE 3 GPS 40mm ฿7,290 LazFlash at Lazada Apple Flagship, Advice iStore ฿7,400. Series 12 GPS 42mm ฿12,320, GPS 46mm ฿14,320, Cellular 42mm ฿16,320 at Advice iStore. Ultra 4 Alpine Loop Medium ฿27,590 LazFlash. BaNANA and Studio7 raised several watch prices by about ฿30–100, including Ultra 4 Ocean to ฿29,900, but none beat the lows. iPhone 16 and newer: new lower prices today — iPhone 16 128GB ฿29,990 at Lazada Apple Flagship (was ฿30,900), and iPhone 18 Pro Max 256GB ฿51,700 at Advice iStore after code ADVHNY (shelf ฿52,900). Other iPhone lows unchanged: iPhone 17 256GB ฿33,990 Advice iStore; 17 Pro 256GB ฿39,980 and 17 Pro Max 256GB ฿44,980 at iStudio by SPVi; 18 Pro 256GB ฿47,700 Advice iStore.",
+      "summary": "New lower iPhone price today: iPhone 18 Pro Max 256GB ฿49,990 LazFlash at Lazada Apple Flagship (was ฿52,900), in stock, ฿1,710 below Advice iStore ฿51,700 after code ADVHNY. Apple Watch lows unchanged: SE 3 GPS 40mm ฿7,290 LazFlash at Lazada Apple Flagship, Advice iStore ฿7,400. Series 12 GPS 42mm ฿12,320, GPS 46mm ฿14,320, Cellular 42mm ฿16,320 at Advice iStore. Ultra 4 Alpine Loop Medium ฿27,590 LazFlash. Lazada Series 12 Cellular 42mm Black S/M is now sold out. Other iPhone lows unchanged: iPhone 16 128GB ฿29,990 Lazada; 17 256GB ฿33,990 Advice iStore; 17 Pro 256GB ฿39,980 and 17 Pro Max 256GB ฿44,980 at iStudio by SPVi; 18 Pro 256GB ฿47,700 Advice iStore.",
       "sources": [
         {
           "label": "Lazada Apple Flagship – SE 3",
@@ -145,7 +145,7 @@
           "wasPrice": 8500,
           "discountPct": 14,
           "stock": "in_stock",
-          "note": "LazFlash price · Midnight Navy S/M in stock, M/L low stock · Starlight Sand S/M 40mm back, ฿7,560 · a second Lazada SE 3 listing has Starlight M/L 40mm at ฿7,290 · lowest checked for SE 3 GPS 40mm",
+          "note": "LazFlash price · Midnight Navy S/M in stock, M/L in stock · Starlight Sand S/M 40mm back, ฿7,560 · a second Lazada SE 3 listing has Starlight M/L 40mm at ฿7,290 · lowest checked for SE 3 GPS 40mm",
           "badge": null,
           "url": "https://www.lazada.co.th/products/pdp-i16279577486.html",
           "image": "https://img.lazcdn.com/g/p/39f2a97cd9b022dae9f65bacdc6259a6.jpg_720x720q80.jpg_.webp",
@@ -221,8 +221,8 @@
           "price": 16650,
           "wasPrice": 18900,
           "discountPct": 12,
-          "stock": "low_stock",
-          "note": "Low stock · Black S/M 42mm · ฿330 above Advice iStore",
+          "stock": "out_of_stock",
+          "note": "Sold out today (was low stock on 20 Dec) · Black S/M 42mm · Advice iStore Cellular 42mm is ฿16,320, in stock",
           "badge": null,
           "url": "https://www.lazada.co.th/products/apple-watch-series-12-gps-cellular-42mm-aluminium-case-with-sport-band-i16279627492.html",
           "image": "https://img.lazcdn.com/g/p/17f37974fdd00855aa4f1588af5b3753.jpg_720x720q80.jpg_.webp",
@@ -356,7 +356,7 @@
           "wasPrice": 52900,
           "discountPct": 2,
           "stock": "in_stock",
-          "note": "In stock · ฿1,000 off · Advice iStore is ฿51,700 after code ADVHNY, ฿200 lower",
+          "note": "In stock · ฿1,000 off · Lazada Apple Flagship 18 Pro Max 256GB is now ฿49,990 LazFlash; Advice iStore ฿51,700 after code ADVHNY",
           "badge": null,
           "url": "https://www.istudiobyspvi.com/en/products/iphone-18-pro-mjxn4zp-a",
           "image": "img/iphone/spvi-iphone18promax-256-black.jpg",
@@ -372,7 +372,7 @@
           "discountPct": 3,
           "stock": "in_stock",
           "note": "In stock · lowest checked for iPhone 16 128GB · White selected on the page; Black also listed · ฿10 below Advice iStore ฿30,000 · Lazada shows ฿29,990.00, was ฿30,900.00, -3%",
-          "badge": "new",
+          "badge": null,
           "url": "https://www.lazada.co.th/products/pdp-i5347678752.html",
           "image": "img/iphone/lazada-iphone16-128.jpg",
           "imageSource": "Lazada product image, saved locally",
@@ -386,11 +386,26 @@
           "wasPrice": 52900,
           "discountPct": 2,
           "stock": "in_stock",
-          "note": "In stock · lowest checked for iPhone 18 Pro Max · ฿51,700 is shelf ฿52,900 minus code ADVHNY (฿1,200) · without the code it is ฿52,900 · ฿200 below iStudio by SPVi ฿51,900",
-          "badge": "drop",
+          "note": "In stock · ฿51,700 is shelf ฿52,900 minus code ADVHNY (฿1,200), which still applies · Lazada Apple Flagship 18 Pro Max 256GB is now ฿49,990 LazFlash, ฿1,710 lower",
+          "badge": null,
           "url": "https://www.istore.co.th/productdetails/iphone/iphone-18/iphone-18-pro-max/apple-iphone-18-pro-max-256gb-black-mjxn4zp-a-",
           "image": "img/iphone/istore-iphone18promax-256-black.jpg",
           "imageSource": "Advice product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-lazada-18promax-256",
+          "name": "Apple iPhone 18 Pro Max 256GB, Burgundy",
+          "store": "Lazada · Apple Flagship Store",
+          "price": 49990,
+          "wasPrice": 52900,
+          "discountPct": 6,
+          "stock": "in_stock",
+          "note": "LazFlash price · in stock in Burgundy, Glacier and Black · lowest checked for iPhone 18 Pro Max 256GB, ฿1,710 below Advice iStore ฿51,700 after ADVHNY · LazFlash countdown showed about 3 days 12 h left (ends around 24 Dec)",
+          "badge": "new",
+          "url": "https://www.lazada.co.th/products/pdp-i16250882783.html",
+          "image": "img/iphone/lazada-iphone18promax-256.jpg",
+          "imageSource": "Lazada product image, saved locally",
           "imageMissing": false
         }
       ],
@@ -404,7 +419,7 @@
       "id": "club21",
       "title": "Club 21 End of Season Sale",
       "kind": "product",
-      "summary": "2,865 products in the sale feed (2,886 on 19 Dec). No price drops. All eleven standouts are still in stock at the same prices. Fear of God Essentials Womens Waffle Sports Tank is now size M only (XS sold out). Cheapest newly added item is MOTHER The Fold Please socks ฿1,500 (was ฿2,500, 40% off), not cheaper than the standouts.",
+      "summary": "2,929 products in the sale feed (2,865 on 20 Dec; 103 added, 39 removed). No price drops. All eleven standouts are still in stock at the same prices and sizes. Cheapest newly added item is Blackjack Menace Tee ฿3,540 (40% off); new TOTEME pieces are 70% off at ฿6,570–฿6,870 with one size left. No new standout steal.",
       "sources": [
         {
           "label": "Club 21 End of Season Sale",
@@ -587,7 +602,7 @@
       "id": "trading-cards",
       "title": "Trading cards (Toys\"R\"Us & Kidz and Kai)",
       "kind": "product",
-      "summary": "Toys\"R\"Us still has the Pokémon MA5 booster pack at ฿49, in stock; MA7 is still not on sale there or at Kidz and Kai. Kidz and Kai's Topps Turbo Attax 2023 F1 Starter is still ฿99 (80% off). New: Kidz and Kai Topps Real Madrid Collector Tin 2026/27 at ฿1,490 (was ฿2,500, 40% off), in stock, listed 19 Dec.",
+      "summary": "No change on 21 Dec. Toys\"R\"Us still has the Pokémon MA5 booster pack at ฿49, in stock; MA7 is still not on sale there or at Kidz and Kai. Kidz and Kai's Topps Turbo Attax 2023 F1 Starter is still ฿99 (80% off), and the Topps Real Madrid Collector Tin 2026/27 is still ฿1,490 (was ฿2,500, 40% off). No new card releases or restocks.",
       "sources": [
         {
           "label": "Toys\"R\"Us Thailand",
@@ -638,7 +653,7 @@
           "discountPct": 40,
           "stock": "in_stock",
           "note": "In stock · 40% off · listed 19 Dec 2026",
-          "badge": "new",
+          "badge": null,
           "url": "https://kidzandkai.com/products/topps-real-madrid-collector-tin-2026-27-fgc007490-topps-collection",
           "image": "https://cdn.shopify.com/s/files/1/0821/2555/3880/files/kidzandkai.Topps-Real-Madrid-Collector-Tin-2026-27-1.png?v=1797401937",
           "imageSource": "Shopify product image",
@@ -651,7 +666,7 @@
       "id": "loft",
       "title": "Loft Bangkok",
       "kind": "promo",
-      "summary": "No new Loft promotion on 20 Dec. The PILOT \"Exclusive at LOFT Siam Discovery\" buy-3-get-2-gifts offer is still posted and runs today, 19–20 Dec 2026, 12:00–20:00, LOFT Siam Discovery 2F only. Still running: LOFT × ShopeePay ฿300 off at Siam Discovery 2F until 31 Jan 2027, and ONESIAM KBank \"Magical Celebration\" LOFT up to 90% off until 10 Jan 2027. No product deals on Loft's website.",
+      "summary": "New: BOXING DAY at LOFT, 21–25 Dec 2026 — ONESIAM members using the ONESIAM SuperApp who spend ฿300 or more per receipt get a free gift worth up to ฿1,599 (Siam Paragon 4F, Siam Discovery 2F, ICONSIAM 3F). The PILOT buy-3-get-2-gifts offer ended 20 Dec at 20:00. Still running: LOFT × ShopeePay ฿300 off at Siam Discovery 2F until 31 Jan 2027, and ONESIAM KBank \"Magical Celebration\" LOFT up to 90% off until 10 Jan 2027. No product deals on Loft's website.",
       "sources": [
         {
           "label": "ONESIAM · KBank THE MAGICAL CELEBRATION",
@@ -700,19 +715,19 @@
           "imageMissing": false
         },
         {
-          "id": "loft-pilot-exclusive-siam-discovery",
-          "name": "PILOT Exclusive at LOFT Siam Discovery – buy 3 PILOT pens, get 2 free gifts",
-          "store": "LOFT Siam Discovery (2F)",
+          "id": "loft-boxing-day-2026",
+          "name": "BOXING DAY at LOFT – free gift worth up to ฿1,599",
+          "store": "LOFT Siam Paragon 4F, Siam Discovery 2F, ICONSIAM 3F",
           "price": null,
-          "priceText": "Buy 3, get 2 free gifts",
+          "priceText": "Free gift up to ฿1,599",
           "wasPrice": null,
           "discountPct": null,
           "stock": "promo",
-          "note": "19–20 Dec 2026, 12:00–20:00 · buy 3 PILOT pens (FRIXION, Juice Up, Kire-na; models and colours can be mixed) and get a place in the \"PILOT Make My Day\" DIY Mini Calendar 2027 workshop plus 1 Lucky Card · event point inside LOFT Siam Discovery 2F only · posted on Instagram 18 Dec 2026 · last day today, 20 Dec, until 20:00",
-          "badge": null,
-          "url": "https://www.instagram.com/loftbangkok/p/DhE-pRLH1Wz/",
-          "image": "img/loft/loft-pilot-exclusive.jpg",
-          "imageSource": "LOFT Instagram post image, saved locally (Instagram CDN links expire)",
+          "note": "21–25 Dec 2026 · ONESIAM members using the ONESIAM SuperApp who spend ฿300 or more per receipt get 1 free assorted gift worth up to ฿1,599 · gifts limited · posted on Facebook and Instagram 20 Dec 2026, 19:00",
+          "badge": "new",
+          "url": "https://www.instagram.com/p/DhK2ouysSJy/",
+          "image": "img/loft/loft-boxing-day-2026.jpg",
+          "imageSource": "LOFT Facebook post image, saved locally",
           "imageMissing": false
         }
       ],
@@ -724,7 +739,7 @@
       "id": "auctions",
       "title": "Government auctions (AMLO, ONCB, Customs)",
       "kind": "auction",
-      "summary": "No new luxury-lot auction announced on 20 Dec. Next: Suvarnabhumi Customs viewing tomorrow, Mon 21 Dec 13:00–16:00, sale Tue 22 Dec 10:00–12:00 (Rolex Daytona from ฿1.28M), and AMLO car sale 23/2569 (McLaren 765LT from ฿25M) on 22–24 Dec. No change to known sales.",
+      "summary": "No new luxury-lot auction announced on 21 Dec. Reminders: Suvarnabhumi Customs viewing today, Mon 21 Dec 13:00–16:00; tomorrow, Tue 22 Dec, the Customs sale runs 10:00–12:00 (Rolex Daytona from ฿1.28M), AMLO car sale 23/2569 starts (Ferrari 296 GTS from ฿15M on 22 Dec; McLaren 765LT from ฿25M on 24 Dec), and ONCB Region 3 sells in Nakhon Ratchasima. No change to known sales.",
       "fullListUrl": "https://cursor.com/canvas/store-7c438478-dc5a-48d7-9a8c-782355bbfd58/357dd025-2e86-4272-b1e6-0643ee49633d",
       "fullListLabel": "Full lot lists with photos (auction page)",
       "sources": [
@@ -1201,8 +1216,8 @@
       "id": "second-hand",
       "title": "Second-Hand Market",
       "kind": "secondhand",
-      "checkedAt": "2026-12-20T10:57:00+07:00",
-      "summary": "21 live second-hand listings from Thai sources only, checked Sun 20 Dec, about 10:55 AM Bangkok time. All 19 earlier listings are still live at the same prices. New today on TaladROD: 1996 BMW 730i (E38) ฿299,000 and 2004 Peugeot 206 CC ฿279,000. Other listings: used Apple Watch Ultra 2/3 and iPhone 17 Pro Max from Houk & Bank; pre-owned Chanel, Dior, Rolex, Omega, Cartier and Louis Vuitton from Brandname Exchange, Expert Watch and Komehyo Thailand; PSA 10 Pokémon slabs from Kira Cards. All prices are in Thai baht.",
+      "checkedAt": "2026-12-21T11:04:00+07:00",
+      "summary": "21 live second-hand listings from Thai sources only, checked Mon 21 Dec, about 11:04 AM Bangkok time. 20 of yesterday's 21 listings are still live at the same prices. Removed: Komehyo Rolex GMT-Master II 116710BLNR ฿480,000, now reserved. New today at Komehyo: HERMES Birkin Ghillies 30, Rank B, ฿360,000. Other listings: used Apple Watch Ultra 2/3 and iPhone 17 Pro Max from Houk & Bank; pre-owned Chanel, Dior, Rolex, Omega, Cartier and Louis Vuitton from Brandname Exchange, Expert Watch and Komehyo Thailand; PSA 10 Pokémon slabs from Kira Cards; collectible cars from TaladROD. All prices are in Thai baht.",
       "categories": [
         {
           "id": "tech",
@@ -1376,19 +1391,6 @@
           "verifiedAt": "2026-12-20T10:57:00+07:00"
         },
         {
-          "id": "sh-komehyo-rolex-gmt-116710blnr",
-          "category": "luxury",
-          "name": "ROLEX GMT-Master II 40mm, ref. 116710BLNR (Batman)",
-          "store": "Komehyo Thailand",
-          "price": 480000,
-          "condition": "Pre-owned, Rank A (like new) · Komehyo Central Pinklao branch · accessories not listed",
-          "stock": "in_stock",
-          "url": "https://www.komehyo.co.th/th/product/2600083657047-rolex-gmt-master-ii-40mm/",
-          "image": "img/second-hand/lux-komehyo-rolex-gmt-116710blnr.jpg",
-          "imageMissing": false,
-          "verifiedAt": "2026-12-20T10:57:00+07:00"
-        },
-        {
           "id": "sh-komehyo-omega-speedmaster-pro",
           "category": "luxury",
           "name": "OMEGA Speedmaster Professional 42mm, ref. 311.30.42.30.01.006",
@@ -1530,6 +1532,20 @@
           "image": "img/second-hand/cars-taladrod-peugeot-206cc-2939197.jpg",
           "imageMissing": false,
           "verifiedAt": "2026-12-20T11:21:00+07:00"
+        },
+        {
+          "id": "sh-komehyo-hermes-birkin-ghillies-30",
+          "category": "luxury",
+          "name": "HERMES Birkin Ghillies 30, Swift, White + Gris Perle",
+          "store": "Komehyo Thailand",
+          "price": 360000,
+          "condition": "Pre-owned, Rank B (used, good condition, some signs of use) · Swift leather · Komehyo Central Bangna branch · accessories not listed · new arrival",
+          "stock": "in_stock",
+          "url": "https://www.komehyo.co.th/th/product/2600083644801-hermes-birkin-ghillies-30/",
+          "image": "img/second-hand/lux-komehyo-hermes-birkin-ghillies-30.jpg",
+          "imageSource": "Komehyo Thailand product photo 2600083644801",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-21T11:03:00+07:00"
         }
       ],
       "notes": [
