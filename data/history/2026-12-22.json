@@ -1,0 +1,1577 @@
+{
+  "schemaVersion": 1,
+  "title": "Deal Hunter",
+  "subtitle": "Piya's daily Thailand deal dashboard · prices in THB",
+  "updatedAt": "2026-12-22T11:05:00+07:00",
+  "updatedDate": "2026-12-22",
+  "timezone": "Asia/Bangkok",
+  "currency": "THB",
+  "history": {
+    "dir": "data/history",
+    "keepDays": 14
+  },
+  "sections": [
+    {
+      "id": "ps5",
+      "title": "PS5",
+      "kind": "product",
+      "summary": "No PS5 model in stock at any store checked on 22 Dec. JIB lists all eight consoles as temporarily out of stock, Sony Store TH's NBA 2K26 bundle is unavailable, iStudio by SPVi shows its five consoles and bundles unavailable, and Advice says sold out. Power Buy and BaNANA list no PS5 console. No discount or bundle. No change since 18 Dec. Shopee was not checked (login wall).",
+      "sources": [
+        {
+          "label": "JIB PS5 Slim Digital",
+          "url": "https://www.jib.co.th/web/product/readProduct/79397"
+        },
+        {
+          "label": "JIB PS5 Slim Disc 1TB",
+          "url": "https://www.jib.co.th/web/product/readProduct/82892"
+        },
+        {
+          "label": "JIB PS5 Pro",
+          "url": "https://www.jib.co.th/web/product/readProduct/79404"
+        },
+        {
+          "label": "Sony Store TH NBA 2K26 bundle",
+          "url": "https://store.sony.co.th/products/asia-00493"
+        },
+        {
+          "label": "Advice PS5 search",
+          "url": "https://www.advice.co.th/search?keyword=ps5"
+        }
+      ],
+      "items": [
+        {
+          "id": "ps5-jib-slim-digital",
+          "name": "PlayStation 5 Slim Digital Edition",
+          "store": "JIB",
+          "price": 18790,
+          "wasPrice": null,
+          "discountPct": null,
+          "stock": "out_of_stock",
+          "note": "Temporarily out of stock (สินค้าหมดชั่วคราว)",
+          "badge": null,
+          "url": "https://www.jib.co.th/web/product/readProduct/79397",
+          "image": "img/ps5/jib-slim-digital.jpg",
+          "imageSource": "JIB product image, saved locally (JIB blocks hotlinking from the box)",
+          "imageMissing": false
+        },
+        {
+          "id": "ps5-jib-slim-disc",
+          "name": "PlayStation 5 Slim 1TB Disc Edition (CFI-2118 A01)",
+          "store": "JIB",
+          "price": 20990,
+          "wasPrice": null,
+          "discountPct": null,
+          "stock": "out_of_stock",
+          "note": "Temporarily out of stock (สินค้าหมดชั่วคราว)",
+          "badge": null,
+          "url": "https://www.jib.co.th/web/product/readProduct/82892",
+          "image": "img/ps5/jib-slim-disc.jpg",
+          "imageSource": "JIB product image, saved locally (JIB blocks hotlinking from the box)",
+          "imageMissing": false
+        },
+        {
+          "id": "ps5-jib-pro",
+          "name": "PlayStation 5 Pro",
+          "store": "JIB",
+          "price": 30990,
+          "wasPrice": null,
+          "discountPct": null,
+          "stock": "out_of_stock",
+          "note": "Temporarily out of stock (สินค้าหมดชั่วคราว)",
+          "badge": null,
+          "url": "https://www.jib.co.th/web/product/readProduct/79404",
+          "image": "img/ps5/jib-pro.jpg",
+          "imageSource": "JIB product image, saved locally (JIB blocks hotlinking from the box)",
+          "imageMissing": false
+        },
+        {
+          "id": "ps5-sony-nba2k26",
+          "name": "PlayStation 5 Console – NBA 2K26 Bundle",
+          "store": "Sony Store TH",
+          "price": 18690,
+          "wasPrice": null,
+          "discountPct": null,
+          "stock": "out_of_stock",
+          "note": "Unavailable (available: false in Sony's product data)",
+          "badge": null,
+          "url": "https://store.sony.co.th/products/asia-00493",
+          "image": "img/ps5/sony-nba2k26-bundle.jpg",
+          "imageSource": "Sony Store product image, saved locally",
+          "imageMissing": false
+        }
+      ],
+      "notes": [
+        "iStudio by SPVi lists Slim Digital ฿16,190 and Slim Disc ฿19,490, both unavailable (checked 21 Dec).",
+        "Shopee needs a login, so it wasn't checked; Lazada showed only third-party sellers."
+      ]
+    },
+    {
+      "id": "apple-watch",
+      "title": "Apple Watch & iPhone 16+",
+      "kind": "product",
+      "summary": "No new lower price on 22 Dec. iPhone 18 Pro Max 256GB is still ฿49,990 LazFlash at Lazada Apple Flagship (was ฿52,900), in stock, ฿1,710 below Advice iStore ฿51,700 after ADVHNY. New ฿100 'Christmas Wishlist' discount at Studio7 and BaNANA: iPhone 17 Pro 256GB ฿39,880 and 17 Pro Max 256GB ฿44,880, ฿100 below iStudio by SPVi (BaNANA says it ends 22 Dec 23:59). Apple Watch lows unchanged: SE 3 GPS 40mm ฿7,290 LazFlash at Lazada; Series 12 GPS 42mm ฿12,320, GPS 46mm ฿14,320, Cellular 42mm ฿16,320 at Advice iStore; Ultra 4 Alpine Loop ฿27,590 LazFlash. Advice iStore Ultra 4 Black Ocean Band back in stock at ฿29,450. Other iPhone lows: 16 128GB ฿29,990 Lazada; 17 256GB ฿33,990 Advice iStore; 18 Pro 256GB ฿47,700 Advice iStore.",
+      "sources": [
+        {
+          "label": "Lazada Apple Flagship – SE 3",
+          "url": "https://www.lazada.co.th/products/pdp-i16279577486.html"
+        },
+        {
+          "label": "Lazada Apple Flagship – Series 12 Cellular 42mm",
+          "url": "https://www.lazada.co.th/products/apple-watch-series-12-gps-cellular-42mm-aluminium-case-with-sport-band-i16279627492.html"
+        },
+        {
+          "label": "Advice iStore",
+          "url": "https://www.istore.co.th/"
+        },
+        {
+          "label": "Advice iStore – iPhone",
+          "url": "https://www.istore.co.th/product/iphone"
+        },
+        {
+          "label": "iStudio by SPVi – iPhone",
+          "url": "https://www.istudiobyspvi.com/en/pages/view-all-iphone"
+        },
+        {
+          "label": "Studio7 – iPhone",
+          "url": "https://www.studio7thailand.com/en/view-all/apple-iphone-series"
+        }
+      ],
+      "items": [
+        {
+          "id": "aw-lazada-se3-gps-40",
+          "name": "Apple Watch SE 3 GPS 40mm, Midnight Aluminium, Navy Sport Band",
+          "store": "Lazada · Apple Flagship Store",
+          "price": 7290,
+          "wasPrice": 8500,
+          "discountPct": 14,
+          "stock": "in_stock",
+          "note": "LazFlash price · Midnight Navy S/M in stock, M/L in stock · Starlight Sand S/M 40mm back, ฿7,560 · a second Lazada SE 3 listing has Starlight M/L 40mm at ฿7,290 · lowest checked for SE 3 GPS 40mm",
+          "badge": null,
+          "url": "https://www.lazada.co.th/products/pdp-i16279577486.html",
+          "image": "https://img.lazcdn.com/g/p/39f2a97cd9b022dae9f65bacdc6259a6.jpg_720x720q80.jpg_.webp",
+          "imageSource": "Lazada product image",
+          "imageMissing": false
+        },
+        {
+          "id": "aw-istore-se3-gps-40",
+          "name": "Apple Watch SE 3 GPS 40mm, Starlight Aluminium, Sand Sport Band M/L",
+          "store": "Advice iStore",
+          "price": 7400,
+          "wasPrice": 8500,
+          "discountPct": 13,
+          "stock": "in_stock",
+          "note": "In stock · Lazada Apple Flagship Midnight 40mm is ฿7,290 LazFlash",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/watch/apple-watch-se-3/apple-watch-se-3-with-sport-band/apple-watch-se-3-gps-40mm-starlight-aluminium-with-sand-sport-band-m-l-mjkw4sa-a-",
+          "image": "img/apple-watch/se3-gps40-starlight-sand.jpg",
+          "imageSource": "Advice iStore product image, saved locally (img.advice.co.th returns 403)",
+          "imageMissing": false
+        },
+        {
+          "id": "aw-istore-s12-gps-42",
+          "name": "Apple Watch Series 12 GPS 42mm, Light Gold Aluminium, Sand Sport Band S/M",
+          "store": "Advice iStore",
+          "price": 12320,
+          "wasPrice": 14900,
+          "discountPct": 17,
+          "stock": "in_stock",
+          "note": "In stock · lowest checked for GPS 42mm",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/watch/apple-watch-series-12/apple-watch-series-12-with-sport-band/apple-watch-series-12-gps-42mm-light-gold-aluminium-with-sand-sport-band-s-m-mjed4sa-a-",
+          "image": "https://img.advice.co.th/images_nas/pic_product4/A0186435/A0186435_1.jpg",
+          "imageSource": "Advice iStore og:image (hotlinked)",
+          "imageMissing": false,
+          "imageFallback": "img/apple-watch/s12-light-gold-sand.jpg"
+        },
+        {
+          "id": "aw-istore-s12-gps-46",
+          "name": "Apple Watch Series 12 GPS 46mm, Space Grey Aluminium, Navy Blue Sport Band M/L",
+          "store": "Advice iStore",
+          "price": 14320,
+          "wasPrice": 16900,
+          "discountPct": 15,
+          "stock": "in_stock",
+          "note": "In stock · lowest checked for GPS 46mm",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/watch/apple-watch-series-12/apple-watch-series-12-with-sport-band/apple-watch-series-12-gps-46mm-space-grey-aluminium-with-navy-blue-sport-band-m-l-mjej4sa-a-",
+          "image": "https://img.advice.co.th/images_nas/pic_product4/A0186440/A0186440_1.jpg",
+          "imageSource": "Advice iStore og:image (hotlinked)",
+          "imageMissing": false,
+          "imageFallback": "img/apple-watch/s12-space-grey-navy.jpg"
+        },
+        {
+          "id": "aw-istore-s12-cell-42",
+          "name": "Apple Watch Series 12 GPS + Cellular 42mm, Space Grey Aluminium, Navy Blue Sport Band S/M",
+          "store": "Advice iStore",
+          "price": 16320,
+          "wasPrice": 18900,
+          "discountPct": 14,
+          "stock": "in_stock",
+          "note": "In stock · lowest checked for Cellular 42mm",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/watch/apple-watch-series-12/apple-watch-series-12-with-sport-band/apple-watch-series-12-gps-plus-cellular-42mm-space-grey-aluminium-with-navy-blue-sport-band-s-m-mjfx4sa-a-",
+          "image": "img/apple-watch/s12-cell42-space-grey-navy.jpg",
+          "imageSource": "Advice iStore product image, saved locally (img.advice.co.th returns 403)",
+          "imageMissing": false
+        },
+        {
+          "id": "aw-lazada-s12-cell-42",
+          "name": "Apple Watch Series 12 GPS + Cellular 42mm, Aluminium Case with Sport Band",
+          "store": "Lazada · Apple Flagship Store",
+          "price": 16650,
+          "wasPrice": 18900,
+          "discountPct": 12,
+          "stock": "out_of_stock",
+          "note": "Sold out today (was low stock on 20 Dec) · Black S/M 42mm · Advice iStore Cellular 42mm is ฿16,320, in stock",
+          "badge": null,
+          "url": "https://www.lazada.co.th/products/apple-watch-series-12-gps-cellular-42mm-aluminium-case-with-sport-band-i16279627492.html",
+          "image": "https://img.lazcdn.com/g/p/17f37974fdd00855aa4f1588af5b3753.jpg_720x720q80.jpg_.webp",
+          "imageMissing": false
+        },
+        {
+          "id": "aw-lazada-ultra4-alpine",
+          "name": "Apple Watch Ultra 4 GPS + Cellular 49mm Titanium Case with Alpine Loop",
+          "store": "Lazada · Apple Flagship Store",
+          "price": 27590,
+          "wasPrice": 29900,
+          "discountPct": 8,
+          "stock": "in_stock",
+          "note": "LazFlash price · Black Burgundy Medium in stock, Natural Desert Medium low stock · Small and Large out of stock · lowest checked for Ultra 4",
+          "badge": null,
+          "url": "https://www.lazada.co.th/products/pdp-i16281118071.html",
+          "image": "https://img.lazcdn.com/g/p/92527cdacb7363e07e45d0aed612907b.jpg_720x720q80.jpg_.webp",
+          "imageSource": "Lazada product image",
+          "imageMissing": false
+        },
+        {
+          "id": "aw-lazada-ultra4-ocean",
+          "name": "Apple Watch Ultra 4 GPS + Cellular 49mm Titanium Case with Ocean Band",
+          "store": "Lazada · Apple Flagship Store",
+          "price": 29800,
+          "wasPrice": 29900,
+          "discountPct": 0,
+          "stock": "in_stock",
+          "note": "Up from ฿29,735 on 18 Dec · Black and Natural Ocean Band both ฿29,800, in stock · Studio7 and BaNANA also ฿29,800",
+          "badge": null,
+          "url": "https://www.lazada.co.th/products/pdp-i16279631648.html",
+          "image": "https://img.lazcdn.com/g/p/766d12151994cd8636c15c51c365e123.jpg_720x720q80.jpg_.webp",
+          "imageMissing": false
+        },
+        {
+          "id": "aw-istore-ultra4",
+          "name": "Apple Watch Ultra 4 GPS + Cellular 49mm, Natural Titanium, Translucent Grey Ocean Band",
+          "store": "Advice iStore",
+          "price": 29450,
+          "wasPrice": 29900,
+          "discountPct": 1,
+          "stock": "out_of_stock",
+          "note": "Natural Ocean Band out of stock · Black Ocean Band back in stock on 22 Dec at ฿29,450 · other Ultra 4 bands at Advice iStore are ฿29,450, in stock",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/watch/apple-watch-ultra-4/apple-watch-ultra-4-with-ocean-band/apple-watch-ultra-4-gps-plus-cellular-49mm-natural-titanium-with-translucent-grey-ocean-band-mjad4sa-a-",
+          "image": "https://img.advice.co.th/images_nas/pic_product4/A0186494/A0186494_1.jpg",
+          "imageSource": "Advice iStore og:image (hotlinked)",
+          "imageMissing": false,
+          "imageFallback": "img/apple-watch/ultra4-natural.jpg"
+        },
+        {
+          "id": "iph-istore-16-128",
+          "name": "Apple iPhone 16 128GB, Pink (MYEA3ZP/A)",
+          "store": "Advice iStore",
+          "price": 30000,
+          "wasPrice": 30900,
+          "discountPct": 3,
+          "stock": "in_stock",
+          "note": "In stock · Lazada Apple Flagship iPhone 16 128GB is now ฿29,990, ฿10 lower · free film (฿290) with QR on receipt",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/iphone/iphone-16/iphone-16/apple-iphone-16-128gb-pink-myea3zp-a-",
+          "image": "img/iphone/istore-iphone16-128-pink.jpg",
+          "imageSource": "Advice iStore product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-istore-17-256",
+          "name": "Apple iPhone 17 256GB, White (MG6K4ZP/A)",
+          "store": "Advice iStore",
+          "price": 33990,
+          "wasPrice": 34900,
+          "discountPct": 3,
+          "stock": "in_stock",
+          "note": "In stock · lowest checked for iPhone 17 · Studio7 (Lavender) and iStudio by SPVi (Mist Blue) ฿34,900",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/iphone/iphone-17/iphone-17/apple-iphone-17-256gb-white-mg6k4zp-a-",
+          "image": "img/iphone/istore-iphone17-256-white.jpg",
+          "imageSource": "Advice iStore product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-spvi-17pro-256",
+          "name": "Apple iPhone 17 Pro 256GB, Cosmic Orange",
+          "store": "iStudio by SPVi",
+          "price": 39980,
+          "wasPrice": 43900,
+          "discountPct": 9,
+          "stock": "in_stock",
+          "note": "In stock · ฿3,920 off · Studio7 and BaNANA now ฿39,880 with the ฿100 Christmas Wishlist discount (BaNANA ends 22 Dec 23:59) · Advice iStore ฿38,990 but out of stock",
+          "badge": null,
+          "url": "https://www.istudiobyspvi.com/en/products/iphone-17-pro-mg8h4zp-a",
+          "image": "img/iphone/spvi-iphone17pro-256-cosmic-orange.jpg",
+          "imageSource": "iStudio by SPVi product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-spvi-17promax-256",
+          "name": "Apple iPhone 17 Pro Max 256GB, Cosmic Orange",
+          "store": "iStudio by SPVi",
+          "price": 44980,
+          "wasPrice": 48900,
+          "discountPct": 8,
+          "stock": "in_stock",
+          "note": "In stock · ฿3,920 off · Studio7 and BaNANA now ฿44,880 with the ฿100 Christmas Wishlist discount (BaNANA ends 22 Dec 23:59) · Advice iStore ฿44,090 but out of stock · Lazada Apple Flagship Silver ฿44,815 sold out",
+          "badge": null,
+          "url": "https://www.istudiobyspvi.com/en/products/iphone-17-pro-mfyn4zp-a",
+          "image": "img/iphone/spvi-iphone17promax-256-cosmic-orange.jpg",
+          "imageSource": "iStudio by SPVi product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-istore-18pro-256",
+          "name": "Apple iPhone 18 Pro 256GB, Black (MJRP4ZP/A)",
+          "store": "Advice iStore",
+          "price": 47700,
+          "wasPrice": 48900,
+          "discountPct": 2,
+          "stock": "in_stock",
+          "note": "In stock · lowest checked for iPhone 18 Pro · free gifts worth ฿1,170 · iStudio by SPVi ฿47,900, Studio7 ฿48,900",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/iphone/iphone-18/iphone-18-pro/apple-iphone-18-pro-256gb-black-mjrp4zp-a-",
+          "image": "img/iphone/istore-iphone18pro-256-black.jpg",
+          "imageSource": "Advice iStore product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-spvi-18promax-256",
+          "name": "Apple iPhone 18 Pro Max 256GB, Black",
+          "store": "iStudio by SPVi",
+          "price": 51900,
+          "wasPrice": 52900,
+          "discountPct": 2,
+          "stock": "in_stock",
+          "note": "In stock · ฿1,000 off · Lazada Apple Flagship 18 Pro Max 256GB is now ฿49,990 LazFlash; Advice iStore ฿51,700 after code ADVHNY",
+          "badge": null,
+          "url": "https://www.istudiobyspvi.com/en/products/iphone-18-pro-mjxn4zp-a",
+          "image": "img/iphone/spvi-iphone18promax-256-black.jpg",
+          "imageSource": "iStudio by SPVi product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-lazada-16-128",
+          "name": "Apple iPhone 16 128GB, White",
+          "store": "Lazada · Apple Flagship Store",
+          "price": 29990,
+          "wasPrice": 30900,
+          "discountPct": 3,
+          "stock": "in_stock",
+          "note": "In stock · lowest checked for iPhone 16 128GB · White selected on the page; Black also listed · ฿10 below Advice iStore ฿30,000 · Lazada shows ฿29,990.00, was ฿30,900.00, -3%",
+          "badge": null,
+          "url": "https://www.lazada.co.th/products/pdp-i5347678752.html",
+          "image": "img/iphone/lazada-iphone16-128.jpg",
+          "imageSource": "Lazada product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-istore-18promax-256",
+          "name": "Apple iPhone 18 Pro Max 256GB, Black (MJXN4ZP/A)",
+          "store": "Advice iStore",
+          "price": 51700,
+          "wasPrice": 52900,
+          "discountPct": 2,
+          "stock": "in_stock",
+          "note": "In stock · ฿51,700 is shelf ฿52,900 minus code ADVHNY (฿1,200), which still applies · Lazada Apple Flagship 18 Pro Max 256GB is now ฿49,990 LazFlash, ฿1,710 lower",
+          "badge": null,
+          "url": "https://www.istore.co.th/productdetails/iphone/iphone-18/iphone-18-pro-max/apple-iphone-18-pro-max-256gb-black-mjxn4zp-a-",
+          "image": "img/iphone/istore-iphone18promax-256-black.jpg",
+          "imageSource": "Advice product image, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "iph-lazada-18promax-256",
+          "name": "Apple iPhone 18 Pro Max 256GB, Burgundy",
+          "store": "Lazada · Apple Flagship Store",
+          "price": 49990,
+          "wasPrice": 52900,
+          "discountPct": 6,
+          "stock": "in_stock",
+          "note": "LazFlash price · in stock in Burgundy, Glacier and Black · lowest checked for iPhone 18 Pro Max 256GB, ฿1,710 below Advice iStore ฿51,700 after ADVHNY · LazFlash countdown showed about 2 days 13 h left (ends around 24 Dec)",
+          "badge": null,
+          "url": "https://www.lazada.co.th/products/pdp-i16250882783.html",
+          "image": "img/iphone/lazada-iphone18promax-256.jpg",
+          "imageSource": "Lazada product image, saved locally",
+          "imageMissing": false
+        }
+      ],
+      "notes": [
+        "LazFlash prices are time-limited flash-sale prices; check the live page before buying.",
+        "Shopee needs a login, so it wasn't checked.",
+        "iPhone 16 and newer models sold in Thailand in Dec 2026: iPhone 16, 16e, 16 Plus, 17, 17e, 17 Pro, 17 Pro Max, iPhone Air, iPhone 18 Pro, 18 Pro Max and iPhone Duo. iPhone items carry ids starting with iph-."
+      ]
+    },
+    {
+      "id": "club21",
+      "title": "Club 21 End of Season Sale",
+      "kind": "product",
+      "summary": "2,935 products in the sale feed (2,929 on 21 Dec; 28 added, 22 removed). No price drops. The Fear of God Essentials Waffle Sports Tank ฿1,650 is gone from the sale (page 404) and was removed. The other ten standouts are still in stock at the same prices and sizes. New items are only 40% off; the cheapest is Black Score Balencibear Mini T-Shirt ฿2,340. No new standout steal.",
+      "sources": [
+        {
+          "label": "Club 21 End of Season Sale",
+          "url": "https://th.club21.com/collections/promotion-end-of-season-sale"
+        },
+        {
+          "label": "Shopify products.json feed",
+          "url": "https://th.club21.com/collections/promotion-end-of-season-sale/products.json?limit=250&page=1"
+        }
+      ],
+      "items": [
+        {
+          "id": "c21-norse-barbour-bucket",
+          "name": "Norse Projects × Barbour Waxed Cotton Bucket Hat (Workwear Blue)",
+          "store": "Club 21",
+          "price": 1770,
+          "wasPrice": 5900,
+          "discountPct": 70,
+          "stock": "in_stock",
+          "note": "One size · in stock",
+          "badge": null,
+          "url": "https://th.club21.com/products/norse-project-n80-0162-workwear-blue-waxed-cotton-bucket-hat-workwear-blu-hats",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/NORSE_PROJECTS_Waxed_Cotton_Bucket_Hat_Blue.jpg?v=1790928930",
+          "imageSource": "Shopify product image (products.json)",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-mother-lil-goodie",
+          "name": "MOTHER The Lil Goodie Goodie tee (Baby Im A Loser)",
+          "store": "Club 21",
+          "price": 1770,
+          "wasPrice": 5900,
+          "discountPct": 70,
+          "stock": "in_stock",
+          "note": "Sizes M and L",
+          "badge": null,
+          "url": "https://th.club21.com/products/mother-denim-8341-944-bil-the-lil-goodie-goodie-baby-im-a-lo-t-shirts",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/The_Lil_Goodie_Goodie_Baby_Im_A_Loser.jpg?v=1756112264",
+          "imageSource": "Shopify product image (products.json)",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-hos-putting-shorts",
+          "name": "House of Sunny Putting Shorts (Green Check)",
+          "store": "Club 21",
+          "price": 1770,
+          "wasPrice": 5900,
+          "discountPct": 70,
+          "stock": "in_stock",
+          "note": "Sizes M and L",
+          "badge": null,
+          "url": "https://th.club21.com/products/house-of-sunny-vol25172-green-check-putting-short-green-check-shorts",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/VOL25171PUTTINGPOLOMENS-3_VOL25172GREENCHECK.jpg?v=1749537504",
+          "imageSource": "Shopify product image (products.json)",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-cp-logo-tee",
+          "name": "C.P. Company Embroidered Logo T-Shirt (Fallen Rock)",
+          "store": "Club 21",
+          "price": 2250,
+          "wasPrice": 7500,
+          "discountPct": 70,
+          "stock": "in_stock",
+          "note": "Sizes S and M",
+          "badge": null,
+          "url": "https://th.club21.com/products/c-p-company-19cmts111a-110301w-356-t-shirts-short-sleeve-in-me-fallen-rock-t-shirt",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/C-P-Company-Mercerized-30-2-Jersey-Twisted-Short-Sleeve-Logo-T-Shirt-Fallen-Rock-19-CMTS111-A-110301-W.jpg?v=1796025564",
+          "imageSource": "Shopify product image (products.json)",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-fog-kids-hoodie",
+          "name": "Fear of God Essentials Kids Embossed Classic Hoodie (Crimson)",
+          "store": "Club 21",
+          "price": 2670,
+          "wasPrice": 8900,
+          "discountPct": 70,
+          "stock": "in_stock",
+          "note": "Size 4/5 only",
+          "badge": null,
+          "url": "https://th.club21.com/products/fear-of-god-essentials-785ho252301k-crimson-kids-classic-hoodie-crimson-sweater",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/Kids_Embossed_Classic_Hoodie_Crimson.jpg?v=1766565129",
+          "imageSource": "Shopify product image (products.json)",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-autry-hyperway",
+          "name": "Autry Hyperway Sneakers, Women (Purple/Silver)",
+          "store": "Club 21",
+          "price": 2970,
+          "wasPrice": 9900,
+          "discountPct": 70,
+          "stock": "in_stock",
+          "note": "Size 35 only",
+          "badge": null,
+          "url": "https://th.club21.com/products/autry-hylw-um11-purple-silv-hyperway-low-wom-purple-silv-shoes",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/Hyperway_Sneakers_Women_Purple_Silver.jpg?v=1768213759",
+          "imageSource": "Shopify product image (products.json)",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-rb-mercer-hobo",
+          "name": "rag & bone Mercer Small Hobo (Gold)",
+          "store": "Club 21",
+          "price": 4170,
+          "wasPrice": 13900,
+          "discountPct": 70,
+          "stock": "in_stock",
+          "note": "In stock",
+          "badge": null,
+          "url": "https://th.club21.com/products/rag-bone-me100901-gol-mercer-small-hobo-gol-bags",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/Mercer_Small_Hobo_Gold.jpg?v=1755835088",
+          "imageSource": "Shopify product image (products.json)",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-como-hand-wash",
+          "name": "COMO Shambhala Invigorate Hand Wash 380ml",
+          "store": "Club 21",
+          "price": 520,
+          "wasPrice": 1300,
+          "discountPct": 60,
+          "stock": "in_stock",
+          "note": "Cheapest item in the sale",
+          "badge": null,
+          "url": "https://th.club21.com/products/como-alghdwashinv380ml-cs-invigorate-hand-wash-380-380ml-toiletries",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/COMO_Shambhala_Invigorate_Hand_Wash_380_ml..jpg?v=1779088654",
+          "imageSource": "Shopify product image (products.json)",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-rb-ultra-featherweight-ava",
+          "name": "rag & bone Ultra Featherweight Ava Top (Tilden)",
+          "store": "Club 21",
+          "price": 3570,
+          "wasPrice": 11900,
+          "discountPct": 70,
+          "stock": "in_stock",
+          "note": "Size 2 only · added to the sale 17 Dec",
+          "badge": null,
+          "url": "https://th.club21.com/products/rag-bone-wdd25pa005uftl-tildn-ultra-featherweight-ava-top-tildn-tops",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/Ultra_Featherweight_Ava_Top_Tilden.jpg?v=1750235802",
+          "imageMissing": false
+        },
+        {
+          "id": "c21-blackjack-analog-assassin-tee",
+          "name": "Blackjack Analog Assassin Tee (White)",
+          "store": "Club 21",
+          "price": 1400,
+          "wasPrice": 3500,
+          "discountPct": 60,
+          "stock": "in_stock",
+          "note": "Size S only · added to the sale 18 Dec · other sizes out of stock",
+          "badge": null,
+          "url": "https://th.club21.com/products/blackjack-lc-aas-0915k-analog-tee-white-t-shirt",
+          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/Analog_Assassin_Tee_White.jpg?v=1770346908",
+          "imageSource": "Club 21 Shopify product image",
+          "imageMissing": false
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "trading-cards",
+      "title": "Trading cards (Toys\"R\"Us & Kidz and Kai)",
+      "kind": "product",
+      "summary": "No change on 22 Dec. Toys\"R\"Us still has the Pokémon MA5 booster pack at ฿49, in stock; MA7 is still not on sale there or at Kidz and Kai. Kidz and Kai's Topps Turbo Attax 2023 F1 Starter is still ฿99 (80% off), and the Topps Real Madrid Collector Tin 2026/27 is still ฿1,490 (was ฿2,500, 40% off). No new card releases or restocks.",
+      "sources": [
+        {
+          "label": "Toys\"R\"Us Thailand",
+          "url": "https://www.toysrus.co.th/"
+        },
+        {
+          "label": "Kidz and Kai",
+          "url": "https://kidzandkai.com/"
+        }
+      ],
+      "items": [
+        {
+          "id": "tc-tru-ma5-pack",
+          "name": "Pokémon Card Game Booster Pack MA5(56), Thai version",
+          "store": "Toys\"R\"Us",
+          "price": 49,
+          "wasPrice": null,
+          "discountPct": null,
+          "stock": "in_stock",
+          "note": "In stock · normal price",
+          "badge": null,
+          "url": "https://www.toysrus.co.th/th-th/pokemon-card-game-booster-pack-ma556-thai-version-10151268.html",
+          "image": "https://www.toysrus.co.th/dw/image/v2/BDGJ_PRD/on/demandware.static/-/Sites-master-catalog-toysrus/default/dwa503bfaa/9/b/d/1/9bd1d3a60ff6d11776af845212662df64032bad4_10151268_i1.jpg?sw=500&sh=500&q=75",
+          "imageSource": "store",
+          "imageMissing": false
+        },
+        {
+          "id": "tc-kk-turbo-attax-2023",
+          "name": "Topps Turbo Attax 2023 F1 Starter Pack",
+          "store": "Kidz and Kai",
+          "price": 99,
+          "wasPrice": 499,
+          "discountPct": 80,
+          "stock": "in_stock",
+          "note": "In stock",
+          "badge": null,
+          "url": "https://kidzandkai.com/products/turbo-attax-2023-063761",
+          "image": "https://cdn.shopify.com/s/files/1/0821/2555/3880/files/kidkai.Turbo-Attax-2023-F1F-Starter-Pack-1.png?v=1781242198",
+          "imageSource": "store",
+          "imageMissing": false
+        },
+        {
+          "id": "tc-kk-real-madrid-tin-2026",
+          "name": "Topps Real Madrid Collector Tin 2026/27",
+          "store": "Kidz and Kai",
+          "price": 1490,
+          "wasPrice": 2500,
+          "discountPct": 40,
+          "stock": "in_stock",
+          "note": "In stock · 40% off · listed 19 Dec 2026",
+          "badge": null,
+          "url": "https://kidzandkai.com/products/topps-real-madrid-collector-tin-2026-27-fgc007490-topps-collection",
+          "image": "https://cdn.shopify.com/s/files/1/0821/2555/3880/files/kidzandkai.Topps-Real-Madrid-Collector-Tin-2026-27-1.png?v=1797401937",
+          "imageSource": "Shopify product image",
+          "imageMissing": false
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "loft",
+      "title": "Loft Bangkok",
+      "kind": "promo",
+      "summary": "No new Loft promotion on 22 Dec. Still running: BOXING DAY at LOFT, 21–25 Dec 2026 — ONESIAM members using the ONESIAM SuperApp who spend ฿300 or more per receipt get a free gift worth up to ฿1,599 (Siam Paragon 4F, Siam Discovery 2F, ICONSIAM 3F); LOFT × ShopeePay ฿300 off at Siam Discovery 2F until 31 Jan 2027; and ONESIAM KBank \"Magical Celebration\" LOFT up to 90% off until 10 Jan 2027. New Loft posts since 21 Dec are product features only (Hello Kitty × FOFO Ceramics, DOIY and EAT MY SOCKS). No product deals on Loft's website.",
+      "sources": [
+        {
+          "label": "ONESIAM · KBank THE MAGICAL CELEBRATION",
+          "url": "https://www.onesiam.com/th/privilege/kbank-the-magical-celebration-2026"
+        },
+        {
+          "label": "Participating shops PDF (Siam Center / Siam Discovery)",
+          "url": "https://campaign.onesiam.com/viz/wp-content/uploads/2026/11/Participating-Shop-of-SIAM-CENTER-SIAM-DISCOVERY-THE-MAGICAL-CELEBRATION-2027.pdf"
+        },
+        {
+          "label": "LOFT Bangkok · ShopeePay promotion (Instagram)",
+          "url": "https://www.instagram.com/loftbangkok/p/Dgua9wPkr_7/"
+        }
+      ],
+      "items": [
+        {
+          "id": "loft-onesiam-kbank",
+          "name": "KBank THE MAGICAL CELEBRATION – LOFT up to 90% off",
+          "store": "ONESIAM (Siam Discovery 2F, Siam Paragon 4F)",
+          "price": null,
+          "wasPrice": null,
+          "discountPct": null,
+          "stock": "promo",
+          "note": "Mall campaign, 4 Dec 2026 – 10 Jan 2027 · \"LOFT ส่วนลดสูงสุด 90%\" in the participating-shop lists · items not specified",
+          "badge": null,
+          "url": "https://www.onesiam.com/th/privilege/kbank-the-magical-celebration-2026",
+          "image": "img/loft/onesiam-kbank-magical-celebration.jpg",
+          "imageSource": "ONESIAM campaign banner (og:image), saved locally",
+          "imageMissing": false,
+          "priceText": "Up to 90% off"
+        },
+        {
+          "id": "loft-shopeepay-siam-discovery",
+          "name": "LOFT × ShopeePay – ฿300 off + extra brand discounts",
+          "store": "LOFT Siam Discovery (2F)",
+          "price": null,
+          "priceText": "฿300 off with ShopeePay",
+          "wasPrice": null,
+          "discountPct": null,
+          "stock": "promo",
+          "note": "Until 31 Jan 2027 · ฿300 off when paying with ShopeePay (minimum per receipt ฿1,000 on Facebook, ฿1,300 on Instagram) · extra off regular-priced items: Wpc. 15%, TYESO 20%, BISQUE 20%, HOBONICHI TECHO 10%, OMCC 30% · posted 9 Dec 2026, first listed here 18 Dec",
+          "badge": null,
+          "url": "https://www.instagram.com/loftbangkok/p/Dgua9wPkr_7/",
+          "image": "img/loft/loft-shopeepay.jpg",
+          "imageSource": "LOFT Instagram carousel slide, saved locally",
+          "imageMissing": false
+        },
+        {
+          "id": "loft-boxing-day-2026",
+          "name": "BOXING DAY at LOFT – free gift worth up to ฿1,599",
+          "store": "LOFT Siam Paragon 4F, Siam Discovery 2F, ICONSIAM 3F",
+          "price": null,
+          "priceText": "Free gift up to ฿1,599",
+          "wasPrice": null,
+          "discountPct": null,
+          "stock": "promo",
+          "note": "21–25 Dec 2026 · ONESIAM members using the ONESIAM SuperApp who spend ฿300 or more per receipt get 1 free assorted gift worth up to ฿1,599 · gifts limited · posted on Facebook and Instagram 20 Dec 2026, 19:00",
+          "badge": null,
+          "url": "https://www.instagram.com/p/DhK2ouysSJy/",
+          "image": "img/loft/loft-boxing-day-2026.jpg",
+          "imageSource": "LOFT Facebook post image, saved locally",
+          "imageMissing": false
+        }
+      ],
+      "notes": [
+        "Loft website banners, events and product JSON unchanged on 21 Dec (no product deals).",
+        "The PILOT Exclusive buy-3-get-2-gifts offer at LOFT Siam Discovery ended Sun 20 Dec 2026 at 20:00."
+      ]
+    },
+    {
+      "id": "auctions",
+      "title": "Government auctions (AMLO, ONCB, Customs)",
+      "kind": "auction",
+      "summary": "No new luxury-lot auction announced on 22 Dec. Today, Tue 22 Dec, the AMLO car sale 23/2569 is under way (Ferrari 296 GTS from ฿15M today; McLaren 765LT from ฿25M on 24 Dec), and the Suvarnabhumi Customs sale runs 10:00–12:00 (Rolex Daytona from ฿1.28M). AMLO notices dated 21 Dec withdraw lot 161 (Mercedes-Benz E 200 Coupé) and lot 173 (Yamaha TMAX) and correct the plate of lot 174, the yellow Lamborghini Huracán LP 610-4, to ฎณ ๑๑๓๓; those lots are on Thu 24 Dec. Next upcoming: ONCB Region 5 Chiang Mai, Fri 25 Dec.",
+      "fullListUrl": "https://cursor.com/canvas/store-7c438478-dc5a-48d7-9a8c-782355bbfd58/357dd025-2e86-4272-b1e6-0643ee49633d",
+      "fullListLabel": "Full lot lists with photos (auction page)",
+      "sources": [
+        {
+          "label": "ONCB Region 1 auction",
+          "url": "https://www.oncb.go.th/auction/2501"
+        },
+        {
+          "label": "AMLO announcement 23/2569",
+          "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20476"
+        },
+        {
+          "label": "AMLO lot list & photo book",
+          "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+        },
+        {
+          "label": "Customs announcement 27/2569 (PDF)",
+          "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+        },
+        {
+          "label": "Suvarnabhumi Customs auction page",
+          "url": "https://suvarnabhumipassenger.customs.go.th/th/auction-event"
+        }
+      ],
+      "events": [
+        {
+          "id": "oncb-r1",
+          "agency": "ONCB Region 1",
+          "name": "Sale of seized goods no. 4/2569",
+          "saleDates": "Thu 17 Dec 2026, from 10:00",
+          "viewing": "Sale day only, 17 Dec, 07:30–09:45",
+          "place": "ONCB Region 1 office, Pathum Thani",
+          "lots": "65 listed, 2 cancelled",
+          "url": "https://www.oncb.go.th/auction/2501",
+          "status": "past",
+          "note": "Sale held Thu 17 Dec 2026"
+        },
+        {
+          "id": "customs-svb",
+          "agency": "Suvarnabhumi Customs",
+          "name": "Seized goods auction, announcement 27/2569",
+          "saleDates": "Tue 22 Dec 2026, 10:00–12:00",
+          "viewing": "Mon 21 Dec 2026, 13:00–16:00",
+          "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+          "lots": "66 luxury lots",
+          "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46",
+          "status": "upcoming"
+        },
+        {
+          "id": "amlo-23-2569",
+          "agency": "AMLO",
+          "name": "AMLO auction 23/2569",
+          "saleDates": "22–24 Dec 2026, from 10:00 (lots 1–65 on 22 Dec · 66–130 on 23 Dec · 131–215 on 24 Dec)",
+          "viewing": "Viewing finished (last day at Srinakarin, Fri 18 Dec)",
+          "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+          "lots": "215 (182 vehicles)",
+          "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20476",
+          "status": "upcoming",
+          "note": "Unsold lots go again Wed 30 Dec, 08:30 · AMLO notices 21 Dec: lot 161 (Mercedes-Benz E 200 Coupé) and lot 173 (Yamaha TMAX) withdrawn; lot 174 plate corrected to ฎณ ๑๑๓๓"
+        }
+      ],
+      "groups": [
+        {
+          "id": "amlo",
+          "title": "AMLO car sale 23/2569 · 22–24 Dec",
+          "items": [
+            {
+              "id": "amlo-147",
+              "agency": "AMLO",
+              "lot": "147",
+              "name": "McLaren 765LT, white",
+              "startPrice": 25000000,
+              "date": "Thu 24 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Red plate · remote key · AMLO will not issue registration documents",
+              "image": "img/auctions/amlo-147.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-139",
+              "agency": "AMLO",
+              "lot": "139",
+              "name": "Ferrari SF90 Spider, grey/black",
+              "startPrice": 20000000,
+              "date": "Thu 24 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2023 · key",
+              "image": "img/auctions/amlo-139.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-57",
+              "agency": "AMLO",
+              "lot": "57",
+              "name": "Ferrari 296 GTS, red/grey",
+              "startPrice": 15000000,
+              "date": "Tue 22 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2023 · no key · sold with registration book",
+              "image": "img/auctions/amlo-57.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-42",
+              "agency": "AMLO",
+              "lot": "42",
+              "name": "Ferrari 488 GTB, red",
+              "startPrice": 12000000,
+              "date": "Tue 22 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2017 · key",
+              "image": "img/auctions/amlo-42.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-119",
+              "agency": "AMLO",
+              "lot": "119",
+              "name": "Rolls-Royce Dawn, dark blue",
+              "startPrice": 12000000,
+              "date": "Wed 23 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2017 · sold with registration book",
+              "image": "img/auctions/amlo-119.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-141",
+              "agency": "AMLO",
+              "lot": "141",
+              "name": "Porsche 911 Turbo S Cabriolet, blue",
+              "startPrice": 12000000,
+              "date": "Thu 24 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2023 · key · sold with registration but no plate",
+              "image": "img/auctions/amlo-141.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-120",
+              "agency": "AMLO",
+              "lot": "120",
+              "name": "Lamborghini Huracán EVO Spyder, green",
+              "startPrice": 10000000,
+              "date": "Wed 23 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2020 · key",
+              "image": "img/auctions/amlo-120.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-140",
+              "agency": "AMLO",
+              "lot": "140",
+              "name": "Nissan GT-R Nismo Special Edition, grey/black",
+              "startPrice": 10000000,
+              "date": "Thu 24 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2023 · key",
+              "image": "img/auctions/amlo-140.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-174",
+              "agency": "AMLO",
+              "lot": "174",
+              "name": "Lamborghini Huracán LP 610-4 Coupé, yellow (MY 2016)",
+              "startPrice": 10000000,
+              "date": "Thu 24 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2016 · sold with registration book · plate corrected to ฎณ ๑๑๓๓ (AMLO notice 21 Dec)",
+              "image": "img/auctions/amlo-174.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-77",
+              "agency": "AMLO",
+              "lot": "77",
+              "name": "Lamborghini Huracán EVO RWD",
+              "startPrice": 8000000,
+              "date": "Wed 23 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2022 · key · listed as red, photos show blue",
+              "image": "img/auctions/amlo-77.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            },
+            {
+              "id": "amlo-11",
+              "agency": "AMLO",
+              "lot": "11",
+              "name": "Ferrari California T, red",
+              "startPrice": 6000000,
+              "date": "Tue 22 Dec 2026, from 10:00",
+              "place": "AMLO head office, 422 Phaya Thai Rd, Bangkok",
+              "note": "Reg. 2021 · key",
+              "image": "img/auctions/amlo-11.jpg",
+              "imageMissing": false,
+              "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20473"
+            }
+          ]
+        },
+        {
+          "id": "customs",
+          "title": "Suvarnabhumi Customs · 22 Dec",
+          "items": [
+            {
+              "id": "customs-19",
+              "agency": "Customs",
+              "lot": "19",
+              "name": "Rolex Cosmograph Daytona, steel, black diamond dial, with box and papers",
+              "startPrice": 1280000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-19.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-28",
+              "agency": "Customs",
+              "lot": "28",
+              "name": "Rolex Day-Date, rose gold, green dial, with box and papers",
+              "startPrice": 1260000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-28.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-32",
+              "agency": "Customs",
+              "lot": "32",
+              "name": "Rolex Day-Date, yellow gold, green dial, with box and papers",
+              "startPrice": 1160000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-32.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-30",
+              "agency": "Customs",
+              "lot": "30",
+              "name": "Hermès shoulder bag, green leather, 19×15 cm",
+              "startPrice": 720000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-30.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-39",
+              "agency": "Customs",
+              "lot": "39",
+              "name": "Rolex Datejust, steel and rose gold, brown dial, diamond bezel",
+              "startPrice": 560000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-39.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-29",
+              "agency": "Customs",
+              "lot": "29",
+              "name": "Rolex Sky-Dweller, steel, green dial, with box and papers",
+              "startPrice": 465000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-29.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-33",
+              "agency": "Customs",
+              "lot": "33",
+              "name": "Rolex Daytona, steel, black dial and bezel, with box and papers",
+              "startPrice": 440000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-33.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-20",
+              "agency": "Customs",
+              "lot": "20",
+              "name": "Chanel shoulder bag, black leather, 26×16 cm",
+              "startPrice": 280000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-20.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-7",
+              "agency": "Customs",
+              "lot": "7",
+              "name": "Cartier Drive de Cartier, steel, white dial, leather strap, with box and papers",
+              "startPrice": 270000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-7.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-1",
+              "agency": "Customs",
+              "lot": "1",
+              "name": "IWC Portugieser Chronograph Automatic, steel, leather strap, with warranty card",
+              "startPrice": 110000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-1.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-5",
+              "agency": "Customs",
+              "lot": "5",
+              "name": "Chaumet necklace, rose gold, diamond pendant, with certificate",
+              "startPrice": 80000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-5.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            },
+            {
+              "id": "customs-2",
+              "agency": "Customs",
+              "lot": "2",
+              "name": "Omega De Ville Co-Axial Chronometer, steel and gold, with cards",
+              "startPrice": 76000,
+              "date": "Tue 22 Dec 2026, 10:00–12:00",
+              "place": "Suvarnabhumi Airport passenger terminal, gates 8–9, 3rd floor",
+              "note": "",
+              "image": "img/auctions/customs-2.jpg",
+              "imageMissing": false,
+              "url": "https://old-www.customs.go.th/cont_strc_download_date.php?lang=th&top_menu=menu_homepage&current_id=14232b324149505e4e464a4f464b46"
+            }
+          ]
+        },
+        {
+          "id": "oncb",
+          "title": "ONCB Region 1 · 17 Dec · past",
+          "items": [
+            {
+              "id": "oncb-23",
+              "agency": "ONCB",
+              "lot": "23",
+              "name": "Isuzu flatbed tow truck",
+              "startPrice": 650000,
+              "date": "Thu 17 Dec 2026, from 10:00",
+              "place": "ONCB Region 1 office, Pathum Thani",
+              "note": "Reg. 2024 · road tax 1 yr 5 mo overdue",
+              "image": "img/auctions/oncb-23.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2501"
+            },
+            {
+              "id": "oncb-3",
+              "agency": "ONCB",
+              "lot": "3",
+              "name": "Isuzu D-Max pickup (2017)",
+              "startPrice": 270000,
+              "date": "Thu 17 Dec 2026, from 10:00",
+              "place": "ONCB Region 1 office, Pathum Thani",
+              "note": "No key · road tax 4 yr 8 mo overdue",
+              "image": "img/auctions/oncb-03.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2501"
+            },
+            {
+              "id": "oncb-8",
+              "agency": "ONCB",
+              "lot": "8",
+              "name": "Isuzu pickup, no roof",
+              "startPrice": 230000,
+              "date": "Thu 17 Dec 2026, from 10:00",
+              "place": "ONCB Region 1 office, Pathum Thani",
+              "note": "Reg. 2022 · 218,021 km",
+              "image": "img/auctions/oncb-08.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2501"
+            },
+            {
+              "id": "oncb-18",
+              "agency": "ONCB",
+              "lot": "18",
+              "name": "Pickup with side extensions (brand not stated)",
+              "startPrice": 220000,
+              "date": "Thu 17 Dec 2026, from 10:00",
+              "place": "ONCB Region 1 office, Pathum Thani",
+              "note": "Reg. 2025",
+              "image": "img/auctions/oncb-18.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2501"
+            },
+            {
+              "id": "oncb-12",
+              "agency": "ONCB",
+              "lot": "12",
+              "name": "Honda 4-door sedan",
+              "startPrice": 190000,
+              "date": "Thu 17 Dec 2026, from 10:00",
+              "place": "ONCB Region 1 office, Pathum Thani",
+              "note": "Reg. 2017 · 279,970 km",
+              "image": "img/auctions/oncb-12.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2501"
+            },
+            {
+              "id": "oncb-40",
+              "agency": "ONCB",
+              "lot": "40",
+              "name": "Sea-Doo jet ski with trailer",
+              "startPrice": 80000,
+              "date": "Thu 17 Dec 2026, from 10:00",
+              "place": "ONCB Region 1 office, Pathum Thani",
+              "note": "No registration shown",
+              "image": "img/auctions/oncb-40.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2501"
+            },
+            {
+              "id": "oncb-44",
+              "agency": "ONCB",
+              "lot": "44",
+              "name": "Apple iPhone 16 Pro Max",
+              "startPrice": 5500,
+              "date": "Thu 17 Dec 2026, from 10:00",
+              "place": "ONCB Region 1 office, Pathum Thani",
+              "note": "iCloud locked",
+              "image": "img/auctions/oncb-44.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2501"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "second-hand",
+      "title": "Second-Hand Market",
+      "kind": "secondhand",
+      "checkedAt": "2026-12-22T10:45:00+07:00",
+      "summary": "23 live second-hand listings from Thai sources only, checked Tue 22 Dec, about 10:45 AM Bangkok time. All 21 listings from 21 Dec are still live at the same prices; none removed. New today: Brandname Exchange HERMES Birkin 50, Graphite, 2006, ฿269,999 (member ฿239,999), and Komehyo HERMES Kelly 28, Biscuit, Rank AB, ฿520,000. Other listings: used Apple Watch Ultra 2/3 and iPhone 17 Pro Max from Houk & Bank; pre-owned Hermès, Chanel, Dior, Rolex, Omega, Cartier and Louis Vuitton from Brandname Exchange, Expert Watch and Komehyo Thailand; PSA 10 Pokémon slabs from Kira Cards; collectible cars from TaladROD. All prices are in Thai baht.",
+      "categories": [
+        {
+          "id": "tech",
+          "label": "Tech & Gaming"
+        },
+        {
+          "id": "luxury",
+          "label": "Luxury"
+        },
+        {
+          "id": "cards",
+          "label": "Trading Cards"
+        },
+        {
+          "id": "cars",
+          "label": "Cars & Collectibles"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Houk & Bank – used Apple Watch",
+          "url": "https://houkandbank.com/collections/apple-watch-%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87"
+        },
+        {
+          "label": "Houk & Bank – used iPhone",
+          "url": "https://houkandbank.com/collections/iphone-%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87"
+        },
+        {
+          "label": "Komehyo Thailand",
+          "url": "https://www.komehyo.co.th/th/product-list/"
+        },
+        {
+          "label": "Brandname Exchange",
+          "url": "https://brandnameexchange.net/products"
+        },
+        {
+          "label": "Expert Watch marketplace",
+          "url": "https://2.expert-watch.com/brand/Rolex"
+        },
+        {
+          "label": "Kira Cards – graded cards",
+          "url": "https://www.kira-cards.com/en/graded-cards"
+        },
+        {
+          "label": "TaladROD rare cars",
+          "url": "https://www.taladrod.com/w40/isch/schc.aspx?fno:scr"
+        }
+      ],
+      "items": [
+        {
+          "id": "sh-houkandbank-aw-ultra3",
+          "category": "tech",
+          "name": "Used Apple Watch Ultra 3 GPS + Cellular 49mm",
+          "store": "Houk & Bank",
+          "price": 16900,
+          "condition": "Used, good condition, works normally · shop warranty 3 months from receipt · Black or Gray",
+          "stock": "in_stock",
+          "url": "https://houkandbank.com/products/used-apple-watch-ultra-3",
+          "image": "img/second-hand/tech-houkandbank-aw-ultra3.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00",
+          "imageSource": "Houk & Bank product image (Apple product render)"
+        },
+        {
+          "id": "sh-houkandbank-aw-ultra2",
+          "category": "tech",
+          "name": "Used Apple Watch Ultra 2 GPS + Cellular 49mm",
+          "store": "Houk & Bank",
+          "price": 11500,
+          "condition": "Used (listed in the shop's used Apple Watch collection) · Black or Gray",
+          "stock": "in_stock",
+          "url": "https://houkandbank.com/products/used-apple-watch-ultra-2",
+          "image": "img/second-hand/tech-houkandbank-aw-ultra2.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00",
+          "imageSource": "Houk & Bank product image (Apple product render)"
+        },
+        {
+          "id": "sh-houkandbank-iphone17promax-256",
+          "category": "tech",
+          "name": "Used iPhone 17 Pro Max 256GB, Cosmic Orange",
+          "store": "Houk & Bank",
+          "price": 34900,
+          "condition": "Used, good condition · battery health 91% · body has marks from use · phone and third-party charging cable · shop warranty 3 months",
+          "stock": "in_stock",
+          "url": "https://houkandbank.com/products/used-iphone-17-pro-max-256gb-cosmic-orange-%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2-19",
+          "image": "img/second-hand/tech-houkandbank-iphone17promax.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00",
+          "imageSource": "Photo of the actual phone on the Houk & Bank product page"
+        },
+        {
+          "id": "sh-bne-chanel-boy-be2612149",
+          "category": "luxury",
+          "name": "CHANEL Boy 10\" bag, black caviar, ruthenium hardware, 2018",
+          "store": "Brandname Exchange",
+          "price": 79999,
+          "memberPrice": 73999,
+          "condition": "Used, good condition · hologram card, care book, box, dust bag · note: slight back sag, nail marks inside",
+          "stock": "in_stock",
+          "url": "https://brandnameexchange.net/product/chanel-bag-2018-black-13",
+          "image": "img/second-hand/lux-bne-chanel-boy-be2612149.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-bne-chanel-vanity-be2612158",
+          "category": "luxury",
+          "name": "CHANEL Small Vanity Case top-handle bag, black patent, microchip, 2022",
+          "store": "Brandname Exchange",
+          "price": 59999,
+          "memberPrice": 49999,
+          "condition": "Used, very good condition · dust bag, copy of authentication · minor signs of use",
+          "stock": "in_stock",
+          "url": "https://brandnameexchange.net/product/chanel-bag-black-13",
+          "image": "img/second-hand/lux-bne-chanel-vanity-be2612158.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-bne-dior-ladydior-be2612171",
+          "category": "luxury",
+          "name": "DIOR Lady Dior D-Lite Medium, grey, 2023",
+          "store": "Brandname Exchange",
+          "price": 69999,
+          "memberPrice": 64999,
+          "condition": "Used, very good condition · strap, care book, care card, dust bag, copy of receipt · glue marks, colour darkened",
+          "stock": "in_stock",
+          "url": "https://brandnameexchange.net/product/dior-bag-2023-grey-1",
+          "image": "img/second-hand/lux-bne-dior-ladydior-be2612171.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-expertwatch-gmt-batman-126710blnr",
+          "category": "luxury",
+          "name": "Rolex GMT-Master II \"Batman\" 126710BLNR, Jubilee, 40mm, 2021",
+          "store": "Expert Watch marketplace",
+          "price": 579000,
+          "condition": "Used, like new, still with protective film · full set (original card and box)",
+          "stock": "in_stock",
+          "url": "https://2.expert-watch.com/product/6b23b86ffdd91217bcca78d5",
+          "image": "img/second-hand/lux-expertwatch-gmt-batman-126710blnr.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-expertwatch-explorer1-214270",
+          "category": "luxury",
+          "name": "Rolex Explorer I 39mm, ref. 214270, warranty card 12/2018",
+          "store": "Expert Watch marketplace",
+          "price": 258000,
+          "condition": "Used, like new · full set (box and card 12/2018) · discontinued 39mm size",
+          "stock": "in_stock",
+          "url": "https://2.expert-watch.com/product/6b2244b0fdd91217bcca7824",
+          "image": "img/second-hand/lux-expertwatch-explorer1-214270.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-expertwatch-sub-kermit-16610lv",
+          "category": "luxury",
+          "name": "Rolex Submariner Date \"Kermit\" 16610LV, green bezel, 2005–2006",
+          "store": "Expert Watch marketplace",
+          "price": 315000,
+          "condition": "Used, good, running well (Cal. 3135) · watch only, no box or papers",
+          "stock": "in_stock",
+          "url": "https://2.expert-watch.com/product/6b1fb8811e7a68d3c7cab23c",
+          "image": "img/second-hand/lux-expertwatch-submariner-kermit-16610lv.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-komehyo-omega-speedmaster-pro",
+          "category": "luxury",
+          "name": "OMEGA Speedmaster Professional 42mm, ref. 311.30.42.30.01.006",
+          "store": "Komehyo Thailand",
+          "price": 180000,
+          "condition": "Pre-owned, Rank AB (hardly any signs of use) · hand-wound · Komehyo J-Park Sriracha branch · accessories not listed",
+          "stock": "in_stock",
+          "url": "https://www.komehyo.co.th/th/product/2600083658341-omega-speedmaster-pro-42mm/",
+          "image": "img/second-hand/lux-komehyo-omega-speedmaster-pro.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-komehyo-cartier-love-small-51",
+          "category": "luxury",
+          "name": "CARTIER Love ring, small model, size 51, ref. B4085800",
+          "store": "Komehyo Thailand",
+          "price": 170000,
+          "condition": "Pre-owned, Rank A (like new) · 18k rose gold with diamonds · Komehyo Central World branch",
+          "stock": "in_stock",
+          "url": "https://www.komehyo.co.th/th/product/2600083655074-cartier-love-small-51/",
+          "image": "img/second-hand/lux-komehyo-cartier-love-small.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-komehyo-lv-speedy30",
+          "category": "luxury",
+          "name": "LOUIS VUITTON Speedy 30, Monogram, ref. M41108",
+          "store": "Komehyo Thailand",
+          "price": 25000,
+          "condition": "Pre-owned, Rank AB (hardly any signs of use) · Komehyo Central Ladprao branch · accessories not listed",
+          "stock": "in_stock",
+          "url": "https://www.komehyo.co.th/th/product/2600083631368-louis-vuitton-speedy-30/",
+          "image": "img/second-hand/lux-komehyo-lv-speedy30.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-kiracards-psa10-altaria",
+          "category": "cards",
+          "name": "Pokémon Altaria AR 194/172 (S12a VSTAR Universe, Japanese), PSA 10",
+          "store": "Kira Cards",
+          "price": 1390,
+          "condition": "PSA 10 Gem Mint slab · only 1 left · Kira Cards, Patong, Phuket",
+          "stock": "in_stock",
+          "url": "https://www.kira-cards.com/en/product/pokemon-graded-altaria-s12a-194-172-psa10",
+          "image": "img/second-hand/cards-kiracards-psa10-altaria.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-kiracards-psa10-magneton",
+          "category": "cards",
+          "name": "Pokémon Magneton AR 112/106 (SV8 Super Electric Breaker, Japanese), PSA 10",
+          "store": "Kira Cards",
+          "price": 1690,
+          "condition": "PSA 10 Gem Mint slab · only 1 left · Kira Cards, Patong, Phuket",
+          "stock": "in_stock",
+          "url": "https://www.kira-cards.com/en/product/pokemon-graded-magneton-sv8-112-106-psa10",
+          "image": "img/second-hand/cards-kiracards-psa10-magneton.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-kiracards-psa10-blissey",
+          "category": "cards",
+          "name": "Pokémon Blissey Full Art 254 (VMAX Climax, Japanese), PSA 10",
+          "store": "Kira Cards",
+          "price": 2290,
+          "condition": "PSA 10 slab · only 1 left · Kira Cards, Patong, Phuket",
+          "stock": "in_stock",
+          "url": "https://www.kira-cards.com/en/product/pokemon-graded-blissey-vmax-climax-psa10",
+          "image": "img/second-hand/cards-kiracards-psa10-blissey.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-taladrod-bmw-m6-2936588",
+          "category": "cars",
+          "name": "2006 BMW M6 (E63), 5.0 V10, white",
+          "store": "TaladROD",
+          "price": 2490000,
+          "condition": "Used · 60,000 km · 7-speed SMG · imported car, carbon roof, modified suspension, brakes, wheels and exhaust",
+          "stock": "in_stock",
+          "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2936588",
+          "image": "img/second-hand/cars-taladrod-bmw-m6-e63-2936588.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-taladrod-bmw-z3-2909846",
+          "category": "cars",
+          "name": "1997 BMW Z3 1.9 Roadster, white, with hardtop",
+          "store": "TaladROD",
+          "price": 1390000,
+          "condition": "Used · 92,000 km · automatic · BMW Thailand car with service history · hardtop, books and 2 keys · seller's text also mentions ฿1,550,000, confirm the price with the seller",
+          "stock": "in_stock",
+          "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2909846",
+          "image": "img/second-hand/cars-taladrod-bmw-z3-2909846.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-taladrod-austin-mini-2907097",
+          "category": "cars",
+          "name": "1978 Austin Mini (Rover) 1.3, yellow, automatic",
+          "store": "TaladROD",
+          "price": 999000,
+          "condition": "Restored (seller: rebuilt with new parts throughout) · automatic · classic collectible",
+          "stock": "in_stock",
+          "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2907097",
+          "image": "img/second-hand/cars-taladrod-austin-mini-2907097.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-taladrod-bmw-730i-e38-2939208",
+          "category": "cars",
+          "name": "1996 BMW 730i (E38), brown, automatic",
+          "store": "TaladROD",
+          "price": 299000,
+          "condition": "One owner from new (seller) · Thai-delivered, early German-built lot · about 208,000 km · automatic · updated today",
+          "stock": "in_stock",
+          "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2939208",
+          "image": "img/second-hand/cars-taladrod-bmw-730i-e38-2939208.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-taladrod-peugeot-206cc-2939197",
+          "category": "cars",
+          "name": "2004 Peugeot 206 CC cabriolet, silver, automatic",
+          "store": "TaladROD",
+          "price": 279000,
+          "condition": "One owner (seller) · about 110,000 km · cabriolet · airbag recall done, seller says",
+          "stock": "in_stock",
+          "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2939197",
+          "image": "img/second-hand/cars-taladrod-peugeot-206cc-2939197.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-komehyo-hermes-birkin-ghillies-30",
+          "category": "luxury",
+          "name": "HERMES Birkin Ghillies 30, Swift, White + Gris Perle",
+          "store": "Komehyo Thailand",
+          "price": 360000,
+          "condition": "Pre-owned, Rank B (used, good condition, some signs of use) · Swift leather · Komehyo Central Bangna branch · accessories not listed · new arrival",
+          "stock": "in_stock",
+          "url": "https://www.komehyo.co.th/th/product/2600083644801-hermes-birkin-ghillies-30/",
+          "image": "img/second-hand/lux-komehyo-hermes-birkin-ghillies-30.jpg",
+          "imageSource": "Komehyo Thailand product photo 2600083644801",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:45:00+07:00"
+        },
+        {
+          "id": "sh-bne-hermes-birkin50-be2612217",
+          "category": "luxury",
+          "name": "HERMES Birkin 50, Graphite Clemence, palladium hardware, 2006 (stamp J)",
+          "store": "Brandname Exchange",
+          "price": 269999,
+          "memberPrice": 239999,
+          "condition": "Used, good condition · bag only, no accessories · note: wear on corners, scuffs on the strap · member price ฿239,999 · BNE Noble Curve branch · new on the list",
+          "stock": "in_stock",
+          "url": "https://brandnameexchange.net/product/hermes-bag-2006-graphite",
+          "image": "img/second-hand/lux-bne-hermes-birkin50-be2612217.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:49:00+07:00",
+          "badge": "new"
+        },
+        {
+          "id": "sh-komehyo-hermes-kelly28-2600083630330",
+          "category": "luxury",
+          "name": "HERMES Kelly 28, Epsom, Biscuit, ref. 042319CC",
+          "store": "Komehyo Thailand",
+          "price": 520000,
+          "condition": "Pre-owned, Rank AB (hardly any signs of use) · Epsom leather · Komehyo Central Bangna branch · accessories not listed · new arrival",
+          "stock": "in_stock",
+          "url": "https://www.komehyo.co.th/th/product/2600083630330-hermes-kelly-28/",
+          "image": "img/second-hand/lux-komehyo-hermes-kelly28-2600083630330.jpg",
+          "imageMissing": false,
+          "verifiedAt": "2026-12-22T10:49:00+07:00",
+          "badge": "new",
+          "imageSource": "Komehyo Thailand product photo 2600083630330"
+        }
+      ],
+      "notes": [
+        "Thai sources only, all prices in THB (Mercari JP and other Japan sources were removed on 20 Dec 2026 at Piya's request).",
+        "Brandname Exchange shows a member price and a regular price; the card shows the regular price, with the member price in the note.",
+        "Komehyo Thailand grades items S/A/AB/B/C and lists the branch that holds each item; some items can be reserved by another buyer, so check the page before buying.",
+        "Expert Watch is a marketplace where dealers list watches; check authenticity with the seller or at an Expert Watch branch before paying.",
+        "Kira Cards sells PSA-graded slabs and single cards priced in THB; graded slabs are collector items, not marked used.",
+        "Second-hand listings can sell at any time, so confirm the listing is still available on the linked page."
+      ]
+    }
+  ]
+}
