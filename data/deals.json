@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "title": "Deal Hunter",
   "subtitle": "Piya's daily Thailand deal dashboard · prices in THB",
-  "updatedAt": "2026-12-27T11:29:57+07:00",
-  "updatedDate": "2026-12-27",
+  "updatedAt": "2026-12-28T11:05:00+07:00",
+  "updatedDate": "2026-12-28",
   "timezone": "Asia/Bangkok",
   "currency": "THB",
   "history": {
@@ -15,7 +15,7 @@
       "id": "ps5",
       "title": "PS5",
       "kind": "product",
-      "summary": "No PS5 model in stock at any store checked on 27 Dec. JIB lists all eight consoles as temporarily out of stock, Sony Store TH's NBA 2K26 bundle is unavailable, and iStudio by SPVi shows its five consoles and bundles unavailable. Advice, Power Buy and BaNANA list no PS5 console. Lazada search shows third-party sellers only, with no official store listing in stock. No discount or bundle. Shopee was not checked (login wall).",
+      "summary": "No PS5 model in stock at any store checked on 28 Dec. JIB lists all eight consoles as temporarily out of stock, Sony Store TH's NBA 2K26 bundle is unavailable, and iStudio by SPVi shows its five consoles and bundles unavailable. Advice, Power Buy and BaNANA list no PS5 console. No discount or bundle. Lazada PS5 and Shopee were not checked today.",
       "sources": [
         {
           "label": "JIB PS5 Slim Digital",
@@ -109,7 +109,7 @@
       "id": "apple-watch",
       "title": "Apple Watch & iPhone 16+",
       "kind": "product",
-      "summary": "Studio7's −฿850 payday offer ended; today's −฿250 offer (until 27 Dec 23:59 ICT) puts iPhone 17 Pro 256GB at ฿39,730 and 17 Pro Max 256GB at ฿44,730, both in stock and still the lowest checked. BaNANA payday is now ฿120 off: 17 Pro ฿39,860 and 17 Pro Max ฿44,860. iPhone 18 Pro 256GB fell to ฿45,900 and 18 Pro Max 256GB to ฿49,900 at iStudio by SPVi, both in stock and the lowest checked. Lazada Series 12 GPS + Cellular 42mm LazFlash ฿15,999 ended, back to ฿18,900; Advice iStore ฿16,320 is now the lowest for that watch. Cheapest SE 3 is still Advice iStore ฿7,400. Lazada iPhone Air 256GB could not be re-checked today (robot check).",
+      "summary": "Studio7's payday discount is no longer in the displayed price: iPhone 17 Pro 256GB is ฿39,980 and 17 Pro Max 256GB is ฿44,980, both in stock. BaNANA's displayed payday discount is now ฿50, so the in-stock 17 Pro 256GB Cosmic Orange is ฿39,930 and 17 Pro Max 256GB is ฿44,930. Advice iStore lists 17 Pro 256GB Deep Blue at ฿39,790, order from centre, and 17 Pro Max 256GB Cosmic Orange at ฿44,690, order from centre. iPhone 18 Pro 256GB is still ฿45,900 and 18 Pro Max 256GB ฿49,900 at iStudio by SPVi, both in stock. Cheapest SE 3 GPS 40mm is still Advice iStore ฿7,400. Lazada iPhone Air 256GB Space Black is ฿41,490 and out of stock.",
       "sources": [
         {
           "label": "Lazada Apple Flagship – SE 3",
@@ -144,8 +144,8 @@
           "price": 8500,
           "wasPrice": null,
           "discountPct": null,
-          "stock": "low_stock",
-          "note": "LazFlash ฿7,290 ended · now ฿8,500, low stock (สินค้าใกล้หมด) · Advice iStore SE 3 GPS 40mm is ฿7,400, the lowest checked",
+          "stock": "in_stock",
+          "note": "฿8,500, in stock (no low-stock warning today) · Advice iStore SE 3 GPS 40mm is ฿7,400, the lowest checked",
           "badge": null,
           "url": "https://www.lazada.co.th/products/pdp-i16279577486.html",
           "image": "https://img.lazcdn.com/g/p/39f2a97cd9b022dae9f65bacdc6259a6.jpg_720x720q80.jpg_.webp",
@@ -297,7 +297,7 @@
           "discountPct": 4,
           "stock": "in_stock",
           "note": "Pink ฿29,690 (order from centre), was ฿29,800 · Black and Teal now out of stock at ฿29,990 · Lazada White 128GB is ฿28,590 LazFlash, the lowest checked",
-          "badge": "drop",
+          "badge": null,
           "url": "https://www.istore.co.th/productdetails/iphone/iphone-16/iphone-16/apple-iphone-16-128gb-pink-myea3zp-a-",
           "image": "img/iphone/istore-iphone16-128-pink.jpg",
           "imageSource": "Advice iStore product image, saved locally",
@@ -371,8 +371,8 @@
           "wasPrice": 48900,
           "discountPct": 6,
           "stock": "in_stock",
-          "note": "In stock (Black, Burgundy, Glacier; Silver out) · cut to ฿45,900 from ฿47,900 · lowest checked for 18 Pro 256GB · Advice iStore Burgundy ฿46,400",
-          "badge": "drop",
+          "note": "In stock in Black and Glacier · Burgundy went out of stock · lowest checked for 18 Pro 256GB",
+          "badge": null,
           "url": "https://www.istudiobyspvi.com/en/products/iphone-18-pro-mjrp4zp-a",
           "image": "img/iphone/spvi-iphone18pro-256-black.jpg",
           "imageMissing": false
@@ -386,7 +386,7 @@
           "discountPct": 6,
           "stock": "in_stock",
           "note": "In stock, all colours · cut to ฿49,900 from ฿51,900 · lowest checked for 18 Pro Max 256GB · Advice iStore ฿50,400",
-          "badge": "drop",
+          "badge": null,
           "url": "https://www.istudiobyspvi.com/en/products/iphone-18-pro-mjxn4zp-a",
           "image": "img/iphone/spvi-iphone18promax-256-black.jpg",
           "imageSource": "iStudio by SPVi product image, saved locally",
@@ -416,7 +416,7 @@
           "discountPct": 5,
           "stock": "in_stock",
           "note": "In stock · ฿50,400 (was ฿51,700) · iStudio by SPVi 18 Pro Max 256GB is ฿49,900, the lowest checked",
-          "badge": "drop",
+          "badge": null,
           "url": "https://www.istore.co.th/productdetails/iphone/iphone-18/iphone-18-pro-max/apple-iphone-18-pro-max-256gb-black-mjxn4zp-a-",
           "image": "img/iphone/istore-iphone18promax-256-black.jpg",
           "imageSource": "Advice product image, saved locally",
@@ -426,11 +426,11 @@
           "id": "iph-s7-17pro-256",
           "name": "Apple iPhone 17 Pro 256GB, Cosmic Orange",
           "store": "Studio7",
-          "price": 39730,
+          "price": 39980,
           "wasPrice": 43900,
           "discountPct": 9,
           "stock": "in_stock",
-          "note": "Studio7 PAYDAY ส่งท้ายปี −฿250, 27 Dec only (until 23:59 ICT); the −฿850 offer ended · price after discount ฿39,730 · in stock · lowest checked for 17 Pro 256GB",
+          "note": "Displayed price ฿39,980, in stock · yesterday's ฿250 payday discount is no longer in the displayed price · Studio7 lists a limited PAYDAY ฿850 off orders from ฿35,000 (first 8 orders, 24–31 Dec) that appears only on the order summary, so it is not counted here",
           "badge": null,
           "url": "https://www.studio7thailand.com/th/p/apple-iphone-17-pro-256gb-cosmic-orange-195950627459_r6413v",
           "image": "img/iphone/studio7-iphone17pro-256-cosmic-orange.jpg",
@@ -441,11 +441,11 @@
           "id": "iph-s7-17promax-256",
           "name": "Apple iPhone 17 Pro Max 256GB, Cosmic Orange",
           "store": "Studio7",
-          "price": 44730,
+          "price": 44980,
           "wasPrice": 48900,
           "discountPct": 9,
           "stock": "in_stock",
-          "note": "Studio7 PAYDAY ส่งท้ายปี −฿250, 27 Dec only (until 23:59 ICT); the −฿850 offer ended · price after discount ฿44,730 · in stock · lowest checked for 17 Pro Max 256GB",
+          "note": "Displayed price ฿44,980, in stock · yesterday's ฿250 payday discount is no longer in the displayed price",
           "badge": null,
           "url": "https://www.studio7thailand.com/th/p/apple-iphone-17-pro-max-256gb-cosmic-orange-195950639100_dyn0w4",
           "image": "img/iphone/studio7-iphone17promax-256-cosmic-orange.jpg",
@@ -456,11 +456,11 @@
           "id": "iph-bnn-17pro-256",
           "name": "Apple iPhone 17 Pro 256GB, Deep Blue",
           "store": "BaNANA",
-          "price": 39860,
+          "price": 39930,
           "wasPrice": 43900,
           "discountPct": 9,
-          "stock": "in_stock",
-          "note": "BaNANA PAYDAY now ฿120 off when spending ฿5,000 (was ฿450 off when spending ฿20,000) · price after discount ฿39,860 · in stock · Studio7 is ฿39,730 today",
+          "stock": "out_of_stock",
+          "note": "Deep Blue ฿39,930, out of stock · Cosmic Orange is in stock at the same ฿39,930 (shelf ฿39,980 minus payday ฿50) · https://www.bnn.in.th/th/p/apple/apple-iphone/iphone-17-pro/apple-iphone-17-pro-256gb-cosmic-orange-195950627459_r6413v",
           "badge": null,
           "url": "https://www.bnn.in.th/th/p/apple-iphone-17-pro-256gb-deep-blue-195950627657_rqn5v8",
           "image": "img/iphone/bnn-iphone17pro-256-deep-blue.jpg",
@@ -471,11 +471,11 @@
           "id": "iph-bnn-17promax-256",
           "name": "Apple iPhone 17 Pro Max 256GB, Cosmic Orange",
           "store": "BaNANA",
-          "price": 44860,
+          "price": 44930,
           "wasPrice": 48900,
           "discountPct": 8,
           "stock": "in_stock",
-          "note": "BaNANA PAYDAY now ฿120 off when spending ฿5,000 · price after discount ฿44,860 · in stock · Studio7 is ฿44,730 today",
+          "note": "฿44,930 after payday ฿50, in stock · was ฿44,860 on 27 Dec",
           "badge": null,
           "url": "https://www.bnn.in.th/th/p/apple-iphone-17-pro-max-256gb-cosmic-orange-195950639100_dyn0w4",
           "image": "img/iphone/bnn-iphone17promax-256-cosmic-orange.jpg",
@@ -486,11 +486,11 @@
           "id": "iph-lazada-air-256",
           "name": "Apple iPhone Air 256GB, Space Black",
           "store": "Lazada · Apple Flagship Store",
-          "price": 29390,
+          "price": 41490,
           "wasPrice": 43900,
-          "discountPct": 33,
-          "stock": "low_stock",
-          "note": "Could not re-verify on 27 Dec (Lazada robot check) · last verified 26 Dec at ฿29,390, low stock, was ฿43,900",
+          "discountPct": 5,
+          "stock": "out_of_stock",
+          "note": "256GB Space Black ฿41,490, out of stock · last recorded LazFlash price was ฿29,390 on 26 Dec · no in-stock iPhone Air 256GB found today",
           "badge": null,
           "url": "https://www.lazada.co.th/products/iphone-air-i5866753762.html",
           "image": "img/iphone/lazada-iphone-air-256.jpg",
@@ -523,7 +523,7 @@
       "id": "club21",
       "title": "Club 21 End of Season Sale",
       "kind": "product",
-      "summary": "No deeper markdown since 26 Dec. The only new in-stock markdown is JW Anderson Sleeve Knot Tee (White) size S, now ฿4,950 (50%). 14 products joined the sale, including AUTRY Cotton Alabaster tee ฿1,560 (was ฿3,900, 60%, size S only), and 59 left. All previous dashboard items are unchanged. The cheapest item is still COMO hand wash at ฿520. The feed has 2,746 products.",
+      "summary": "No deeper markdown on 28 Dec. The cheapest in-stock item is still the COMO hand wash at ฿520. The AUTRY alabaster tee is still ฿1,560 (60% off, size S). 17 items were added, all 50% off; the cheapest new one is the rag & bone Mini Miramar Jogger (kids) at ฿2,250, size 4/5Y. The Fear of God waffle tank was removed from the sale.",
       "sources": [
         {
           "label": "Club 21 End of Season Sale",
@@ -573,7 +573,7 @@
           "wasPrice": 3500,
           "discountPct": 60,
           "stock": "in_stock",
-          "note": "New markdown 24 Dec, from ฿2,100 (40% off) to ฿1,400 (60% off) · sizes XS, M, L",
+          "note": "New markdown 24 Dec, from ฿2,100 (40% off) to ฿1,400 (60% off) · sizes XS, M, L · Size M sold out since 27 Dec · XS and L remain",
           "badge": null,
           "url": "https://th.club21.com/products/autry-tspx-102d-dk-melange-t-shirt-main-unisex-102d-cotto-dk-melange-t-shirt",
           "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/TSPX-102D_1.jpg?v=1791363892",
@@ -593,21 +593,6 @@
           "url": "https://th.club21.com/products/autry-aulw-nz01-suede-sand-medalist-low-wom-ele-suede-wht-suede-sand-sneakers",
           "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/AULW-NZ01_1.jpg?v=1791366133",
           "imageSource": "Shopify product image (product .js)",
-          "imageMissing": false
-        },
-        {
-          "id": "c21-fog-waffle-tank",
-          "name": "Fear of God Essentials Womens Waffle Sports Tank (Vintage Black)",
-          "store": "Club 21",
-          "price": 1650,
-          "wasPrice": 5500,
-          "discountPct": 70,
-          "stock": "in_stock",
-          "note": "Size M only · XS, S, L sold out · back in the sale 23 Dec (removed 22 Dec)",
-          "badge": null,
-          "url": "https://th.club21.com/products/fear-of-god-essentials-192ho257221fw-vintage-blk-womens-waffle-sports-tank-vintage-blk-tank-top",
-          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/Womens_Waffle_Sports_Tank_Vintage_Black.jpg?v=1766486123",
-          "imageSource": "Shopify product image (products.json)",
           "imageMissing": false
         },
         {
@@ -782,7 +767,7 @@
           "discountPct": 60,
           "stock": "in_stock",
           "note": "Newly added to the sale 27 Dec · 60% off · size S only",
-          "badge": "new",
+          "badge": null,
           "url": "https://th.club21.com/products/autry-tspx-109a-cotton-alabaster-t-shirt-main-unisex-109a-cotto-cotton-alaba-t-shirt",
           "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/TSPX-109A_1.jpg?v=1791363869",
           "imageMissing": false
@@ -794,7 +779,7 @@
       "id": "trading-cards",
       "title": "Trading cards (Toys\"R\"Us & Kidz and Kai)",
       "kind": "product",
-      "summary": "No change on 27 Dec. Toys\"R\"Us Pokémon MA5 booster pack is still ฿49 and out of stock. Kidz and Kai Topps Turbo Attax 2023 F1 Starter is still ฿99 (80% off) and the Topps Real Madrid Collector Tin 2026/27 is still ฿1,490 (was ฿2,500, 40% off). No new football, F1 or Pokémon releases or restocks.",
+      "summary": "The Pokémon MA5 booster at Toys\"R\"Us is back in stock at ฿49. Kidz and Kai is unchanged: Topps Turbo Attax 2023 F1 Starter ฿99 and Real Madrid Collector Tin ฿1,490, both in stock.",
       "sources": [
         {
           "label": "Toys\"R\"Us Thailand",
@@ -813,9 +798,9 @@
           "price": 49,
           "wasPrice": null,
           "discountPct": null,
-          "stock": "out_of_stock",
-          "note": "Out of stock on 25 Dec · still listed at ฿49 · page offers notify me when back",
-          "badge": null,
+          "stock": "in_stock",
+          "note": "Back in stock on 28 Dec · ฿49 · JSON-LD InStock",
+          "badge": "restock",
           "url": "https://www.toysrus.co.th/th-th/pokemon-card-game-booster-pack-ma556-thai-version-10151268.html",
           "image": "https://www.toysrus.co.th/dw/image/v2/BDGJ_PRD/on/demandware.static/-/Sites-master-catalog-toysrus/default/dwa503bfaa/9/b/d/1/9bd1d3a60ff6d11776af845212662df64032bad4_10151268_i1.jpg?sw=500&sh=500&q=75",
           "imageSource": "store",
@@ -858,7 +843,7 @@
       "id": "loft",
       "title": "Loft Bangkok",
       "kind": "promo",
-      "summary": "No new Loft promotion on 27 Dec. The newest Loft post is a FeelFin Hello Kitty product post at regular prices (฿159 per tin, ฿450 per box set), not a discount. Still running: LNGSHOT EP album [S.W.I.S.H.] pre-order ฿850 until 15 Jan 2027 (a pre-order, not a discount), LOFT × ShopeePay ฿300 off until 31 Jan 2027, and ONESIAM KBank LOFT up to 90% until 10 Jan 2027. No product deals on Loft's website.",
+      "summary": "No new Loft promotion on 28 Dec. Newest social post is still the FeelFin Hello Kitty collection at regular prices. Still running: LNGSHOT pre-order ฿850 until 15 Jan 2027, ShopeePay ฿300 off until 31 Jan 2027, and ONESIAM KBank LOFT up to 90% until 10 Jan 2027.",
       "sources": [
         {
           "label": "ONESIAM · KBank THE MAGICAL CELEBRATION",
@@ -931,7 +916,7 @@
       "id": "auctions",
       "title": "Government auctions (AMLO, ONCB, Customs)",
       "kind": "auction",
-      "summary": "No new luxury-lot auction announced on 27 Dec. AMLO has still not posted the list of unsold lots for the Wed 30 Dec re-sale of sale 23/2569 (from 10:00, registration 08:30). ONCB, Customs and LED have no new announcements.",
+      "summary": "No new luxury-lot auction announced on 28 Dec. AMLO has still not posted the unsold-lot list for the Wed 30 Dec re-sale of sale 23/2569. Correction: AMLO's 24 Dec notice withdraws lot 139, the Ferrari SF90 Spider (start ฿20,000,000), from that re-sale, not lot 195. ONCB and Customs have no new announcements. LED posted 12 notices dated 28 Dec, none with notable luxury lots.",
       "fullListUrl": "https://cursor.com/canvas/store-7c438478-dc5a-48d7-9a8c-782355bbfd58/357dd025-2e86-4272-b1e6-0643ee49633d",
       "fullListLabel": "Full lot lists with photos (auction page)",
       "sources": [
@@ -991,7 +976,7 @@
           "lots": "215 (182 vehicles)",
           "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20476",
           "status": "past",
-          "note": "Sale ended Thu 24 Dec 2026 · unsold lots go again Wed 30 Dec from 10:00 (registration 08:30) · deposit ฿25,000 for lots starting at ฿100,000 or more · no 30 Dec list posted as of 27 Dec · lot 195 (RAAMBOO water pump) withdrawn by notice dated 24 Dec"
+          "note": "Sale ended Thu 24 Dec 2026 · unsold lots go again Wed 30 Dec from 10:00 (registration 08:30) · deposit ฿25,000 for lots starting at ฿100,000 or more · no 30 Dec list posted as of 28 Dec · notice dated 24 Dec withdraws lot 139, Ferrari SF90 Spider, start ฿20,000,000"
         }
       ],
       "groups": [
@@ -1409,8 +1394,8 @@
       "id": "second-hand",
       "title": "Second-Hand Market",
       "kind": "secondhand",
-      "checkedAt": "2026-12-27T10:50:00+07:00",
-      "summary": "22 live second-hand listings from Thai sources only, checked Sun 27 Dec, about 10:50 AM Bangkok time. Kira Cards PSA 10 Altaria (฿1,390) and PSA 10 Mega Gengar ex (฿1,890) are out of stock and were removed; PSA 10 Abra Master Ball (฿1,090) and PSA 10 Exeggutor (฿1,250) were added in their place. New standout: 1990 Porsche 928 S4 on TaladROD at ฿990,000. The other kept listings are still live and no tracked prices changed.",
+      "checkedAt": "2026-12-28T11:00:00+07:00",
+      "summary": "21 tracked Thai second-hand listings are still live at the same prices. The Kira Cards PSA 10 Abra Master Ball (฿1,090) sold out and was removed; no in-stock PSA 10 replacement was on the graded list. No standout new find today.",
       "categories": [
         {
           "id": "tech",
@@ -1471,7 +1456,7 @@
           "url": "https://houkandbank.com/products/used-apple-watch-ultra-3",
           "image": "img/second-hand/tech-houkandbank-aw-ultra3.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00",
+          "verifiedAt": "2026-12-28T11:00:00+07:00",
           "imageSource": "Houk & Bank product image (Apple product render)"
         },
         {
@@ -1485,7 +1470,7 @@
           "url": "https://houkandbank.com/products/used-apple-watch-ultra-2",
           "image": "img/second-hand/tech-houkandbank-aw-ultra2.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00",
+          "verifiedAt": "2026-12-28T11:00:00+07:00",
           "imageSource": "Houk & Bank product image (Apple product render)"
         },
         {
@@ -1500,7 +1485,7 @@
           "url": "https://brandnameexchange.net/product/chanel-bag-2018-black-13",
           "image": "img/second-hand/lux-bne-chanel-boy-be2612149.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-bne-chanel-vanity-be2612158",
@@ -1514,7 +1499,7 @@
           "url": "https://brandnameexchange.net/product/chanel-bag-black-13",
           "image": "img/second-hand/lux-bne-chanel-vanity-be2612158.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-bne-dior-ladydior-be2612171",
@@ -1528,7 +1513,7 @@
           "url": "https://brandnameexchange.net/product/dior-bag-2023-grey-1",
           "image": "img/second-hand/lux-bne-dior-ladydior-be2612171.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-expertwatch-gmt-batman-126710blnr",
@@ -1541,7 +1526,7 @@
           "url": "https://2.expert-watch.com/product/6b23b86ffdd91217bcca78d5",
           "image": "img/second-hand/lux-expertwatch-gmt-batman-126710blnr.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-expertwatch-explorer1-214270",
@@ -1554,7 +1539,7 @@
           "url": "https://2.expert-watch.com/product/6b2244b0fdd91217bcca7824",
           "image": "img/second-hand/lux-expertwatch-explorer1-214270.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-expertwatch-sub-kermit-16610lv",
@@ -1567,7 +1552,7 @@
           "url": "https://2.expert-watch.com/product/6b1fb8811e7a68d3c7cab23c",
           "image": "img/second-hand/lux-expertwatch-submariner-kermit-16610lv.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-komehyo-omega-speedmaster-pro",
@@ -1580,7 +1565,7 @@
           "url": "https://www.komehyo.co.th/th/product/2600083658341-omega-speedmaster-pro-42mm/",
           "image": "img/second-hand/lux-komehyo-omega-speedmaster-pro.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-komehyo-cartier-love-small-51",
@@ -1593,7 +1578,7 @@
           "url": "https://www.komehyo.co.th/th/product/2600083655074-cartier-love-small-51/",
           "image": "img/second-hand/lux-komehyo-cartier-love-small.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-komehyo-lv-speedy30",
@@ -1606,7 +1591,7 @@
           "url": "https://www.komehyo.co.th/th/product/2600083631368-louis-vuitton-speedy-30/",
           "image": "img/second-hand/lux-komehyo-lv-speedy30.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-kiracards-psa10-blissey",
@@ -1619,7 +1604,7 @@
           "url": "https://www.kira-cards.com/en/product/pokemon-graded-blissey-vmax-climax-psa10",
           "image": "img/second-hand/cards-kiracards-psa10-blissey.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-taladrod-bmw-m6-2936588",
@@ -1632,7 +1617,7 @@
           "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2936588",
           "image": "img/second-hand/cars-taladrod-bmw-m6-e63-2936588.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-taladrod-bmw-z3-2909846",
@@ -1645,7 +1630,7 @@
           "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2909846",
           "image": "img/second-hand/cars-taladrod-bmw-z3-2909846.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-taladrod-austin-mini-2907097",
@@ -1658,7 +1643,7 @@
           "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2907097",
           "image": "img/second-hand/cars-taladrod-austin-mini-2907097.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-taladrod-bmw-730i-e38-2939208",
@@ -1671,7 +1656,7 @@
           "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2939208",
           "image": "img/second-hand/cars-taladrod-bmw-730i-e38-2939208.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-taladrod-peugeot-206cc-2939197",
@@ -1684,7 +1669,7 @@
           "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2939197",
           "image": "img/second-hand/cars-taladrod-peugeot-206cc-2939197.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-komehyo-hermes-birkin-ghillies-30",
@@ -1698,7 +1683,7 @@
           "image": "img/second-hand/lux-komehyo-hermes-birkin-ghillies-30.jpg",
           "imageSource": "Komehyo Thailand product photo 2600083644801",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-komehyo-hermes-kelly28-2600083630330",
@@ -1711,22 +1696,9 @@
           "url": "https://www.komehyo.co.th/th/product/2600083630330-hermes-kelly-28/",
           "image": "img/second-hand/lux-komehyo-hermes-kelly28-2600083630330.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00",
+          "verifiedAt": "2026-12-28T11:00:00+07:00",
           "badge": null,
           "imageSource": "Komehyo Thailand product photo 2600083630330"
-        },
-        {
-          "id": "sh-kiracards-psa10-abra-master-ball",
-          "category": "cards",
-          "name": "Pokémon Abra 057/187 Master Ball Reverse Holo (SV8a Terastal Festival ex, Japanese), PSA 10",
-          "store": "Kira Cards",
-          "price": 1090,
-          "condition": "PSA 10 Gem Mint slab, cert 145184237 · Only 1 left · Kira Cards, Phuket · added to replace sold PSA 10 slabs",
-          "stock": "in_stock",
-          "url": "https://www.kira-cards.com/en/product/pokemon-graded-abra-sv8a-057-187-master-ball-psa10",
-          "image": "img/second-hand/cards-kiracards-psa10-abra-master-ball.jpg",
-          "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
         },
         {
           "id": "sh-kiracards-psa10-exeggutor",
@@ -1739,7 +1711,7 @@
           "url": "https://www.kira-cards.com/en/product/pokemon-graded-exeggutor-m1l-066-063-psa10",
           "image": "img/second-hand/cards-kiracards-psa10-exeggutor.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         },
         {
           "id": "sh-taladrod-porsche-928-s4-2940302",
@@ -1752,7 +1724,7 @@
           "url": "https://www.taladrod.com/w40/icar/cardet.aspx?cid=2940302",
           "image": "img/second-hand/cars-taladrod-porsche-928-s4-2940302.jpg",
           "imageMissing": false,
-          "verifiedAt": "2026-12-27T10:50:00+07:00"
+          "verifiedAt": "2026-12-28T11:00:00+07:00"
         }
       ],
       "notes": [
