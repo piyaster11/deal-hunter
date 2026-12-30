@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "title": "Deal Hunter",
   "subtitle": "Piya's daily Thailand deal dashboard · prices in THB",
-  "updatedAt": "2026-12-29T10:56:00+07:00",
-  "updatedDate": "2026-12-29",
+  "updatedAt": "2026-12-30T11:05:00+07:00",
+  "updatedDate": "2026-12-30",
   "timezone": "Asia/Bangkok",
   "currency": "THB",
   "history": {
@@ -15,7 +15,7 @@
       "id": "ps5",
       "title": "PS5",
       "kind": "product",
-      "summary": "No PS5 model in stock at any store checked on 29 Dec. JIB lists all eight consoles as temporarily out of stock, Sony Store TH's NBA 2K26 bundle is unavailable, and iStudio by SPVi shows its five consoles and bundles unavailable. Advice, Power Buy and BaNANA list no PS5 console. No discount or bundle. Lazada showed only third-party sellers; Shopee returned an empty page.",
+      "summary": "No PS5 model in stock at any store checked on 30 Dec. JIB lists all eight consoles as temporarily out of stock, Sony Store TH's NBA 2K26 bundle is unavailable, and iStudio by SPVi shows its five consoles and bundles unavailable. Advice, Power Buy and BaNANA list no PS5 console. No discount or bundle. Shopee and Lazada official-store PS5 stock could not be verified.",
       "sources": [
         {
           "label": "JIB PS5 Slim Digital",
@@ -109,7 +109,7 @@
       "id": "apple-watch",
       "title": "Apple Watch & iPhone 16+",
       "kind": "product",
-      "summary": "Studio7 has a year-end PAYDAY discount of ฿550: iPhone 17 Pro 256GB Cosmic Orange is ฿39,430 and 17 Pro Max 256GB Cosmic Orange is ฿44,430, both in stock and the lowest checked. BaNANA is ฿39,930 (Cosmic Orange in stock) and ฿44,930. Advice iStore 18 Pro 256GB Burgundy is ฿45,890 in stock, just under iStudio by SPVi at ฿45,900; 18 Pro Max 256GB Burgundy is ฿49,890 in stock. Cheapest SE 3 GPS 40mm is still Advice iStore ฿7,400 (Starlight, Sand S/M). Series 12 GPS + Cellular 42mm lowest is now ฿18,490 at Advice iStore, up from ฿16,320. Lazada Apple Flagship iPhone 16 128GB and iPhone Duo 256GB pages are gone; iPhone Air 256GB Space Black is back, low stock, at ฿41,490.",
+      "summary": "Studio7 PAYDAY ฿550 continues: iPhone 17 Pro 256GB Cosmic Orange ฿39,430 and 17 Pro Max 256GB Cosmic Orange ฿44,430, both in stock and the lowest checked. BaNANA's ฿50 PAYDAY discount ended, so those prices are ฿39,980 and ฿44,980. Advice iPhone 16 128GB Black is now ฿29,990 and out of stock; the lowest in-stock iPhone 16 128GB checked is Studio7 Ultramarine at ฿30,350. Advice 18 Pro Max 256GB Burgundy is out of stock; Glacier is ฿49,890 in stock. Cheapest SE 3 GPS 40mm is still Advice ฿7,400. Lazada iPhone Air 256GB is ฿41,490 but out of stock.",
       "sources": [
         {
           "label": "Lazada Apple Flagship – SE 3",
@@ -145,7 +145,7 @@
           "wasPrice": null,
           "discountPct": null,
           "stock": "in_stock",
-          "note": "฿8,500, in stock (no low-stock warning today) · Advice iStore SE 3 GPS 40mm is ฿7,400, the lowest checked",
+          "note": "Rendered page 30 Dec: ฿8,500, buy buttons available · Advice iStore SE 3 GPS 40mm is ฿7,400, the lowest checked",
           "badge": null,
           "url": "https://www.lazada.co.th/products/pdp-i16279577486.html",
           "image": "https://img.lazcdn.com/g/p/39f2a97cd9b022dae9f65bacdc6259a6.jpg_720x720q80.jpg_.webp",
@@ -174,8 +174,8 @@
           "price": 12320,
           "wasPrice": 14900,
           "discountPct": 17,
-          "stock": "in_stock",
-          "note": "Back in stock on 25 Dec · Light Gold Sand S/M · ฿12,320, was ฿14,900",
+          "stock": "out_of_stock",
+          "note": "Light Gold Sand S/M is ฿12,320 but out of stock today · Space Grey Navy S/M is ฿12,320 and in stock, same lowest price · was ฿14,900",
           "badge": null,
           "url": "https://www.istore.co.th/productdetails/watch/apple-watch-series-12/apple-watch-series-12-with-sport-band/apple-watch-series-12-gps-42mm-light-gold-aluminium-with-sand-sport-band-s-m-mjed4sa-a-",
           "image": "https://img.advice.co.th/images_nas/pic_product4/A0186435/A0186435_1.jpg",
@@ -206,8 +206,8 @@
           "price": 18490,
           "wasPrice": 18900,
           "discountPct": 2,
-          "stock": "in_stock",
-          "note": "Space Grey Navy S/M is ฿18,490, order from centre, up from ฿16,320 · Dark Bronze Olive S/M is also ฿18,490 and in stock · was ฿18,900",
+          "stock": "out_of_stock",
+          "note": "Space Grey Navy S/M is ฿18,490 but out of stock today · Dark Bronze Olive S/M is ฿18,490 and in stock · was ฿18,900",
           "badge": null,
           "url": "https://www.istore.co.th/productdetails/watch/apple-watch-series-12/apple-watch-series-12-with-sport-band/apple-watch-series-12-gps-plus-cellular-42mm-space-grey-aluminium-with-navy-blue-sport-band-s-m-mjfx4sa-a-",
           "image": "img/apple-watch/s12-cell42-space-grey-navy.jpg",
@@ -222,7 +222,7 @@
           "wasPrice": null,
           "discountPct": null,
           "stock": "low_stock",
-          "note": "LazFlash ฿15,999 ended · now ฿18,900, low stock · Advice iStore Cellular 42mm is ฿16,320 (order from centre), the lowest checked",
+          "note": "Rendered page 30 Dec: ฿18,900, low stock · Advice Dark Bronze Olive S/M is ฿18,490 in stock",
           "badge": null,
           "url": "https://www.lazada.co.th/products/apple-watch-series-12-gps-cellular-42mm-aluminium-case-with-sport-band-i16279627492.html",
           "image": "https://img.lazcdn.com/g/p/17f37974fdd00855aa4f1588af5b3753.jpg_720x720q80.jpg_.webp",
@@ -236,7 +236,7 @@
           "wasPrice": null,
           "discountPct": null,
           "stock": "in_stock",
-          "note": "LazFlash ฿27,590 ended · now ฿29,900, in stock · Advice iStore Ultra 4 Black Titanium Ocean Band is ฿29,290 in stock",
+          "note": "Rendered page 30 Dec: ฿29,900, purchasing available · Advice Ultra 4 Black Titanium Ocean Band is ฿29,290 in stock",
           "badge": null,
           "url": "https://www.lazada.co.th/products/pdp-i16281118071.html",
           "image": "https://img.lazcdn.com/g/p/92527cdacb7363e07e45d0aed612907b.jpg_720x720q80.jpg_.webp",
@@ -251,7 +251,7 @@
           "wasPrice": null,
           "discountPct": null,
           "stock": "in_stock",
-          "note": "LazFlash ended · now ฿29,900, in stock · Ultra 4 Alpine Loop is still ฿27,590 LazFlash",
+          "note": "Rendered page 30 Dec: ฿29,900, purchasing available · LazFlash not shown",
           "badge": null,
           "url": "https://www.lazada.co.th/products/pdp-i16279631648.html",
           "image": "https://img.lazcdn.com/g/p/766d12151994cd8636c15c51c365e123.jpg_720x720q80.jpg_.webp",
@@ -292,11 +292,11 @@
           "id": "iph-istore-16-128",
           "name": "Apple iPhone 16 128GB, Black (MYE73ZP/A)",
           "store": "Advice iStore",
-          "price": 29690,
+          "price": 29990,
           "wasPrice": 30900,
-          "discountPct": 4,
-          "stock": "in_stock",
-          "note": "Black ฿29,690, in stock, with a Hydroplus film at the branch · Pink tracked yesterday is now ฿29,990 and out of stock · Lazada Apple Flagship iPhone 16 page is gone",
+          "discountPct": 3,
+          "stock": "out_of_stock",
+          "note": "Black is now ฿29,990 and out of stock (was ฿29,690 in stock on 29 Dec) · lowest verified in-stock iPhone 16 128GB is Studio7 Ultramarine at ฿30,350 · was ฿30,900",
           "badge": null,
           "url": "https://www.istore.co.th/productdetails/iphone/iphone-16/iphone-16/apple-iphone-16-128gb-black-mye73zp-a-",
           "image": "img/iphone/istore-iphone16-128-black.jpg",
@@ -399,8 +399,8 @@
           "price": 49890,
           "wasPrice": 52900,
           "discountPct": 6,
-          "stock": "in_stock",
-          "note": "Burgundy ฿49,890, in stock, with a clear case · Black tracked yesterday is ฿49,890 and out of stock · iStudio by SPVi Black is ฿49,900 in stock",
+          "stock": "out_of_stock",
+          "note": "Burgundy ฿49,890, out of stock today · Glacier 256GB is ฿49,890 and in stock · iStudio by SPVi Black is ฿49,900 in stock",
           "badge": null,
           "url": "https://www.istore.co.th/productdetails/iphone/iphone-18/iphone-18-pro-max/apple-iphone-18-pro-max-256gb-burgundy-mjxq4zp-a-",
           "image": "img/iphone/istore-iphone18promax-256-burgundy.jpg",
@@ -441,11 +441,11 @@
           "id": "iph-bnn-17pro-256",
           "name": "Apple iPhone 17 Pro 256GB, Deep Blue",
           "store": "BaNANA",
-          "price": 39930,
+          "price": 39980,
           "wasPrice": 43900,
           "discountPct": 9,
           "stock": "out_of_stock",
-          "note": "Deep Blue ฿39,930, out of stock · Cosmic Orange is in stock at the same ฿39,930 (shelf ฿39,980 minus payday ฿50) · https://www.bnn.in.th/th/p/apple/apple-iphone/iphone-17-pro/apple-iphone-17-pro-256gb-cosmic-orange-195950627459_r6413v",
+          "note": "Deep Blue ฿39,980, out of stock · BaNANA payday ฿50 ended · Cosmic Orange in stock at ฿39,980 · Studio7 Cosmic Orange remains ฿39,430 in stock",
           "badge": null,
           "url": "https://www.bnn.in.th/th/p/apple-iphone-17-pro-256gb-deep-blue-195950627657_rqn5v8",
           "image": "img/iphone/bnn-iphone17pro-256-deep-blue.jpg",
@@ -456,11 +456,11 @@
           "id": "iph-bnn-17promax-256",
           "name": "Apple iPhone 17 Pro Max 256GB, Cosmic Orange",
           "store": "BaNANA",
-          "price": 44930,
+          "price": 44980,
           "wasPrice": 48900,
           "discountPct": 8,
           "stock": "in_stock",
-          "note": "฿44,930 after payday ฿50, in stock · was ฿44,860 on 27 Dec",
+          "note": "฿44,980, in stock · BaNANA payday ฿50 ended, up from ฿44,930 · Studio7 Cosmic Orange remains ฿44,430 in stock",
           "badge": null,
           "url": "https://www.bnn.in.th/th/p/apple-iphone-17-pro-max-256gb-cosmic-orange-195950639100_dyn0w4",
           "image": "img/iphone/bnn-iphone17promax-256-cosmic-orange.jpg",
@@ -474,9 +474,9 @@
           "price": 41490,
           "wasPrice": 43900,
           "discountPct": 5,
-          "stock": "low_stock",
-          "note": "Back in stock, low stock · ฿41,490, was ฿43,900 · Space Black 256GB",
-          "badge": "restock",
+          "stock": "out_of_stock",
+          "note": "Rendered page 30 Dec: ฿41,490, crossed-out ฿43,900, but 256GB is out of stock · other 256GB colours appeared greyed out",
+          "badge": null,
           "url": "https://www.lazada.co.th/products/iphone-air-i5866753762.html",
           "image": "img/iphone/lazada-iphone-air-256.jpg",
           "imageSource": "Lazada product image, saved locally",
@@ -508,7 +508,7 @@
       "id": "club21",
       "title": "Club 21 End of Season Sale",
       "kind": "product",
-      "summary": "No deeper markdown on 29 Dec. 2,720 in-stock sale items. The cheapest is still the COMO hand wash at ฿520, then the COMO lotion at ฿600. All 16 dashboard items remain in stock at the same prices. AUTRY Dk Melange tee size M is back, so XS, M and L are available at ฿1,400. 37 items were added; the cheapest new one is a Represent MLB Brooklyn cap at ฿2,450 (50% off).",
+      "summary": "No deeper markdown on 30 Dec, and no price drop among products still listed. 2,719 products in the sale feed. The cheapest is still the COMO hand wash at ฿520. AUTRY Dk Melange tee stays ฿1,400 with XS, M and L. The AUTRY Alabaster tee (฿1,560) is no longer in the sale feed, so it was removed. 33 products are new to the feed; the cheapest new one is a rag & bone Jacob Boxy Tee at ฿2,750 (50% off), not a standout.",
       "sources": [
         {
           "label": "Club 21 End of Season Sale",
@@ -573,7 +573,7 @@
           "wasPrice": 11000,
           "discountPct": 60,
           "stock": "in_stock",
-          "note": "60% off · sizes 36, 37 and 40 left (38 and 39 sold out on 26 Dec)",
+          "note": "60% off · sizes 36, 37 and 39 available on 30 Dec",
           "badge": null,
           "url": "https://th.club21.com/products/autry-aulw-nz01-suede-sand-medalist-low-wom-ele-suede-wht-suede-sand-sneakers",
           "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/AULW-NZ01_1.jpg?v=1791366133",
@@ -742,20 +742,6 @@
           "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/Ma_Cement_Thrasher_Skinny_Jean_Perfect_Antique_Indigo.jpg?v=1765784770",
           "imageSource": "Shopify product image",
           "imageMissing": false
-        },
-        {
-          "id": "c21-autry-tee-alabaster",
-          "name": "AUTRY T-Shirt Main Unisex Cotton Alabaster",
-          "store": "Club 21",
-          "price": 1560,
-          "wasPrice": 3900,
-          "discountPct": 60,
-          "stock": "in_stock",
-          "note": "Newly added to the sale 27 Dec · 60% off · size S only",
-          "badge": null,
-          "url": "https://th.club21.com/products/autry-tspx-109a-cotton-alabaster-t-shirt-main-unisex-109a-cotto-cotton-alaba-t-shirt",
-          "image": "https://cdn.shopify.com/s/files/1/0583/8851/2791/files/TSPX-109A_1.jpg?v=1791363869",
-          "imageMissing": false
         }
       ],
       "notes": []
@@ -764,7 +750,7 @@
       "id": "trading-cards",
       "title": "Trading cards (Toys\"R\"Us & Kidz and Kai)",
       "kind": "product",
-      "summary": "No new trading-card deal on 29 Dec. The Pokémon MA5 booster at Toys\"R\"Us is still in stock at ฿49. Kidz and Kai is unchanged: Topps Turbo Attax 2023 F1 Starter ฿99 (80% off) and Real Madrid Collector Tin ฿1,490 (40% off), both in stock.",
+      "summary": "No new trading-card deal on 30 Dec. The Pokémon MA5 booster at Toys\"R\"Us is still in stock at ฿49. Kidz and Kai is unchanged on the tracked items: Topps Turbo Attax 2023 F1 Starter ฿99 (80% off) and Real Madrid Collector Tin ฿1,490 (40% off), both in stock. No price drops in the Kidz and Kai catalogue; 11 products left the catalogue, including the EURO 2024 Match Attax booster tin.",
       "sources": [
         {
           "label": "Toys\"R\"Us Thailand",
@@ -828,7 +814,7 @@
       "id": "loft",
       "title": "Loft Bangkok",
       "kind": "promo",
-      "summary": "No new Loft sale on 29 Dec. Website banners, events and product JSON are unchanged, with no product deals. The latest visible Facebook post, 28 Dec, is an LNGSHOT top-spender update for the known ฿850 pre-order, not a new discount. Instagram required a login. Still running: LNGSHOT pre-order until 15 Jan 2027, ShopeePay ฿300 off until 31 Jan 2027, and ONESIAM KBank LOFT up to 90% until 10 Jan 2027.",
+      "summary": "No new Loft sale on 30 Dec. Website banners, events and product JSON are unchanged, with no product deals. Facebook and Instagram show no new discount after 28 Dec: the 28 Dec Facebook post is the known LNGSHOT top-spender update, and Instagram posts through 27 Dec are product and greeting posts. Still running: LNGSHOT pre-order until 15 Jan 2027, ShopeePay ฿300 off until 31 Jan 2027, and ONESIAM KBank LOFT up to 90% until 10 Jan 2027.",
       "sources": [
         {
           "label": "ONESIAM · KBank THE MAGICAL CELEBRATION",
@@ -901,7 +887,7 @@
       "id": "auctions",
       "title": "Government auctions (AMLO, ONCB, Customs)",
       "kind": "auction",
-      "summary": "Reminder: tomorrow, Wed 30 Dec 2026, is the AMLO sale 23/2569 unsold-lot re-sale, from 10:00 at AMLO HQ, 422 Phaya Thai Rd. AMLO still has not posted the unsold-lot list, so which luxury cars return is unconfirmed. Lot 139, the Ferrari SF90 Spider, remains withdrawn. No new luxury-lot auction from AMLO, ONCB or Customs. LED posted 3 listings dated 29 Dec for sales on 29 Jan 2027, including a Chiang Mai Toyota Alphard appraised at ฿1,500,000, not a notable luxury lot.",
+      "summary": "AMLO cancelled the 30 Dec re-sales of sale 23/2569 and the sale 22/2569 yachts, by notices dated 29 Dec. The published list of 24 unbid lots from sale 23/2569 is not an offering today; the only supercar on it is lot 174, a Lamborghini Huracán LP 610-4, start ฿10,000,000. Lot 139, the Ferrari SF90 Spider, remains withdrawn. New: ONCB Bangkok sale 1/2570 on Sat 16 Jan 2027 from 10:00, including a Porsche Panamera 4 E-Hybrid Executive from ฿3,200,000, a Cartier bracelet from ฿120,000 and Chanel bags from ฿20,000–฿50,000.",
       "fullListUrl": "https://cursor.com/canvas/store-7c438478-dc5a-48d7-9a8c-782355bbfd58/357dd025-2e86-4272-b1e6-0643ee49633d",
       "fullListLabel": "Full lot lists with photos (auction page)",
       "sources": [
@@ -961,7 +947,19 @@
           "lots": "215 (182 vehicles)",
           "url": "https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20476",
           "status": "past",
-          "note": "Sale ended Thu 24 Dec 2026 · unsold lots go again Wed 30 Dec from 10:00 (registration 08:30) · deposit ฿25,000 for lots starting at ฿100,000 or more · no 30 Dec list posted as of 28 Dec · notice dated 24 Dec withdraws lot 139, Ferrari SF90 Spider, start ฿20,000,000"
+          "note": "Sale ended Thu 24 Dec 2026 · the planned Wed 30 Dec unsold-lot re-sale was cancelled by AMLO notice dated 29 Dec 2026 · 24 lots received no bids, including lot 174 Lamborghini Huracán LP 610-4 start ฿10,000,000, and are held for a possible future combined auction · lot 139 Ferrari SF90 Spider remains withdrawn · cancellation: https://www.amlo.go.th/index.php/th/2016-04-24-08-47-18/2016-04-24-08-48-21/detail/20571"
+        },
+        {
+          "id": "oncb-bkk-1-2570",
+          "agency": "ONCB Bangkok",
+          "name": "Sale of seized goods no. 1/2570",
+          "saleDates": "Sat 16 Jan 2027, from 10:00 (second round Thu 21 Jan 2027, from 10:00)",
+          "viewing": "Fri 15 Jan 2027, 10:00–15:00, at ONCB headquarters, 5 Din Daeng Rd, for the notable lots",
+          "place": "ONCB headquarters, 5 Din Daeng Rd, Sam Sen Nai, Phaya Thai, Bangkok",
+          "lots": "106 branded goods, vehicles and other property",
+          "url": "https://www.oncb.go.th/auction/2515",
+          "status": "upcoming",
+          "note": "Posted 30 Dec 2026 09:23 · registration 16 Jan 08:00–11:30, ฿500 paddle deposit · lots starting at ฿1,000,000 or more need a 10% bid deposit (฿320,000 for the Porsche) · Porsche Panamera lot 97 start ฿3,200,000"
         }
       ],
       "groups": [
@@ -1372,6 +1370,77 @@
               "url": "https://www.oncb.go.th/auction/2501"
             }
           ]
+        },
+        {
+          "id": "oncb-bkk",
+          "title": "ONCB Bangkok sale 1/2570 · 16 Jan 2027",
+          "items": [
+            {
+              "id": "oncb-bkk-97",
+              "agency": "ONCB Bangkok",
+              "lot": "97",
+              "name": "Porsche Panamera 4 E-Hybrid Executive, white",
+              "startPrice": 3200000,
+              "date": "Sat 16 Jan 2027, from 10:00",
+              "place": "ONCB headquarters, 5 Din Daeng Rd, Bangkok",
+              "note": "No key · comes with auction plate · 10% bid deposit ฿320,000",
+              "image": "img/auctions/oncb-bkk-97-panamera.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2515"
+            },
+            {
+              "id": "oncb-bkk-96",
+              "agency": "ONCB Bangkok",
+              "lot": "96",
+              "name": "Mercedes-Benz SLK200, dark grey",
+              "startPrice": 600000,
+              "date": "Sat 16 Jan 2027, from 10:00",
+              "place": "ONCB headquarters, 5 Din Daeng Rd, Bangkok",
+              "note": "Key included",
+              "image": "img/auctions/oncb-bkk-96-slk200.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2515"
+            },
+            {
+              "id": "oncb-bkk-13",
+              "agency": "ONCB Bangkok",
+              "lot": "13",
+              "name": "Cartier bracelet",
+              "startPrice": 120000,
+              "date": "Sat 16 Jan 2027, from 10:00",
+              "place": "ONCB headquarters, 5 Din Daeng Rd, Bangkok",
+              "note": "",
+              "image": "img/auctions/oncb-bkk-13-cartier.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2515"
+            },
+            {
+              "id": "oncb-bkk-53",
+              "agency": "ONCB Bangkok",
+              "lot": "53",
+              "name": "Chanel 19 bag, black",
+              "startPrice": 50000,
+              "date": "Sat 16 Jan 2027, from 10:00",
+              "place": "ONCB headquarters, 5 Din Daeng Rd, Bangkok",
+              "note": "",
+              "image": "img/auctions/oncb-bkk-53-chanel19.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2515"
+            },
+            {
+              "id": "oncb-bkk-52",
+              "agency": "ONCB Bangkok",
+              "lot": "52",
+              "name": "Chanel Coco bag, black",
+              "startPrice": 40000,
+              "date": "Sat 16 Jan 2027, from 10:00",
+              "place": "ONCB headquarters, 5 Din Daeng Rd, Bangkok",
+              "note": "",
+              "image": "img/auctions/oncb-bkk-52-chanel-coco.jpg",
+              "imageMissing": false,
+              "url": "https://www.oncb.go.th/auction/2515"
+            }
+          ]
         }
       ]
     },
@@ -1379,8 +1448,8 @@
       "id": "second-hand",
       "title": "Second-Hand Market",
       "kind": "secondhand",
-      "checkedAt": "2026-12-29T10:52:00+07:00",
-      "summary": "All 21 tracked Thai second-hand listings are still live at the same prices. No sold or reserved listing to drop, and no standout new find today.",
+      "checkedAt": "2026-12-30T11:05:00+07:00",
+      "summary": "No standout new Thai second-hand find on 30 Dec. 19 of 21 tracked listings were rechecked and are still live at the same prices. Kira Cards returned HTTP 503, so the Blissey PSA 10 (฿2,290) and Exeggutor PSA 10 (฿1,250) are kept as last seen on 29 Dec.",
       "categories": [
         {
           "id": "tech",
